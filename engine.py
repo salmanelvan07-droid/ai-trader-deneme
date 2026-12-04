@@ -1,0 +1,457 @@
+"""AI Trader deneme — virtual portfolio engine.
+
+Runs in GitHub Actions. Each run:
+  1. fetches prices (Yahoo Finance for BIST/US, Binance public data for crypto)
+  2. ingests new order files written by the morning Claude run (orders/*.json)
+  3. fills pending orders virtually (stocks: next session open, crypto: current price)
+  4. values the three portfolios and their buy-and-hold benchmarks
+  5. writes data/market.json, state/state.json, state/summary.json, state/history.csv
+
+Set AITRADER_FAKE=1 to run on synthetic prices (offline testing).
+"""
+from __future__ import annotations
+
+import csv
+import glob
+import json
+import math
+import os
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
+
+import pandas as pd
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+CFG = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8"))
+STATE_PATH = os.path.join(ROOT, "state", "state.json")
+SUMMARY_PATH = os.path.join(ROOT, "state", "summary.json")
+HISTORY_PATH = os.path.join(ROOT, "state", "history.csv")
+MARKET_PATH = os.path.join(ROOT, "data", "market.json")
+FAKE = os.environ.get("AITRADER_FAKE") == "1"
+
+
+def now_utc() -> datetime:
+    if os.environ.get("AITRADER_NOW"):
+        return datetime.fromisoformat(os.environ["AITRADER_NOW"].replace("Z", "+00:00"))
+    return datetime.now(timezone.utc)
+
+
+def iso(dt: datetime) -> str:
+    return dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def parse_iso(s: str) -> datetime:
+    return datetime.fromisoformat(s.replace("Z", "+00:00"))
+
+
+# ---------------------------------------------------------------- data
+
+def _yahoo_bars(tickers: list[str]) -> dict[str, pd.DataFrame]:
+    import yfinance as yf
+
+    out: dict[str, pd.DataFrame] = {}
+    pending = list(tickers)
+    for attempt in range(3):
+        if not pending:
+            break
+        try:
+            df = yf.download(pending, period="1y", interval="1d", group_by="ticker",
+                             auto_adjust=False, threads=True, progress=False)
+        except Exception as e:  # noqa: BLE001
+            print(f"yfinance batch error (attempt {attempt + 1}): {e}", file=sys.stderr)
+            time.sleep(10 * (attempt + 1))
+            continue
+        still = []
+        for t in pending:
+            try:
+                sub = df[t] if isinstance(df.columns, pd.MultiIndex) else df
+                sub = sub[["Open", "Close", "Volume"]].dropna(subset=["Open", "Close"])
+                if len(sub):
+                    sub.index = pd.to_datetime(sub.index).tz_localize(None).normalize()
+                    out[t] = sub
+                else:
+                    still.append(t)
+            except Exception:  # noqa: BLE001
+                still.append(t)
+        pending = still
+        if pending:
+            time.sleep(10 * (attempt + 1))
+    if pending:
+        print(f"WARNING: no Yahoo data for {pending}", file=sys.stderr)
+    return out
+
+
+def _binance_get(path: str, params: dict):
+    import requests
+
+    for base in ("https://data-api.binance.vision", "https://api.binance.com"):
+        try:
+            r = requests.get(base + path, params=params, timeout=20)
+            if r.status_code == 200:
+                return r.json()
+        except Exception:  # noqa: BLE001
+            pass
+    return None
+
+
+def _crypto_data(coins: list[str]) -> tuple[dict[str, pd.DataFrame], dict[str, float]]:
+    bars, spot = {}, {}
+    yahoo_fallback = []
+    for c in coins:
+        kl = _binance_get("/api/v3/klines", {"symbol": f"{c}USDT", "interval": "1d", "limit": 365})
+        px = _binance_get("/api/v3/ticker/price", {"symbol": f"{c}USDT"})
+        if kl and px:
+            df = pd.DataFrame(kl).iloc[:, [0, 1, 4, 5]]
+            df.columns = ["t", "Open", "Close", "Volume"]
+            df.index = pd.to_datetime(df["t"], unit="ms").dt.normalize()
+            bars[c] = df[["Open", "Close", "Volume"]].astype(float)
+            spot[c] = float(px["price"])
+        else:
+            yahoo_fallback.append(c)
+    if yahoo_fallback:
+        yb = _yahoo_bars([f"{c}-USD" for c in yahoo_fallback])
+        for c in yahoo_fallback:
+            if f"{c}-USD" in yb:
+                bars[c] = yb[f"{c}-USD"]
+                spot[c] = float(bars[c]["Close"].iloc[-1])
+    return bars, spot
+
+
+def _fake_data(stock_tickers: list[str], coins: list[str]):
+    import numpy as np
+
+    end = pd.Timestamp(now_utc().date())
+    rng = np.random.default_rng(abs(hash(str(end))) % 2**32)
+    def series(seed_price, idx):
+        r = rng.normal(0.0005, 0.02, len(idx))
+        close = seed_price * np.exp(np.cumsum(r))
+        open_ = close * (1 + rng.normal(0, 0.005, len(idx)))
+        return pd.DataFrame({"Open": open_, "Close": close, "Volume": rng.integers(1e5, 1e6, len(idx))}, index=idx)
+    bdays = pd.bdate_range(end - pd.Timedelta(days=365), end)
+    days = pd.date_range(end - pd.Timedelta(days=365), end)
+    yb = {}
+    for t in stock_tickers:
+        base = 43.0 if t == "TRY=X" else (10000.0 if t == "XU100.IS" else (100.0 if t.endswith(".IS") else 200.0))
+        yb[t] = series(base, bdays)
+    cb, spot = {}, {}
+    for c in coins:
+        cb[c] = series(90000.0 if c == "BTC" else 50.0, days)
+        spot[c] = float(cb[c]["Close"].iloc[-1])
+    return yb, cb, spot
+
+
+def load_market() -> dict:
+    pf = CFG["portfolios"]
+    stock_tickers = {CFG["fx_symbol"]}
+    for key in ("bist", "us"):
+        p = pf[key]
+        stock_tickers.update(s + p["suffix"] for s in p["universe"])
+        stock_tickers.add(p["benchmark"])
+    coins = list(pf["crypto"]["universe"])
+    if FAKE:
+        yb, cb, spot = _fake_data(sorted(stock_tickers), coins)
+    else:
+        yb = _yahoo_bars(sorted(stock_tickers))
+        cb, spot = _crypto_data(coins)
+    return {"yahoo": yb, "crypto": cb, "spot": spot}
+
+
+def bars_for(market: dict, pkey: str, sym: str) -> pd.DataFrame | None:
+    p = CFG["portfolios"][pkey]
+    if p["kind"] == "crypto":
+        return market["crypto"].get(sym)
+    return market["yahoo"].get(sym + p["suffix"])
+
+
+def last_price(market: dict, pkey: str, sym: str) -> float | None:
+    if CFG["portfolios"][pkey]["kind"] == "crypto":
+        return market["spot"].get(sym)
+    b = bars_for(market, pkey, sym)
+    return float(b["Close"].iloc[-1]) if b is not None and len(b) else None
+
+
+def fx_try() -> float:
+    b = MARKET["yahoo"].get(CFG["fx_symbol"])
+    return float(b["Close"].iloc[-1])
+
+
+def to_usd(pkey: str, amount: float) -> float:
+    return amount / fx_try() if CFG["portfolios"][pkey]["currency"] == "TRY" else amount
+
+
+def indicators(df: pd.DataFrame, last: float | None = None) -> dict:
+    c = df["Close"].astype(float)
+    if last is not None:
+        c = c.copy()
+        c.iloc[-1] = last
+    def chg(n):
+        return round((c.iloc[-1] / c.iloc[-1 - n] - 1) * 100, 2) if len(c) > n else None
+    delta = c.diff()
+    gain = delta.clip(lower=0).rolling(14).mean()
+    loss = (-delta.clip(upper=0)).rolling(14).mean()
+    rsi = 100 - 100 / (1 + gain / loss.replace(0, math.nan))
+    vol = df["Volume"].astype(float)
+    def r(x):
+        return None if x is None or (isinstance(x, float) and math.isnan(x)) else round(float(x), 4)
+    return {
+        "last": r(c.iloc[-1]),
+        "last_bar_date": str(df.index[-1].date()),
+        "chg_1d_pct": chg(1), "chg_5d_pct": chg(5), "chg_20d_pct": chg(20), "chg_60d_pct": chg(60),
+        "sma20": r(c.rolling(20).mean().iloc[-1]), "sma50": r(c.rolling(50).mean().iloc[-1]),
+        "rsi14": r(rsi.iloc[-1]),
+        "high_52w": r(c.tail(252).max()), "low_52w": r(c.tail(252).min()),
+        "vol_vs_20d_avg": r(vol.iloc[-1] / vol.tail(20).mean()) if vol.tail(20).mean() else None,
+    }
+
+
+# ---------------------------------------------------------------- state
+
+def load_state() -> dict | None:
+    if os.path.exists(STATE_PATH):
+        return json.load(open(STATE_PATH, encoding="utf-8"))
+    return None
+
+
+def save_json(path: str, obj) -> None:
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, indent=2)
+
+
+def bench_price(pkey: str) -> float | None:
+    p = CFG["portfolios"][pkey]
+    if p["kind"] == "crypto":
+        return MARKET["spot"].get(p["benchmark"])
+    b = MARKET["yahoo"].get(p["benchmark"])
+    if b is None:
+        return None
+    px = float(b["Close"].iloc[-1])
+    return px / fx_try() if p["currency"] == "TRY" else px  # benchmark tracked in USD
+
+
+def init_state(now: datetime) -> dict:
+    st = {"created_utc": iso(now), "ingested_files": [], "portfolios": {}}
+    cap = CFG["start_capital_usd"]
+    for pkey, p in CFG["portfolios"].items():
+        cash = cap * fx_try() if p["currency"] == "TRY" else cap
+        st["portfolios"][pkey] = {
+            "cash": round(cash, 2), "positions": {}, "pending": [], "trades": [],
+            "benchmark_start_usd": bench_price(pkey),
+        }
+    return st
+
+
+# ---------------------------------------------------------------- orders
+
+def ingest_orders(st: dict, now: datetime) -> None:
+    for path in sorted(glob.glob(os.path.join(ROOT, "orders", "*.json"))):
+        name = os.path.basename(path)
+        if name in st["ingested_files"]:
+            continue
+        try:
+            doc = json.load(open(path, encoding="utf-8"))
+        except Exception as e:  # noqa: BLE001
+            print(f"bad order file {name}: {e}", file=sys.stderr)
+            st["ingested_files"].append(name)
+            continue
+        created = doc.get("created_utc") or iso(now)
+        for pkey, block in (doc.get("portfolios") or {}).items():
+            if pkey not in st["portfolios"]:
+                continue
+            orders = block.get("orders") or []
+            for i, o in enumerate(orders):
+                o = dict(o)
+                o.update({"id": f"{name[:-5]}-{pkey}-{i + 1}", "created_utc": created, "status": "pending"})
+                if i >= CFG["max_orders_per_day"]:
+                    o.update({"status": "rejected", "note": "günlük işlem limiti (3) aşıldı"})
+                    st["portfolios"][pkey]["trades"].append(o)
+                else:
+                    st["portfolios"][pkey]["pending"].append(o)
+        st["ingested_files"].append(name)
+
+
+def fill_price(pkey: str, order: dict, now: datetime) -> tuple[float, str] | None:
+    p = CFG["portfolios"][pkey]
+    sym = order["symbol"].upper()
+    created = parse_iso(order["created_utc"])
+    if p["kind"] == "crypto":
+        px = MARKET["spot"].get(sym)
+        return (px, iso(now)) if px else None
+    b = bars_for(MARKET, pkey, sym)
+    if b is None:
+        return None
+    tz = ZoneInfo(p["tz"])
+    hh, mm = map(int, p["open_time"].split(":"))
+    for d, row in b.iterrows():
+        open_dt = datetime(d.year, d.month, d.day, hh, mm, tzinfo=tz)
+        if open_dt > created and open_dt <= now:
+            return float(row["Open"]), iso(open_dt)
+    return None
+
+
+def portfolio_value_local(pkey: str, pf: dict) -> float:
+    v = pf["cash"]
+    for sym, qty in pf["positions"].items():
+        px = last_price(MARKET, pkey, sym)
+        if px:
+            v += qty * px
+    return v
+
+
+def execute(pkey: str, pf: dict, now: datetime) -> None:
+    p = CFG["portfolios"][pkey]
+    universe = set(p["universe"])
+    still, ready = [], []
+    for o in pf["pending"]:
+        o["symbol"] = str(o.get("symbol", "")).upper()
+        if o["symbol"] not in universe:
+            o.update({"status": "rejected", "note": "sembol izin verilen listede değil"})
+            pf["trades"].append(o)
+            continue
+        fp = fill_price(pkey, o, now)
+        if fp:
+            ready.append((o, fp))
+        elif now - parse_iso(o["created_utc"]) > timedelta(days=CFG["order_expiry_days"]):
+            o.update({"status": "expired", "note": "fiyat verisi bulunamadı"})
+            pf["trades"].append(o)
+        else:
+            still.append(o)
+    pf["pending"] = still
+    ready.sort(key=lambda x: 0 if x[0].get("side") == "sell" else 1)  # sells first
+    dec = p["qty_decimals"]
+    for o, (px, when) in ready:
+        side = o.get("side")
+        sym = o["symbol"]
+        held = pf["positions"].get(sym, 0.0)
+        if side == "sell":
+            pct = min(max(float(o.get("qty_pct", 100)), 0), 100)
+            qty = held if pct >= 100 else math.floor(held * pct / 100 * 10**dec) / 10**dec
+            if qty <= 0:
+                o.update({"status": "rejected", "note": "elde pozisyon yok"})
+            else:
+                gross = qty * px
+                fee = gross * p["fee"]
+                pf["cash"] += gross - fee
+                left = held - qty
+                if left <= 10**-dec / 2:
+                    pf["positions"].pop(sym, None)
+                else:
+                    pf["positions"][sym] = round(left, dec)
+                o.update({"status": "filled", "qty": qty, "price": px, "fee": round(fee, 4), "filled_utc": when})
+        elif side == "buy":
+            total = portfolio_value_local(pkey, pf)
+            want = total * min(max(float(o.get("amount_pct", 0)), 0), 100) / 100
+            room = CFG["max_weight"] * total - held * px
+            budget = min(want, room, pf["cash"] / (1 + p["fee"]))
+            qty = math.floor(budget / px * 10**dec) / 10**dec
+            note = []
+            if budget < want - 0.01:
+                note.append("limit/nakit nedeniyle küçültüldü")
+            if qty <= 0 or to_usd(pkey, qty * px) < CFG["min_trade_usd"]:
+                o.update({"status": "rejected", "note": "; ".join(note + ["tutar çok küçük"])})
+            else:
+                gross = qty * px
+                fee = gross * p["fee"]
+                pf["cash"] -= gross + fee
+                pf["positions"][sym] = round(held + qty, dec)
+                o.update({"status": "filled", "qty": qty, "price": px, "fee": round(fee, 4),
+                          "filled_utc": when, "note": "; ".join(note) or None})
+        else:
+            o.update({"status": "rejected", "note": "side buy/sell olmalı"})
+        pf["cash"] = round(pf["cash"], 4)
+        pf["trades"].append(o)
+
+
+# ---------------------------------------------------------------- outputs
+
+def write_market(now: datetime) -> None:
+    out = {"generated_utc": iso(now), "usdtry": round(fx_try(), 4), "portfolios": {}}
+    for pkey, p in CFG["portfolios"].items():
+        rows = {}
+        for sym in p["universe"]:
+            b = bars_for(MARKET, pkey, sym)
+            if b is None or len(b) < 2:
+                continue
+            spot = MARKET["spot"].get(sym) if p["kind"] == "crypto" else None
+            rows[sym] = indicators(b, spot)
+        bsym = p["benchmark"]
+        bb = MARKET["crypto"].get(bsym) if p["kind"] == "crypto" else MARKET["yahoo"].get(bsym)
+        out["portfolios"][pkey] = {
+            "currency": p["currency"],
+            "benchmark": {bsym: indicators(bb) if bb is not None else None},
+            "symbols": rows,
+        }
+    save_json(MARKET_PATH, out)
+
+
+def summarize(st: dict, now: datetime) -> dict:
+    summ = {"generated_utc": iso(now), "usdtry": round(fx_try(), 4),
+            "start_utc": st.get("created_utc"), "portfolios": {}}
+    rows = []
+    for pkey, pf in st["portfolios"].items():
+        p = CFG["portfolios"][pkey]
+        val_local = portfolio_value_local(pkey, pf)
+        val_usd = to_usd(pkey, val_local)
+        b0, b1 = pf.get("benchmark_start_usd"), bench_price(pkey)
+        bench_usd = CFG["start_capital_usd"] * b1 / b0 if b0 and b1 else None
+        positions = []
+        for sym, qty in sorted(pf["positions"].items()):
+            px = last_price(MARKET, pkey, sym) or 0
+            positions.append({"symbol": sym, "qty": qty, "price": round(px, 4),
+                              "value_local": round(qty * px, 2),
+                              "weight_pct": round(qty * px / val_local * 100, 1) if val_local else 0})
+        summ["portfolios"][pkey] = {
+            "name": p["name"], "currency": p["currency"],
+            "value_local": round(val_local, 2), "value_usd": round(val_usd, 2),
+            "return_pct": round((val_usd / CFG["start_capital_usd"] - 1) * 100, 2),
+            "benchmark": p["benchmark_label"],
+            "benchmark_value_usd": round(bench_usd, 2) if bench_usd else None,
+            "benchmark_return_pct": round((bench_usd / CFG["start_capital_usd"] - 1) * 100, 2) if bench_usd else None,
+            "cash_local": round(pf["cash"], 2),
+            "positions": positions,
+            "pending_orders": pf["pending"],
+            "recent_trades": pf["trades"][-15:],
+            "trade_count": sum(1 for t in pf["trades"] if t.get("status") == "filled"),
+        }
+        rows.append([iso(now), pkey, round(val_usd, 2), round(bench_usd, 2) if bench_usd else ""])
+    save_json(SUMMARY_PATH, summ)
+    new = not os.path.exists(HISTORY_PATH)
+    with open(HISTORY_PATH, "a", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        if new:
+            w.writerow(["time_utc", "portfolio", "value_usd", "benchmark_value_usd"])
+        w.writerows(rows)
+    return summ
+
+
+def main() -> None:
+    global MARKET
+    now = now_utc()
+    MARKET = load_market()
+    if CFG["fx_symbol"] not in MARKET["yahoo"]:
+        sys.exit("USD/TRY kuru alınamadı — çalıştırma durduruldu")
+    write_market(now)
+    st = load_state()
+    if st is None:
+        if now < parse_iso(CFG["start_utc"]):
+            print("Deney henüz başlamadı; sadece piyasa verisi yazıldı.")
+            return
+        st = init_state(now)
+        print("Portföyler başlatıldı.")
+    if now <= parse_iso(CFG["end_utc"]):
+        ingest_orders(st, now)
+        for pkey, pf in st["portfolios"].items():
+            execute(pkey, pf, now)
+    save_json(STATE_PATH, st)
+    summ = summarize(st, now)
+    for pkey, s in summ["portfolios"].items():
+        print(f"{s['name']}: ${s['value_usd']} ({s['return_pct']:+}%) | {s['benchmark']}: "
+              f"${s['benchmark_value_usd']} ({s['benchmark_return_pct']}%)")
+
+
+MARKET: dict = {}
+
+if __name__ == "__main__":
+    main()

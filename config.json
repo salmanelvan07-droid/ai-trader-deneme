@@ -1,0 +1,54 @@
+{
+  "start_utc": "2026-12-07T00:30:00Z",
+  "end_utc": "2027-03-08T00:00:00Z",
+  "start_capital_usd": 500,
+  "max_weight": 0.20,
+  "max_orders_per_day": 3,
+  "min_trade_usd": 5,
+  "order_expiry_days": 5,
+  "fx_symbol": "TRY=X",
+  "portfolios": {
+    "bist": {
+      "name": "BIST",
+      "currency": "TRY",
+      "kind": "stock",
+      "suffix": ".IS",
+      "tz": "Europe/Istanbul",
+      "open_time": "10:00",
+      "fee": 0.002,
+      "qty_decimals": 0,
+      "benchmark": "XU100.IS",
+      "benchmark_label": "BIST 100",
+      "universe": ["AEFES", "AKBNK", "ALARK", "ARCLK", "ASELS", "ASTOR", "BIMAS", "CCOLA", "DOAS", "EKGYO",
+                   "ENKAI", "EREGL", "FROTO", "GARAN", "GUBRF", "HALKB", "ISCTR", "KCHOL", "KRDMD", "MGROS",
+                   "OYAKC", "PETKM", "PGSUS", "SAHOL", "SASA", "SISE", "TAVHL", "TCELL", "THYAO", "TOASO",
+                   "TTKOM", "TUPRS", "ULKER", "YKBNK"]
+    },
+    "us": {
+      "name": "ABD",
+      "currency": "USD",
+      "kind": "stock",
+      "suffix": "",
+      "tz": "America/New_York",
+      "open_time": "09:30",
+      "fee": 0.0,
+      "qty_decimals": 4,
+      "benchmark": "SPY",
+      "benchmark_label": "S&P 500 (SPY)",
+      "universe": ["AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "AVGO", "TSLA", "BRK-B", "JPM",
+                   "LLY", "V", "UNH", "XOM", "MA", "COST", "HD", "PG", "JNJ", "NFLX",
+                   "AMD", "CRM", "ORCL", "KO", "PEP", "WMT", "BAC", "CVX", "ADBE", "INTC",
+                   "SPY", "QQQ", "IWM", "DIA", "XLE", "XLF", "XLK", "XLV", "GLD", "TLT"]
+    },
+    "crypto": {
+      "name": "Kripto",
+      "currency": "USD",
+      "kind": "crypto",
+      "fee": 0.001,
+      "qty_decimals": 6,
+      "benchmark": "BTC",
+      "benchmark_label": "BTC al-tut",
+      "universe": ["BTC", "ETH", "BNB", "SOL", "XRP", "DOGE", "ADA", "TRX", "AVAX", "LINK"]
+    }
+  }
+}
