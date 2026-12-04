@@ -1,0 +1,48 @@
+{
+  "created_utc": "2026-12-04T19:47:35Z",
+  "ingested_files": [
+    "2026-12-05.json"
+  ],
+  "portfolios": {
+    "crypto": {
+      "start_utc": "2026-12-04T19:47:35Z",
+      "cash": 399.935,
+      "positions": {
+        "BTC": 0.00153,
+        "ETH": 0.016157
+      },
+      "pending": [],
+      "trades": [
+        {
+          "side": "buy",
+          "symbol": "BTC",
+          "amount_pct": 15,
+          "reason": "Tarihsel dip bölgesine yakın; düşen bıçağı tamamen yakalamamak için sadece %15 ile ilk kademe.",
+          "id": "2026-12-05-crypto-1",
+          "created_utc": "2026-12-04T19:48:00Z",
+          "status": "filled",
+          "qty": 0.00153,
+          "price": 49000.21,
+          "fee": 0.075,
+          "filled_utc": "2026-12-04T19:47:35Z",
+          "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "ETH",
+          "amount_pct": 5,
+          "reason": "Küçük bir ETH payı; 8 Aralık'taki ağ testi öncesi düşük riskli pozisyon.",
+          "id": "2026-12-05-crypto-2",
+          "created_utc": "2026-12-04T19:48:00Z",
+          "status": "filled",
+          "qty": 0.016157,
+          "price": 1546.99,
+          "fee": 0.025,
+          "filled_utc": "2026-12-04T19:47:35Z",
+          "note": null
+        }
+      ],
+      "benchmark_start_usd": 49000.21
+    }
+  }
+}
