@@ -2,8 +2,7 @@ name: engine
 
 on:
   schedule:
-    - cron: "5 1 * * *"     # 06:05 Maldivler — sabah raporundan önce fiyatlar ve dolumlar
-    - cron: "30 21 * * 1-5" # ABD kapanışından sonra ara güncelleme
+    - cron: "17 * * * *"    # saatte bir: fiyatlar, emir dolumları, zarar durdurma kontrolü
   push:
     branches: [main]
     paths: ["orders/**"]    # sabah kararları gelince kripto emirleri hemen dolar

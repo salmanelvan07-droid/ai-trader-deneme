@@ -266,10 +266,13 @@ def ingest_orders(st: dict, now: datetime) -> None:
             if pkey not in st["portfolios"]:
                 continue
             orders = block.get("orders") or []
+            trades_n = 0
             for i, o in enumerate(orders):
                 o = dict(o)
                 o.update({"id": f"{name[:-5]}-{pkey}-{i + 1}", "created_utc": created, "status": "pending"})
-                if i >= CFG["max_orders_per_day"]:
+                if o.get("side") in ("buy", "sell"):
+                    trades_n += 1
+                if trades_n > CFG["max_orders_per_day"]:
                     o.update({"status": "rejected", "note": "günlük işlem limiti (3) aşıldı"})
                     st["portfolios"][pkey]["trades"].append(o)
                 else:
@@ -305,15 +308,80 @@ def portfolio_value_local(pkey: str, pf: dict) -> float:
     return v
 
 
+def default_stop(pkey: str) -> float:
+    return CFG["default_stop_pct"][CFG["portfolios"][pkey]["kind"]]
+
+
+def ensure_meta(pkey: str, pf: dict) -> None:
+    """avg cost + stop level per open position (rebuilt from trades for older state)."""
+    if "meta" in pf:
+        return
+    meta: dict = {}
+    for t in pf["trades"]:
+        if t.get("status") != "filled":
+            continue
+        m = meta.setdefault(t["symbol"], {"qty": 0.0, "avg_cost": 0.0, "stop_pct": default_stop(pkey)})
+        if t["side"] == "buy":
+            m["avg_cost"] = (m["avg_cost"] * m["qty"] + t["price"] * t["qty"]) / (m["qty"] + t["qty"])
+            m["qty"] += t["qty"]
+            if t.get("stop_pct"):
+                m["stop_pct"] = float(t["stop_pct"])
+        elif t["side"] == "sell":
+            m["qty"] -= t["qty"]
+    pf["meta"] = {k: {"avg_cost": round(v["avg_cost"], 6), "stop_pct": v["stop_pct"]}
+                  for k, v in meta.items() if k in pf["positions"]}
+
+
+def market_open(pkey: str, now: datetime) -> bool:
+    p = CFG["portfolios"][pkey]
+    if p["kind"] == "crypto":
+        return True
+    loc = now.astimezone(ZoneInfo(p["tz"]))
+    oh, om = map(int, p["open_time"].split(":"))
+    ch, cm = map(int, p["close_time"].split(":"))
+    return loc.weekday() < 5 and (oh, om) <= (loc.hour, loc.minute) < (ch, cm)
+
+
+def check_stops(pkey: str, pf: dict, now: datetime) -> None:
+    p = CFG["portfolios"][pkey]
+    if not market_open(pkey, now):
+        return
+    for sym in list(pf["positions"]):
+        m = pf["meta"].get(sym)
+        if not m:
+            continue
+        if p["kind"] != "crypto":
+            b = bars_for(MARKET, pkey, sym)
+            today = now.astimezone(ZoneInfo(p["tz"])).date()
+            if b is None or b.index[-1].date() != today:
+                continue
+        px = last_price(MARKET, pkey, sym)
+        level = m["avg_cost"] * (1 - m["stop_pct"] / 100)
+        if px and px <= level:
+            qty = pf["positions"].pop(sym)
+            gross = qty * px
+            fee = gross * p["fee"]
+            pf["cash"] = round(pf["cash"] + gross - fee, 4)
+            pf["meta"].pop(sym, None)
+            pf["trades"].append({"id": f"stop-{iso(now)}-{pkey}-{sym}", "side": "sell", "symbol": sym,
+                                 "status": "filled", "qty": qty, "price": px, "fee": round(fee, 4),
+                                 "filled_utc": iso(now), "created_utc": iso(now), "auto": "stop",
+                                 "reason": f"Zarar durdurma: fiyat ortalama maliyetin %{m['stop_pct']:g} altına indi."})
+
+
 def execute(pkey: str, pf: dict, now: datetime) -> None:
     p = CFG["portfolios"][pkey]
     universe = set(p["universe"])
-    still, ready = [], []
+    ensure_meta(pkey, pf)
+    still, ready, stops = [], [], []
     for o in pf["pending"]:
         o["symbol"] = str(o.get("symbol", "")).upper()
         if o["symbol"] not in universe:
             o.update({"status": "rejected", "note": "sembol izin verilen listede değil"})
             pf["trades"].append(o)
+            continue
+        if o.get("side") == "stop":
+            stops.append(o)
             continue
         fp = fill_price(pkey, o, now)
         if fp:
@@ -342,6 +410,7 @@ def execute(pkey: str, pf: dict, now: datetime) -> None:
                 left = held - qty
                 if left <= 10**-dec / 2:
                     pf["positions"].pop(sym, None)
+                    pf["meta"].pop(sym, None)
                 else:
                     pf["positions"][sym] = round(left, dec)
                 o.update({"status": "filled", "qty": qty, "price": px, "fee": round(fee, 4), "filled_utc": when})
@@ -361,12 +430,26 @@ def execute(pkey: str, pf: dict, now: datetime) -> None:
                 fee = gross * p["fee"]
                 pf["cash"] -= gross + fee
                 pf["positions"][sym] = round(held + qty, dec)
+                m = pf["meta"].get(sym) or {"avg_cost": 0.0, "stop_pct": default_stop(pkey)}
+                m["avg_cost"] = round((m["avg_cost"] * held + px * qty) / (held + qty), 6)
+                if o.get("stop_pct"):
+                    m["stop_pct"] = min(max(float(o["stop_pct"]), 1), 50)
+                pf["meta"][sym] = m
                 o.update({"status": "filled", "qty": qty, "price": px, "fee": round(fee, 4),
                           "filled_utc": when, "note": "; ".join(note) or None})
         else:
-            o.update({"status": "rejected", "note": "side buy/sell olmalı"})
+            o.update({"status": "rejected", "note": "side buy/sell/stop olmalı"})
         pf["cash"] = round(pf["cash"], 4)
         pf["trades"].append(o)
+    for o in stops:
+        if o["symbol"] in pf["positions"] and float(o.get("stop_pct") or 0) > 0:
+            pf["meta"].setdefault(o["symbol"], {"avg_cost": last_price(MARKET, pkey, o["symbol"]), "stop_pct": 0})
+            pf["meta"][o["symbol"]]["stop_pct"] = float(o["stop_pct"])
+            o.update({"status": "filled", "filled_utc": iso(now), "note": f"zarar durdurma %{float(o['stop_pct']):g} olarak ayarlandı"})
+        else:
+            o.update({"status": "rejected", "note": "pozisyon yok veya stop_pct geçersiz"})
+        pf["trades"].append(o)
+    check_stops(pkey, pf, now)
 
 
 # ---------------------------------------------------------------- outputs
@@ -404,14 +487,18 @@ def summarize(st: dict, now: datetime) -> dict:
         positions = []
         for sym, qty in sorted(pf["positions"].items()):
             px = last_price(MARKET, pkey, sym) or 0
+            m = pf.get("meta", {}).get(sym, {})
             positions.append({"symbol": sym, "qty": qty, "price": round(px, 4),
+                              "avg_cost": m.get("avg_cost"), "stop_pct": m.get("stop_pct"),
+                              "stop_price": round(m["avg_cost"] * (1 - m["stop_pct"] / 100), 4) if m else None,
+                              "pnl_pct": round((px / m["avg_cost"] - 1) * 100, 2) if m.get("avg_cost") else None,
                               "value_local": round(qty * px, 2),
                               "weight_pct": round(qty * px / val_local * 100, 1) if val_local else 0})
         summ["portfolios"][pkey] = {
             "name": p["name"], "currency": p["currency"], "start_utc": pf.get("start_utc", st["created_utc"]),
             "value_local": round(val_local, 2), "value_usd": round(val_usd, 2),
             "return_pct": round((val_usd / CFG["start_capital_usd"] - 1) * 100, 2),
-            "benchmark": p["benchmark_label"],
+            "benchmark": p["benchmark_label"], "benchmark_start_usd": b0,
             "benchmark_value_usd": round(bench_usd, 2) if bench_usd else None,
             "benchmark_return_pct": round((bench_usd / CFG["start_capital_usd"] - 1) * 100, 2) if bench_usd else None,
             "cash_local": round(pf["cash"], 2),

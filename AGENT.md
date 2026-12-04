@@ -24,6 +24,12 @@ Kurallar (motor bunları zaten uygular; ihlal eden emir reddedilir):
 - Dolum: kripto emirleri hemen o anki fiyattan; BIST emirleri bugünkü açılıştan (10:00 TR);
   ABD emirleri bir sonraki açılıştan (09:30 NY). Hafta sonu verilen hisse emirleri pazartesi dolar.
 - İlk günlerde nakit fazla olacak; 3 emir/gün sınırı içinde kademeli olarak yatırım yap.
+- Zarar durdurma: her pozisyonun ortalama maliyetine göre bir `stop_pct` seviyesi vardır
+  (varsayılan hisse %10, kripto %15). Motor saatte bir kontrol eder; fiyat seviyenin altına inerse
+  pozisyonu otomatik satar. Seviyeyi sen belirlersin: yeni alımda emre `stop_pct` ekle, mevcut
+  pozisyonda `"side": "stop"` emriyle değiştir (stop emirleri 3 işlem sınırına sayılmaz).
+  summary.json'daki pozisyonlarda `avg_cost`, `stop_pct`, `stop_price`, `pnl_pct` var.
+- Gün içinde ayrı karar oturumu yok; ana kararlar sadece bu sabah çalışmasında verilir.
 
 ## 3. Emir dosyasını yaz
 `orders/YYYY-MM-DD.json` (bugünün Maldivler tarihi). `created_utc` = şu anki UTC zamanı.
@@ -33,12 +39,14 @@ Kurallar (motor bunları zaten uygular; ihlal eden emir reddedilir):
   "created_utc": "2026-12-07T02:50:00Z",
   "portfolios": {
     "bist":   {"view": "1-2 cümle piyasa görüşü", "orders": [
-      {"side": "buy",  "symbol": "THYAO", "amount_pct": 15, "reason": "kısa gerekçe"}
+      {"side": "buy",  "symbol": "THYAO", "amount_pct": 15, "stop_pct": 8, "reason": "kısa gerekçe"}
     ]},
     "us":     {"view": "...", "orders": [
       {"side": "sell", "symbol": "TSLA",  "qty_pct": 100, "reason": "..."}
     ]},
-    "crypto": {"view": "...", "orders": []}
+    "crypto": {"view": "...", "orders": [
+      {"side": "stop", "symbol": "BTC", "stop_pct": 12, "reason": "seviyeyi daralt"}
+    ]}
   }
 }
 ```
@@ -61,7 +69,7 @@ Toplam: 1.512 $ (+0,8%) | Kıyaslar toplamı: 1.505 $
 🇺🇸 ABD: 498 $ (−0,4%) — SPY: 500 $ (0,0%)
 ₿ Kripto: 511 $ (+2,2%) — BTC: 504 $ (+0,8%)
 
-Dünkü işlemler: (dolanlar; reddedilen varsa nedeni)
+Dünkü işlemler: (dolanlar, zarar durdurma satışları; reddedilen varsa nedeni)
 Bugünkü kararlar: (her portföy için emirler + tek satır gerekçe, ya da "işlem yok")
 Piyasa notu: (en fazla 2 cümle)
 ```

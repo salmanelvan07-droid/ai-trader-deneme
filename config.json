@@ -6,6 +6,10 @@
   "max_orders_per_day": 3,
   "min_trade_usd": 5,
   "order_expiry_days": 5,
+  "default_stop_pct": {
+    "stock": 10,
+    "crypto": 15
+  },
   "fx_symbol": "TRY=X",
   "portfolios": {
     "bist": {
@@ -54,7 +58,8 @@
         "TUPRS",
         "ULKER",
         "YKBNK"
-      ]
+      ],
+      "close_time": "18:00"
     },
     "us": {
       "name": "ABD",
@@ -108,7 +113,8 @@
         "XLV",
         "GLD",
         "TLT"
-      ]
+      ],
+      "close_time": "16:00"
     },
     "crypto": {
       "start_utc": "2026-12-04T19:45:00Z",

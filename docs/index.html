@@ -30,10 +30,15 @@ h1,h2,.num{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;letter-s
 .totals{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-top:20px}
 .tot .num{font-size:clamp(34px,7vw,52px);line-height:1}
 .tot small{display:block;font-size:13px;margin-top:4px}
+.refresh{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:14px}
+.refresh button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:0;background:#0b0b0b;color:#b8f5d0;cursor:pointer}
+.refresh button:disabled{opacity:.6;cursor:wait}.refresh button:focus-visible{outline:3px solid #0b0b0b;outline-offset:2px}
+.refresh span{font-size:13px}
 </style>
 <header class="band hero"><div class="wrap">
   <h1 id="title">Yükleniyor…</h1>
   <div class="meta mut" id="meta">Veri alınıyor</div>
+  <div class="refresh"><button id="refresh" type="button">Fiyatları güncelle</button><span class="mut" id="livestat"></span></div>
   <div class="totals" id="totals"></div>
 </div></header>
 
@@ -59,6 +64,7 @@ h2{font-size:22px;margin:34px 0 12px}
 .pos{display:grid;grid-template-columns:5.5em 1fr 4.5em;gap:10px;align-items:center;font-size:15px}
 .bar{height:10px;background:var(--line);border-radius:5px;overflow:hidden}.bar b{display:block;height:100%;background:var(--mintInk)}
 .pos .r{text-align:right;font-variant-numeric:tabular-nums}
+.pos small{grid-column:1/-1;margin-top:-6px;font-size:13px}
 .trade{border-top:1px solid var(--line);padding:12px 0;display:grid;gap:2px}
 .trade .h{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;font-weight:600}
 .tag{font-size:12px;font-weight:600;padding:1px 8px;border-radius:999px;border:1px solid var(--line)}
@@ -70,7 +76,7 @@ footer{font-size:13px}
 </style>
 
 <footer class="band mut"><div class="wrap">
-  Sanal deney — gerçek emir yok. Başlangıç sermayesi portföy başına 500 $. Kurallar: kaldıraç yok, tek varlık ≤ %20, günde ≤ 3 emir; komisyon BIST %0,2 · ABD %0 · kripto %0,1. Sayfa 5 dakikada bir yenilenir.
+  Sanal deney — gerçek emir yok. Başlangıç sermayesi portföy başına 500 $. Kurallar: kaldıraç yok, tek varlık ≤ %20, günde ≤ 3 emir; komisyon BIST %0,2 · ABD %0 · kripto %0,1. Kararlar her sabah 07:47'de (Maldivler) verilir; zarar durdurma saatte bir kontrol edilir. Sayfa 5 dakikada bir yenilenir.
 </div></footer>
 
 <script>
@@ -123,13 +129,14 @@ function renderPanel(){
     <div class="legend"><span><i style="background:var(--ink)"></i>Yapay zekâ</span><span class="mut"><i style="background:var(--mut);height:2px"></i>${esc(p.benchmark)}</span></div>
     <h2>Pozisyonlar</h2>
     <div class="rows">${p.positions.length ? p.positions.map(x => `
-      <div class="pos"><b>${esc(x.symbol)}</b><div class="bar"><b style="width:${Math.min(100,x.weight_pct*5)}%"></b></div><span class="r">%${esc(x.weight_pct)}</span></div>`).join('') : '<p class="mut">Pozisyon yok.</p>'}
+      <div class="pos"><b>${esc(x.symbol)}</b><div class="bar"><b style="width:${Math.min(100,x.weight_pct*5)}%"></b></div><span class="r">%${esc(x.weight_pct)}</span>
+      <small class="mut">${loc(x.price,p.currency)}${x.avg_cost ? ` · maliyet ${loc(x.avg_cost,p.currency)} · <span class="${cls(x.pnl_pct)}">${pct(x.pnl_pct)}</span>` : ''}${x.stop_price ? ` · zarar durdur ${loc(x.stop_price,p.currency)} (%${esc(x.stop_pct)})` : ''}</small></div>`).join('') : '<p class="mut">Pozisyon yok.</p>'}
       <div class="pos"><b>Nakit</b><div class="bar"><b style="width:${Math.min(100,p.cash_local/p.value_local*100)}%;background:var(--mut)"></b></div><span class="r">${loc(p.cash_local,p.currency)}</span></div>
     </div>
     ${views.length ? `<h2>Yapay zekânın görüşü</h2>${views.map(v => `<div class="view"><small class="mut">${esc(v.date)}</small><div>${esc(v.view)}</div></div>`).join('')}` : ''}
     <h2>İşlem defteri</h2>
     ${trades.length ? trades.map(t => `
-      <div class="trade"><div class="h"><span>${t.side==='buy'?'Al':'Sat'} ${esc(t.symbol)}</span><span class="tag ${esc(t.status)}">${{filled:'gerçekleşti',pending:'bekliyor',rejected:'reddedildi',expired:'süresi doldu'}[t.status]||esc(t.status)}</span></div>
+      <div class="trade"><div class="h"><span>${t.side==='buy'?'Al':t.side==='stop'?'Zarar durdurma ayarı':t.auto==='stop'?'Sat (zarar durdurma)':'Sat'} ${esc(t.symbol)}</span><span class="tag ${esc(t.status)}">${{filled:'gerçekleşti',pending:'bekliyor',rejected:'reddedildi',expired:'süresi doldu'}[t.status]||esc(t.status)}</span></div>
         ${t.status==='filled' ? `<small class="mut">${esc(t.qty)} × ${loc(t.price,p.currency)} · ${when(t.filled_utc)}</small>` : ''}
         <p>${esc(t.reason)}</p>${t.note ? `<small class="mut">${esc(t.note)}</small>` : ''}</div>`).join('') : '<p class="mut">Henüz işlem yok.</p>'}
     ${p.pending_orders?.length ? `<h2>Bekleyen emirler</h2>${p.pending_orders.map(o => `<div class="trade"><div class="h"><span>${o.side==='buy'?'Al':'Sat'} ${esc(o.symbol)}</span><span class="tag pending">bekliyor</span></div><p>${esc(o.reason)}</p></div>`).join('')}` : ''}`;
@@ -160,15 +167,43 @@ $('tabs').addEventListener('click', e => {
   render();
 });
 
-async function load(){
+async function binance(syms){
+  const q = encodeURIComponent(JSON.stringify(syms.map(s => s + 'USDT')));
+  for (const base of ['https://data-api.binance.vision','https://api.binance.com']){
+    try { const r = await fetch(`${base}/api/v3/ticker/price?symbols=${q}`, {cache:'no-store'}); if (r.ok) return Object.fromEntries((await r.json()).map(x => [x.symbol.replace(/USDT$/,''), +x.price])); } catch (e) {}
+  }
+  return null;
+}
+
+async function liveCrypto(){
+  const c = DATA?.portfolios?.crypto; if (!c?.started) return false;
+  const px = await binance([...new Set(['BTC', ...c.positions.map(x => x.symbol)])]); if (!px) return false;
+  let v = c.cash_local;
+  c.positions.forEach(x => { if (px[x.symbol]){ x.price = px[x.symbol]; x.value_local = x.qty*x.price; if (x.avg_cost) x.pnl_pct = (x.price/x.avg_cost-1)*100; } v += x.value_local; });
+  c.positions.forEach(x => x.weight_pct = Math.round(x.value_local/v*1000)/10);
+  c.value_local = c.value_usd = Math.round(v*100)/100; c.return_pct = (v/DATA.start_capital_usd-1)*100;
+  if (c.benchmark_start_usd && px.BTC){ c.benchmark_value_usd = DATA.start_capital_usd*px.BTC/c.benchmark_start_usd; c.benchmark_return_pct = (c.benchmark_value_usd/DATA.start_capital_usd-1)*100; }
+  DATA.history.push({t:new Date().toISOString(), p:'crypto', v:c.value_usd, b:c.benchmark_value_usd});
+  return true;
+}
+
+async function load(manual){
+  const btn = $('refresh'); btn.disabled = true; $('livestat').textContent = 'Güncelleniyor…';
   try {
     const r = await fetch('data.json?ts=' + Date.now(), {cache:'no-store'});
     if (!r.ok) throw new Error(r.status);
-    DATA = await r.json(); render();
+    DATA = await r.json();
+    const live = await liveCrypto();
+    render();
+    const t = new Date().toLocaleTimeString('tr-TR',{timeZone:'Indian/Maldives',hour:'2-digit',minute:'2-digit'});
+    $('livestat').textContent = live ? `Kripto anlık (${t}) · hisseler ${when(DATA.generated_utc)} itibarıyla` : `Hisseler ve kripto ${when(DATA.generated_utc)} itibarıyla`;
   } catch (e) {
     if (!DATA){ $('title').textContent = 'Veri henüz hazır değil'; $('meta').textContent = 'Motor ilk kez çalıştığında burası dolacak.'; }
+    $('livestat').textContent = 'Güncelleme başarısız, tekrar dene.';
   }
+  btn.disabled = false;
 }
+$('refresh').addEventListener('click', () => load(true));
 load(); setInterval(load, 300000);
 }
 </script>
