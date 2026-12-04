@@ -14,6 +14,9 @@ endeksini (al-tut) geçmek. Bu sanal bir deney; gerçek emir yok.
 5. Gerekirse en fazla 5 web araması ile güncel haber bak (BIST, ABD piyasası, kripto).
 
 ## 2. Karar ver (portföy başına 0–3 emir)
+Sadece `state/summary.json` içinde yer alan (başlamış) portföyler için emir ver. Kripto 4 Aralık'ta,
+BIST ve ABD 7 Aralık'ta başlar; henüz başlamamış portföy raporda "X tarihinde başlıyor" diye geçer.
+
 Kurallar (motor bunları zaten uygular; ihlal eden emir reddedilir):
 - Sadece `config.json` içindeki `universe` sembolleri. Açığa satış, kaldıraç yok.
 - Tek varlık portföyün en fazla %20'si. Günde portföy başına en fazla 3 emir.
@@ -62,7 +65,8 @@ Dünkü işlemler: (dolanlar; reddedilen varsa nedeni)
 Bugünkü kararlar: (her portföy için emirler + tek satır gerekçe, ya da "işlem yok")
 Piyasa notu: (en fazla 2 cümle)
 ```
-Gün sayısı: `start_utc`'den bugüne. Değerleri summary.json'dan al, kendin uydurma.
+Gün sayısı: ilgili portföyün `start_utc`'sinden bugüne. Raporun sonuna canlı panel linkini ekle:
+https://salmanelvan07-droid.github.io/ai-trader-deneme/ Değerleri summary.json'dan al, kendin uydurma.
 
 ## 5. Bitiş
 `config.json` `end_utc` geçtiyse yeni emir yazma. Bunun yerine kapanış raporu yaz:

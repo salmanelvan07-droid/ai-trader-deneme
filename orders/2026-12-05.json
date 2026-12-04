@@ -1,0 +1,12 @@
+{
+  "created_utc": "2026-12-04T19:48:00Z",
+  "portfolios": {
+    "crypto": {
+      "view": "BTC bir ayda yaklaşık %34 düşüp iki yılın en dibine (~51 bin $) indi ve 'gerçekleşmiş fiyat' (~52 bin $) altında; geçmiş döngülerde bu bölge dip alanıydı ama düşüş henüz durmadı. 9 Aralık Fed kararı öncesi temkinli başlıyorum: küçük, kademeli giriş, nakit ağırlıklı.",
+      "orders": [
+        {"side": "buy", "symbol": "BTC", "amount_pct": 15, "reason": "Tarihsel dip bölgesine yakın; düşen bıçağı tamamen yakalamamak için sadece %15 ile ilk kademe."},
+        {"side": "buy", "symbol": "ETH", "amount_pct": 5, "reason": "Küçük bir ETH payı; 8 Aralık'taki ağ testi öncesi düşük riskli pozisyon."}
+      ]
+    }
+  }
+}

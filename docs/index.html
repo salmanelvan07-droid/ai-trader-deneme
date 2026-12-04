@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Trader deneme</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sakin bir finans masası — rakam önce, süs yok
+   IDEA: bir trader'ın sabah bülteni: büyük sonuç, altında çizgi grafik ve karar defteri
+   PICTURE: portföy ile al-tut kıyasının aynı eksende yarıştığı çizgi grafik
+   COLOUR/TYPE: siyah-beyaz + nane alanı; Space Grotesk rakamlar, Inter metin
+   LAYOUT: üstte nane bant (toplam), sekmeli portföy, grafik, pozisyonlar, işlem defteri */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0b0b);--ink:light-dark(#0b0b0b,#f2f2f2);--mut:light-dark(#5f6368,#a0a0a0);--line:light-dark(#e6e6e6,#262626);--mint:#b8f5d0;--mintInk:light-dark(#0b0b0b,#b8f5d0);--field:light-dark(#b8f5d0,#0f1a14);--up:light-dark(#0a7a3d,#6be39d);--dn:light-dark(#c2271d,#ff7a6e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.num{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;letter-spacing:-.01em}
+.band{padding:clamp(22px,4vw,48px) max(5vw,16px)}.wrap{max-width:1100px;margin:0 auto}
+.up{color:var(--up)}.dn{color:var(--dn)}.mut{color:var(--mut)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{background:var(--field)}
+.hero h1{font-size:clamp(28px,5vw,44px);line-height:1.05;margin:0 0 6px;text-wrap:balance}
+.meta{font-size:14px}
+.totals{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-top:20px}
+.tot .num{font-size:clamp(34px,7vw,52px);line-height:1}
+.tot small{display:block;font-size:13px;margin-top:4px}
+</style>
+<header class="band hero"><div class="wrap">
+  <h1 id="title">Yükleniyor…</h1>
+  <div class="meta mut" id="meta">Veri alınıyor</div>
+  <div class="totals" id="totals"></div>
+</div></header>
+
+<style>
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tabs button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tabs button:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-bottom:16px}
+.kpi{border-top:2px solid var(--ink);padding-top:8px}.kpi .num{font-size:26px}.kpi span{font-size:13px}
+.fig{position:relative;min-height:300px;border-bottom:1px solid var(--line)}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.legend{display:flex;gap:16px;font-size:13px;margin:10px 0 0}.legend i{display:inline-block;width:18px;height:3px;vertical-align:middle;margin-right:6px}
+.empty{padding:40px 0;font-size:18px}
+</style>
+<main class="band"><div class="wrap">
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <section id="panel"></section>
+</div></main>
+
+<style>
+h2{font-size:22px;margin:34px 0 12px}
+.rows{display:grid;gap:10px}
+.pos{display:grid;grid-template-columns:5.5em 1fr 4.5em;gap:10px;align-items:center;font-size:15px}
+.bar{height:10px;background:var(--line);border-radius:5px;overflow:hidden}.bar b{display:block;height:100%;background:var(--mintInk)}
+.pos .r{text-align:right;font-variant-numeric:tabular-nums}
+.trade{border-top:1px solid var(--line);padding:12px 0;display:grid;gap:2px}
+.trade .h{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;font-weight:600}
+.tag{font-size:12px;font-weight:600;padding:1px 8px;border-radius:999px;border:1px solid var(--line)}
+.tag.filled{background:var(--mint);color:#0b0b0b;border-color:var(--mint)}
+.tag.pending{border-style:dashed}
+.trade p{margin:0;font-size:15px}.trade small{font-size:13px}
+.view{border-left:3px solid var(--mintInk);padding:2px 0 2px 12px;margin:10px 0}
+footer{font-size:13px}
+</style>
+
+<footer class="band mut"><div class="wrap">
+  Sanal deney — gerçek emir yok. Başlangıç sermayesi portföy başına 500 $. Kurallar: kaldıraç yok, tek varlık ≤ %20, günde ≤ 3 emir; komisyon BIST %0,2 · ABD %0 · kripto %0,1. Sayfa 5 dakikada bir yenilenir.
+</div></footer>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const usd = v => v == null ? '—' : v.toLocaleString('tr-TR',{style:'currency',currency:'USD',maximumFractionDigits:2});
+const loc = (v,c) => v == null ? '—' : v.toLocaleString('tr-TR',{style:'currency',currency:c,maximumFractionDigits:2});
+const pct = v => v == null ? '—' : (Math.abs(v)<0.005 && (v=0), (v>0?'+':'')) + v.toLocaleString('tr-TR',{maximumFractionDigits:2}) + '%';
+const cls = v => v > 0 ? 'up' : v < 0 ? 'dn' : '';
+const when = t => new Date(t).toLocaleString('tr-TR',{timeZone:'Indian/Maldives',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+const day = t => new Date(t).toLocaleDateString('tr-TR',{timeZone:'Indian/Maldives',day:'numeric',month:'long'});
+const ORDER = ['crypto','bist','us'];
+let DATA = null, current = null;
+let saved = null; try { saved = localStorage.getItem('tab'); } catch (e) {}
+
+function render(){
+  const P = DATA.portfolios, started = ORDER.filter(k => P[k]?.started);
+  const end = new Date(DATA.end_utc), first = started.map(k => new Date(P[k].start_utc)).sort((a,b)=>a-b)[0];
+  const total = started.reduce((s,k)=>s+P[k].value_usd,0), btot = started.reduce((s,k)=>s+(P[k].benchmark_value_usd||0),0);
+  const cap = DATA.start_capital_usd * started.length;
+  if (!started.length){ $('title').textContent = 'Deney henüz başlamadı'; }
+  else {
+    const diff = total - btot;
+    $('title').textContent = diff >= 0 ? `Yapay zekâ kıyasın ${usd(diff)} önünde` : `Yapay zekâ kıyasın ${usd(-diff)} gerisinde`;
+  }
+  const dayNo = first ? Math.max(1, Math.ceil((Date.now()-first)/864e5)) : 0;
+  const totalDays = first ? Math.round((end-first)/864e5) : 91;
+  $('meta').textContent = `Gün ${dayNo} / ${totalDays} · son güncelleme ${when(DATA.generated_utc)} (Maldivler)`;
+  $('totals').innerHTML = started.length ? `
+    <div class="tot"><div class="num">${usd(total)}</div><small>Yapay zekâ toplam · <b class="${cls(total-cap)}">${pct((total/cap-1)*100)}</b></small></div>
+    <div class="tot"><div class="num">${usd(btot)}</div><small>Al-tut kıyas toplamı · <b class="${cls(btot-cap)}">${pct((btot/cap-1)*100)}</b></small></div>` : '';
+  if (!current) current = (saved && P[saved]) ? saved : (started[0] || 'crypto');
+  $('tabs').innerHTML = ORDER.map(k => `<button role="tab" id="t-${k}" aria-selected="${k===current}" data-k="${k}">${esc(P[k].name)}${P[k].started ? ` <span class="${cls(P[k].return_pct)}">${pct(P[k].return_pct)}</span>` : ''}</button>`).join('');
+  renderPanel();
+}
+
+function renderPanel(){
+  const p = DATA.portfolios[current], el = $('panel');
+  if (!p.started){ el.innerHTML = `<p class="empty">${esc(p.name)} portföyü ${day(p.planned_start_utc)} sabahı başlıyor.</p>`; return; }
+  const trades = (p.trades||[]).slice().reverse();
+  const views = DATA.views.filter(v => v.p === current).slice(-5).reverse();
+  el.innerHTML = `
+    <div class="kpis">
+      <div class="kpi"><div class="num">${usd(p.value_usd)}</div><span class="${cls(p.return_pct)}">${pct(p.return_pct)}</span> <span class="mut">yapay zekâ</span></div>
+      <div class="kpi"><div class="num">${usd(p.benchmark_value_usd)}</div><span class="${cls(p.benchmark_return_pct)}">${pct(p.benchmark_return_pct)}</span> <span class="mut">${esc(p.benchmark)}</span></div>
+      <div class="kpi"><div class="num">${p.trade_count}</div><span class="mut">gerçekleşen işlem</span></div>
+    </div>
+    <div class="fig" id="fig"><svg id="chart" role="img" aria-label="Portföy değeri ve kıyas"></svg></div>
+    <div class="legend"><span><i style="background:var(--ink)"></i>Yapay zekâ</span><span class="mut"><i style="background:var(--mut);height:2px"></i>${esc(p.benchmark)}</span></div>
+    <h2>Pozisyonlar</h2>
+    <div class="rows">${p.positions.length ? p.positions.map(x => `
+      <div class="pos"><b>${esc(x.symbol)}</b><div class="bar"><b style="width:${Math.min(100,x.weight_pct*5)}%"></b></div><span class="r">%${esc(x.weight_pct)}</span></div>`).join('') : '<p class="mut">Pozisyon yok.</p>'}
+      <div class="pos"><b>Nakit</b><div class="bar"><b style="width:${Math.min(100,p.cash_local/p.value_local*100)}%;background:var(--mut)"></b></div><span class="r">${loc(p.cash_local,p.currency)}</span></div>
+    </div>
+    ${views.length ? `<h2>Yapay zekânın görüşü</h2>${views.map(v => `<div class="view"><small class="mut">${esc(v.date)}</small><div>${esc(v.view)}</div></div>`).join('')}` : ''}
+    <h2>İşlem defteri</h2>
+    ${trades.length ? trades.map(t => `
+      <div class="trade"><div class="h"><span>${t.side==='buy'?'Al':'Sat'} ${esc(t.symbol)}</span><span class="tag ${esc(t.status)}">${{filled:'gerçekleşti',pending:'bekliyor',rejected:'reddedildi',expired:'süresi doldu'}[t.status]||esc(t.status)}</span></div>
+        ${t.status==='filled' ? `<small class="mut">${esc(t.qty)} × ${loc(t.price,p.currency)} · ${when(t.filled_utc)}</small>` : ''}
+        <p>${esc(t.reason)}</p>${t.note ? `<small class="mut">${esc(t.note)}</small>` : ''}</div>`).join('') : '<p class="mut">Henüz işlem yok.</p>'}
+    ${p.pending_orders?.length ? `<h2>Bekleyen emirler</h2>${p.pending_orders.map(o => `<div class="trade"><div class="h"><span>${o.side==='buy'?'Al':'Sat'} ${esc(o.symbol)}</span><span class="tag pending">bekliyor</span></div><p>${esc(o.reason)}</p></div>`).join('')}` : ''}`;
+  const s = $('chart');
+  const pts = DATA.history.filter(h => h.p === current).map(h => ({t:new Date(h.t), v:h.v, b:h.b}));
+  const draw = () => {
+    const W = s.clientWidth, H = s.clientHeight, pad = {l:52,r:12,t:14,b:26};
+    if (pts.length < 2){ s.innerHTML = `<text x="${W/2}" y="${H/2}" text-anchor="middle" fill="currentColor" opacity=".6" font-size="14">Grafik birkaç veri noktasından sonra görünecek</text>`; return; }
+    const vals = pts.flatMap(p => [p.v, p.b]).filter(v => v != null).concat([DATA.start_capital_usd]);
+    let lo = Math.min(...vals), hi = Math.max(...vals); const m = (hi-lo)*.12 || 5; lo -= m; hi += m;
+    const t0 = pts[0].t, t1 = pts[pts.length-1].t;
+    const x = t => pad.l + (W-pad.l-pad.r) * ((t-t0)/((t1-t0)||1)), y = v => pad.t + (H-pad.t-pad.b) * (1-(v-lo)/(hi-lo));
+    const path = k => pts.filter(p => p[k] != null).map((p,i) => `${i?'L':'M'}${x(p.t).toFixed(1)},${y(p[k]).toFixed(1)}`).join('');
+    const ticks = [lo+(hi-lo)*.15, (lo+hi)/2, hi-(hi-lo)*.15];
+    s.innerHTML = `
+      <line x1="${pad.l}" x2="${W-pad.r}" y1="${y(DATA.start_capital_usd)}" y2="${y(DATA.start_capital_usd)}" stroke="currentColor" opacity=".25" stroke-dasharray="4 4"/>
+      ${ticks.map(v => `<text x="${pad.l-8}" y="${y(v)+4}" text-anchor="end" font-size="12" fill="currentColor" opacity=".6">${Math.round(v)} $</text>`).join('')}
+      ${W > 520 ? `<text x="${pad.l}" y="${H-6}" font-size="12" fill="currentColor" opacity=".6">${day(t0)}</text><text x="${W-pad.r}" y="${H-6}" text-anchor="end" font-size="12" fill="currentColor" opacity=".6">${day(t1)}</text>` : ''}
+      <path d="${path('b')}" fill="none" stroke="var(--mut)" stroke-width="2"/>
+      <path d="${path('v')}" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/>`;
+  };
+  const ro = new ResizeObserver(draw); ro.observe(s);
+}
+
+$('tabs').addEventListener('click', e => {
+  const b = e.target.closest('button[data-k]'); if (!b) return;
+  current = b.dataset.k; try { localStorage.setItem('tab', current); } catch (err) {}
+  render();
+});
+
+async function load(){
+  try {
+    const r = await fetch('data.json?ts=' + Date.now(), {cache:'no-store'});
+    if (!r.ok) throw new Error(r.status);
+    DATA = await r.json(); render();
+  } catch (e) {
+    if (!DATA){ $('title').textContent = 'Veri henüz hazır değil'; $('meta').textContent = 'Motor ilk kez çalıştığında burası dolacak.'; }
+  }
+}
+load(); setInterval(load, 300000);
+}
+</script>
+</body>
+</html>

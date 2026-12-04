@@ -231,16 +231,21 @@ def bench_price(pkey: str) -> float | None:
     return px / fx_try() if p["currency"] == "TRY" else px  # benchmark tracked in USD
 
 
-def init_state(now: datetime) -> dict:
-    st = {"created_utc": iso(now), "ingested_files": [], "portfolios": {}}
+def p_start(pkey: str) -> datetime:
+    return parse_iso(CFG["portfolios"][pkey].get("start_utc", CFG["start_utc"]))
+
+
+def start_due_portfolios(st: dict, now: datetime) -> None:
     cap = CFG["start_capital_usd"]
     for pkey, p in CFG["portfolios"].items():
+        if pkey in st["portfolios"] or now < p_start(pkey):
+            continue
         cash = cap * fx_try() if p["currency"] == "TRY" else cap
         st["portfolios"][pkey] = {
-            "cash": round(cash, 2), "positions": {}, "pending": [], "trades": [],
+            "start_utc": iso(now), "cash": round(cash, 2), "positions": {}, "pending": [], "trades": [],
             "benchmark_start_usd": bench_price(pkey),
         }
-    return st
+        print(f"{p['name']} portföyü başlatıldı.")
 
 
 # ---------------------------------------------------------------- orders
@@ -403,7 +408,7 @@ def summarize(st: dict, now: datetime) -> dict:
                               "value_local": round(qty * px, 2),
                               "weight_pct": round(qty * px / val_local * 100, 1) if val_local else 0})
         summ["portfolios"][pkey] = {
-            "name": p["name"], "currency": p["currency"],
+            "name": p["name"], "currency": p["currency"], "start_utc": pf.get("start_utc", st["created_utc"]),
             "value_local": round(val_local, 2), "value_usd": round(val_usd, 2),
             "return_pct": round((val_usd / CFG["start_capital_usd"] - 1) * 100, 2),
             "benchmark": p["benchmark_label"],
@@ -426,6 +431,37 @@ def summarize(st: dict, now: datetime) -> dict:
     return summ
 
 
+def write_dashboard_data(summ: dict | None, st: dict, now: datetime) -> None:
+    """docs/data.json — read by the GitHub Pages dashboard (docs/index.html)."""
+    hist = []
+    if os.path.exists(HISTORY_PATH):
+        for r in csv.DictReader(open(HISTORY_PATH, encoding="utf-8")):
+            hist.append({"t": r["time_utc"], "p": r["portfolio"], "v": float(r["value_usd"]),
+                         "b": float(r["benchmark_value_usd"]) if r["benchmark_value_usd"] else None})
+    views = []
+    for path in sorted(glob.glob(os.path.join(ROOT, "orders", "*.json")))[-90:]:
+        try:
+            doc = json.load(open(path, encoding="utf-8"))
+        except Exception:  # noqa: BLE001
+            continue
+        for pkey, block in (doc.get("portfolios") or {}).items():
+            if block.get("view"):
+                views.append({"date": os.path.basename(path)[:-5], "p": pkey, "view": block["view"]})
+    ports = {}
+    for pkey, p in CFG["portfolios"].items():
+        base = {"name": p["name"], "currency": p["currency"], "benchmark": p["benchmark_label"],
+                "planned_start_utc": iso(p_start(pkey)), "started": False}
+        if summ and pkey in summ["portfolios"]:
+            base.update(summ["portfolios"][pkey])
+            base["started"] = True
+            base["trades"] = st["portfolios"][pkey]["trades"][-200:]
+        ports[pkey] = base
+    out = {"generated_utc": iso(now), "usdtry": round(fx_try(), 4), "end_utc": CFG["end_utc"],
+           "start_capital_usd": CFG["start_capital_usd"], "portfolios": ports,
+           "history": hist, "views": views}
+    save_json(os.path.join(ROOT, "docs", "data.json"), out)
+
+
 def main() -> None:
     global MARKET
     now = now_utc()
@@ -433,19 +469,19 @@ def main() -> None:
     if CFG["fx_symbol"] not in MARKET["yahoo"]:
         sys.exit("USD/TRY kuru alınamadı — çalıştırma durduruldu")
     write_market(now)
-    st = load_state()
-    if st is None:
-        if now < parse_iso(CFG["start_utc"]):
-            print("Deney henüz başlamadı; sadece piyasa verisi yazıldı.")
-            return
-        st = init_state(now)
-        print("Portföyler başlatıldı.")
+    st = load_state() or {"created_utc": iso(now), "ingested_files": [], "portfolios": {}}
+    start_due_portfolios(st, now)
+    if not st["portfolios"]:
+        print("Deney henüz başlamadı; sadece piyasa verisi yazıldı.")
+        write_dashboard_data(None, st, now)
+        return
     if now <= parse_iso(CFG["end_utc"]):
         ingest_orders(st, now)
         for pkey, pf in st["portfolios"].items():
             execute(pkey, pf, now)
     save_json(STATE_PATH, st)
     summ = summarize(st, now)
+    write_dashboard_data(summ, st, now)
     for pkey, s in summ["portfolios"].items():
         print(f"{s['name']}: ${s['value_usd']} ({s['return_pct']:+}%) | {s['benchmark']}: "
               f"${s['benchmark_value_usd']} ({s['benchmark_return_pct']}%)")

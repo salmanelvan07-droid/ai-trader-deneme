@@ -31,7 +31,7 @@ jobs:
         run: |
           git config user.name "ai-trader-engine"
           git config user.email "actions@users.noreply.github.com"
-          git add data state
+          git add data state docs
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "engine: $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
