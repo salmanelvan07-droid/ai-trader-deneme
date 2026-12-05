@@ -1,14 +1,15 @@
 {
   "created_utc": "2026-12-04T19:47:35Z",
   "ingested_files": [
-    "2026-12-05.json"
+    "2026-12-05.json",
+    "2026-12-05-sabah.json"
   ],
   "portfolios": {
     "crypto": {
       "start_utc": "2026-12-04T19:47:35Z",
-      "cash": 399.935,
+      "cash": 375.4496,
       "positions": {
-        "BTC": 0.00153,
+        "BTC": 0.002087,
         "ETH": 0.016157
       },
       "pending": [],
@@ -40,12 +41,26 @@
           "fee": 0.025,
           "filled_utc": "2026-12-04T19:47:35Z",
           "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "BTC",
+          "amount_pct": 5,
+          "reason": "İkinci kademe: ilk alımdan ~%10 aşağıda maliyet ortalaması; ağırlık %20 sınırının altında (~%19) kalır.",
+          "id": "2026-12-05-sabah-crypto-1",
+          "created_utc": "2026-12-05T02:55:00Z",
+          "status": "filled",
+          "qty": 0.000557,
+          "price": 43915.43,
+          "fee": 0.0245,
+          "filled_utc": "2026-12-05T02:48:59Z",
+          "note": null
         }
       ],
       "benchmark_start_usd": 49000.21,
       "meta": {
         "BTC": {
-          "avg_cost": 49000.21,
+          "avg_cost": 47643.131677,
           "stop_pct": 15
         },
         "ETH": {

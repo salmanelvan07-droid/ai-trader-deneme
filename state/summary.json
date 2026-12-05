@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-05T01:37:32Z",
+  "generated_utc": "2026-12-05T02:48:59Z",
   "usdtry": 50.9838,
   "start_utc": "2026-12-04T19:47:35Z",
   "portfolios": {
@@ -7,35 +7,35 @@
       "name": "Kripto",
       "currency": "USD",
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 489.91,
-      "value_usd": 489.91,
-      "return_pct": -2.02,
+      "value_local": 489.4,
+      "value_usd": 489.4,
+      "return_pct": -2.12,
       "benchmark": "BTC al-tut",
       "benchmark_start_usd": 49000.21,
-      "benchmark_value_usd": 451.17,
-      "benchmark_return_pct": -9.77,
-      "cash_local": 399.94,
+      "benchmark_value_usd": 448.11,
+      "benchmark_return_pct": -10.38,
+      "cash_local": 375.45,
       "positions": [
         {
           "symbol": "BTC",
-          "qty": 0.00153,
-          "price": 44215.09,
-          "avg_cost": 49000.21,
+          "qty": 0.002087,
+          "price": 43915.43,
+          "avg_cost": 47643.131677,
           "stop_pct": 15,
-          "stop_price": 41650.1785,
-          "pnl_pct": -9.77,
-          "value_local": 67.65,
-          "weight_pct": 13.8
+          "stop_price": 40496.6619,
+          "pnl_pct": -7.82,
+          "value_local": 91.65,
+          "weight_pct": 18.7
         },
         {
           "symbol": "ETH",
           "qty": 0.016157,
-          "price": 1381.89,
+          "price": 1380.09,
           "avg_cost": 1546.99,
           "stop_pct": 15,
           "stop_price": 1314.9415,
-          "pnl_pct": -10.67,
-          "value_local": 22.33,
+          "pnl_pct": -10.79,
+          "value_local": 22.3,
           "weight_pct": 4.6
         }
       ],
@@ -68,9 +68,23 @@
           "fee": 0.025,
           "filled_utc": "2026-12-04T19:47:35Z",
           "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "BTC",
+          "amount_pct": 5,
+          "reason": "İkinci kademe: ilk alımdan ~%10 aşağıda maliyet ortalaması; ağırlık %20 sınırının altında (~%19) kalır.",
+          "id": "2026-12-05-sabah-crypto-1",
+          "created_utc": "2026-12-05T02:55:00Z",
+          "status": "filled",
+          "qty": 0.000557,
+          "price": 43915.43,
+          "fee": 0.0245,
+          "filled_utc": "2026-12-05T02:48:59Z",
+          "note": null
         }
       ],
-      "trade_count": 2
+      "trade_count": 3
     }
   }
 }
