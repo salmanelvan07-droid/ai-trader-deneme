@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-05T10:04:32Z",
+  "generated_utc": "2026-12-05T11:04:31Z",
   "usdtry": 50.9838,
   "end_utc": "2027-03-08T00:00:00Z",
   "start_capital_usd": 500,
@@ -25,34 +25,34 @@
       "planned_start_utc": "2026-12-04T19:45:00Z",
       "started": true,
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 491.43,
-      "value_usd": 491.43,
-      "return_pct": -1.71,
+      "value_local": 489.23,
+      "value_usd": 489.23,
+      "return_pct": -2.15,
       "benchmark_start_usd": 49000.21,
-      "benchmark_value_usd": 456.48,
-      "benchmark_return_pct": -8.7,
+      "benchmark_value_usd": 446.23,
+      "benchmark_return_pct": -10.75,
       "cash_local": 375.45,
       "positions": [
         {
           "symbol": "BTC",
           "qty": 0.002087,
-          "price": 44735.43,
+          "price": 43731.21,
           "avg_cost": 47643.131677,
           "stop_pct": 15,
           "stop_price": 40496.6619,
-          "pnl_pct": -6.1,
-          "value_local": 93.36,
-          "weight_pct": 19.0
+          "pnl_pct": -8.21,
+          "value_local": 91.27,
+          "weight_pct": 18.7
         },
         {
           "symbol": "ETH",
           "qty": 0.016157,
-          "price": 1399.85,
+          "price": 1393.47,
           "avg_cost": 1546.99,
           "stop_pct": 15,
           "stop_price": 1314.9415,
-          "pnl_pct": -9.51,
-          "value_local": 22.62,
+          "pnl_pct": -9.92,
+          "value_local": 22.51,
           "weight_pct": 4.6
         }
       ],
@@ -226,6 +226,12 @@
       "p": "crypto",
       "v": 491.43,
       "b": 456.48
+    },
+    {
+      "t": "2026-12-05T11:04:31Z",
+      "p": "crypto",
+      "v": 489.23,
+      "b": 446.23
     }
   ],
   "views": [
