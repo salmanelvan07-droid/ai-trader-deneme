@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-12-05T02:55:00Z",
+  "portfolios": {
+    "crypto": {
+      "view": "BTC 5 günde %26 düştü, RSI14 ~12 ile aşırı satımda ama hacim ortalamanın yarısı; henüz teslimiyet hacmi yok. Fed (9 Aralık) öncesi nakit ağırlığını koruyup kademeli girişe küçük bir ikinci adımla devam ediyorum.",
+      "orders": [
+        {"side": "buy", "symbol": "BTC", "amount_pct": 5, "reason": "İkinci kademe: ilk alımdan ~%10 aşağıda maliyet ortalaması; ağırlık %20 sınırının altında (~%19) kalır."}
+      ]
+    }
+  }
+}
