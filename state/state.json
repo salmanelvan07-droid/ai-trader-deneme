@@ -7,10 +7,9 @@
   "portfolios": {
     "crypto": {
       "start_utc": "2026-12-04T19:47:35Z",
-      "cash": 375.4496,
+      "cash": 396.1336,
       "positions": {
-        "BTC": 0.002087,
-        "ETH": 0.016157
+        "BTC": 0.002087
       },
       "pending": [],
       "trades": [
@@ -55,16 +54,25 @@
           "fee": 0.0245,
           "filled_utc": "2026-12-05T02:48:59Z",
           "note": null
+        },
+        {
+          "id": "stop-2026-12-05T13:16:32Z-crypto-ETH",
+          "side": "sell",
+          "symbol": "ETH",
+          "status": "filled",
+          "qty": 0.016157,
+          "price": 1281.47,
+          "fee": 0.0207,
+          "filled_utc": "2026-12-05T13:16:32Z",
+          "created_utc": "2026-12-05T13:16:32Z",
+          "auto": "stop",
+          "reason": "Zarar durdurma: fiyat ortalama maliyetin %15 altına indi."
         }
       ],
       "benchmark_start_usd": 49000.21,
       "meta": {
         "BTC": {
           "avg_cost": 47643.131677,
-          "stop_pct": 15
-        },
-        "ETH": {
-          "avg_cost": 1546.99,
           "stop_pct": 15
         }
       }

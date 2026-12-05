@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-05T12:00:18Z",
+  "generated_utc": "2026-12-05T13:16:32Z",
   "usdtry": 50.9838,
   "start_utc": "2026-12-04T19:47:35Z",
   "portfolios": {
@@ -7,36 +7,25 @@
       "name": "Kripto",
       "currency": "USD",
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 488.29,
-      "value_usd": 488.29,
-      "return_pct": -2.34,
+      "value_local": 483.42,
+      "value_usd": 483.42,
+      "return_pct": -3.32,
       "benchmark": "BTC al-tut",
       "benchmark_start_usd": 49000.21,
-      "benchmark_value_usd": 442.93,
-      "benchmark_return_pct": -11.41,
-      "cash_local": 375.45,
+      "benchmark_value_usd": 426.78,
+      "benchmark_return_pct": -14.64,
+      "cash_local": 396.13,
       "positions": [
         {
           "symbol": "BTC",
           "qty": 0.002087,
-          "price": 43407.14,
+          "price": 41824.92,
           "avg_cost": 47643.131677,
           "stop_pct": 15,
           "stop_price": 40496.6619,
-          "pnl_pct": -8.89,
-          "value_local": 90.59,
-          "weight_pct": 18.6
-        },
-        {
-          "symbol": "ETH",
-          "qty": 0.016157,
-          "price": 1377.16,
-          "avg_cost": 1546.99,
-          "stop_pct": 15,
-          "stop_price": 1314.9415,
-          "pnl_pct": -10.98,
-          "value_local": 22.25,
-          "weight_pct": 4.6
+          "pnl_pct": -12.21,
+          "value_local": 87.29,
+          "weight_pct": 18.1
         }
       ],
       "pending_orders": [],
@@ -82,9 +71,22 @@
           "fee": 0.0245,
           "filled_utc": "2026-12-05T02:48:59Z",
           "note": null
+        },
+        {
+          "id": "stop-2026-12-05T13:16:32Z-crypto-ETH",
+          "side": "sell",
+          "symbol": "ETH",
+          "status": "filled",
+          "qty": 0.016157,
+          "price": 1281.47,
+          "fee": 0.0207,
+          "filled_utc": "2026-12-05T13:16:32Z",
+          "created_utc": "2026-12-05T13:16:32Z",
+          "auto": "stop",
+          "reason": "Zarar durdurma: fiyat ortalama maliyetin %15 altına indi."
         }
       ],
-      "trade_count": 3
+      "trade_count": 4
     }
   }
 }
