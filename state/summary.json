@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-06T01:24:59Z",
+  "generated_utc": "2026-12-06T02:45:12Z",
   "usdtry": 50.9838,
   "start_utc": "2026-12-04T19:47:35Z",
   "portfolios": {
@@ -7,25 +7,36 @@
       "name": "Kripto",
       "currency": "USD",
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 486.96,
-      "value_usd": 486.96,
-      "return_pct": -2.61,
+      "value_local": 487.37,
+      "value_usd": 487.37,
+      "return_pct": -2.53,
       "benchmark": "BTC al-tut",
       "benchmark_start_usd": 49000.21,
-      "benchmark_value_usd": 444.1,
-      "benchmark_return_pct": -11.18,
-      "cash_local": 396.13,
+      "benchmark_value_usd": 446.19,
+      "benchmark_return_pct": -10.76,
+      "cash_local": 371.74,
       "positions": [
         {
           "symbol": "BTC",
           "qty": 0.002087,
-          "price": 43521.96,
+          "price": 43727.04,
           "avg_cost": 47643.131677,
           "stop_pct": 15,
           "stop_price": 40496.6619,
-          "pnl_pct": -8.65,
-          "value_local": 90.83,
+          "pnl_pct": -8.22,
+          "value_local": 91.26,
           "weight_pct": 18.7
+        },
+        {
+          "symbol": "ETH",
+          "qty": 0.017847,
+          "price": 1365.42,
+          "avg_cost": 1365.42,
+          "stop_pct": 15.0,
+          "stop_price": 1160.607,
+          "pnl_pct": 0.0,
+          "value_local": 24.37,
+          "weight_pct": 5.0
         }
       ],
       "pending_orders": [],
@@ -84,9 +95,24 @@
           "created_utc": "2026-12-05T13:16:32Z",
           "auto": "stop",
           "reason": "Zarar durdurma: fiyat ortalama maliyetin %15 altına indi."
+        },
+        {
+          "side": "buy",
+          "symbol": "ETH",
+          "amount_pct": 5,
+          "stop_pct": 15,
+          "reason": "Dün stop'la 1.281 $'dan çıkmıştık; fiyat ~%5 yukarıda (1.349 $) ve 52 hafta dibinin hemen üstünde, RSI ~10. Küçük yeniden giriş, %15 stop ile.",
+          "id": "2026-12-06-crypto-1",
+          "created_utc": "2026-12-06T02:44:00Z",
+          "status": "filled",
+          "qty": 0.017847,
+          "price": 1365.42,
+          "fee": 0.0244,
+          "filled_utc": "2026-12-06T02:45:12Z",
+          "note": null
         }
       ],
-      "trade_count": 4
+      "trade_count": 5
     }
   }
 }

@@ -2,14 +2,16 @@
   "created_utc": "2026-12-04T19:47:35Z",
   "ingested_files": [
     "2026-12-05.json",
-    "2026-12-05-sabah.json"
+    "2026-12-05-sabah.json",
+    "2026-12-06.json"
   ],
   "portfolios": {
     "crypto": {
       "start_utc": "2026-12-04T19:47:35Z",
-      "cash": 396.1336,
+      "cash": 371.7406,
       "positions": {
-        "BTC": 0.002087
+        "BTC": 0.002087,
+        "ETH": 0.017847
       },
       "pending": [],
       "trades": [
@@ -67,6 +69,21 @@
           "created_utc": "2026-12-05T13:16:32Z",
           "auto": "stop",
           "reason": "Zarar durdurma: fiyat ortalama maliyetin %15 altına indi."
+        },
+        {
+          "side": "buy",
+          "symbol": "ETH",
+          "amount_pct": 5,
+          "stop_pct": 15,
+          "reason": "Dün stop'la 1.281 $'dan çıkmıştık; fiyat ~%5 yukarıda (1.349 $) ve 52 hafta dibinin hemen üstünde, RSI ~10. Küçük yeniden giriş, %15 stop ile.",
+          "id": "2026-12-06-crypto-1",
+          "created_utc": "2026-12-06T02:44:00Z",
+          "status": "filled",
+          "qty": 0.017847,
+          "price": 1365.42,
+          "fee": 0.0244,
+          "filled_utc": "2026-12-06T02:45:12Z",
+          "note": null
         }
       ],
       "benchmark_start_usd": 49000.21,
@@ -74,6 +91,10 @@
         "BTC": {
           "avg_cost": 47643.131677,
           "stop_pct": 15
+        },
+        "ETH": {
+          "avg_cost": 1365.42,
+          "stop_pct": 15.0
         }
       }
     }
