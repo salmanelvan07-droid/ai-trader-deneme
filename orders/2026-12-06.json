@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-12-06T02:44:00Z",
+  "portfolios": {
+    "crypto": {
+      "view": "BTC 43.5 bin $ ile 52 hafta dibine çok yakın, RSI14 ~9 (aşırı satım); bugün +%1 küçük tepki var ama ETF çıkışları ve risk iştahı zayıf, dip teyidi yok. BTC ağırlığı %19 civarında, sınırda; ek alım yok. Nakit ~%81, Fed (9 Aralık) öncesi kademeli kalıyorum.",
+      "orders": [
+        {"side": "buy", "symbol": "ETH", "amount_pct": 5, "stop_pct": 15, "reason": "Dün stop'la 1.281 $'dan çıkmıştık; fiyat ~%5 yukarıda (1.349 $) ve 52 hafta dibinin hemen üstünde, RSI ~10. Küçük yeniden giriş, %15 stop ile."}
+      ]
+    }
+  }
+}
