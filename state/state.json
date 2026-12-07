@@ -101,9 +101,14 @@
     },
     "bist": {
       "start_utc": "2026-12-07T01:27:53Z",
-      "cash": 25507.65,
-      "positions": {},
-      "pending": [
+      "cash": 18710.8335,
+      "positions": {
+        "THYAO": 8.0,
+        "BIMAS": 6.0,
+        "CCOLA": 25.0
+      },
+      "pending": [],
+      "trades": [
         {
           "side": "buy",
           "symbol": "THYAO",
@@ -112,7 +117,12 @@
           "reason": "Endeks düşerken SMA50 üstünde, 20 günde +%6; göreli güç ve döviz geliri.",
           "id": "2026-12-07-bist-1",
           "created_utc": "2026-12-07T02:55:00Z",
-          "status": "pending"
+          "status": "filled",
+          "qty": 8.0,
+          "price": 315.75,
+          "fee": 5.052,
+          "filled_utc": "2026-12-07T07:00:00Z",
+          "note": null
         },
         {
           "side": "buy",
@@ -122,7 +132,12 @@
           "reason": "Savunmacı perakende, 52 hafta dibinin çok üstünde; zayıf piyasada dengeleyici.",
           "id": "2026-12-07-bist-2",
           "created_utc": "2026-12-07T02:55:00Z",
-          "status": "pending"
+          "status": "filled",
+          "qty": 6.0,
+          "price": 371.0,
+          "fee": 4.452,
+          "filled_utc": "2026-12-07T07:00:00Z",
+          "note": null
         },
         {
           "side": "buy",
@@ -132,12 +147,29 @@
           "reason": "SMA20/50 üstünde, 20 günde +%11, hacim destekli yükseliş trendi.",
           "id": "2026-12-07-bist-3",
           "created_utc": "2026-12-07T02:55:00Z",
-          "status": "pending"
+          "status": "filled",
+          "qty": 25.0,
+          "price": 81.25,
+          "fee": 4.0625,
+          "filled_utc": "2026-12-07T07:00:00Z",
+          "note": null
         }
       ],
-      "trades": [],
       "benchmark_start_usd": 214.10243278519116,
-      "meta": {}
+      "meta": {
+        "THYAO": {
+          "avg_cost": 315.75,
+          "stop_pct": 10.0
+        },
+        "BIMAS": {
+          "avg_cost": 371.0,
+          "stop_pct": 10.0
+        },
+        "CCOLA": {
+          "avg_cost": 81.25,
+          "stop_pct": 10.0
+        }
+      }
     },
     "us": {
       "start_utc": "2026-12-07T01:27:53Z",
