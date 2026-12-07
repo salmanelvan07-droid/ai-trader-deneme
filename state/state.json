@@ -3,7 +3,8 @@
   "ingested_files": [
     "2026-12-05.json",
     "2026-12-05-sabah.json",
-    "2026-12-06.json"
+    "2026-12-06.json",
+    "2026-12-07.json"
   ],
   "portfolios": {
     "crypto": {
@@ -102,7 +103,38 @@
       "start_utc": "2026-12-07T01:27:53Z",
       "cash": 25507.65,
       "positions": {},
-      "pending": [],
+      "pending": [
+        {
+          "side": "buy",
+          "symbol": "THYAO",
+          "amount_pct": 10,
+          "stop_pct": 10,
+          "reason": "Endeks düşerken SMA50 üstünde, 20 günde +%6; göreli güç ve döviz geliri.",
+          "id": "2026-12-07-bist-1",
+          "created_utc": "2026-12-07T02:55:00Z",
+          "status": "pending"
+        },
+        {
+          "side": "buy",
+          "symbol": "BIMAS",
+          "amount_pct": 10,
+          "stop_pct": 10,
+          "reason": "Savunmacı perakende, 52 hafta dibinin çok üstünde; zayıf piyasada dengeleyici.",
+          "id": "2026-12-07-bist-2",
+          "created_utc": "2026-12-07T02:55:00Z",
+          "status": "pending"
+        },
+        {
+          "side": "buy",
+          "symbol": "CCOLA",
+          "amount_pct": 8,
+          "stop_pct": 10,
+          "reason": "SMA20/50 üstünde, 20 günde +%11, hacim destekli yükseliş trendi.",
+          "id": "2026-12-07-bist-3",
+          "created_utc": "2026-12-07T02:55:00Z",
+          "status": "pending"
+        }
+      ],
       "trades": [],
       "benchmark_start_usd": 214.10243278519116,
       "meta": {}
@@ -111,7 +143,38 @@
       "start_utc": "2026-12-07T01:27:53Z",
       "cash": 500,
       "positions": {},
-      "pending": [],
+      "pending": [
+        {
+          "side": "buy",
+          "symbol": "SPY",
+          "amount_pct": 15,
+          "stop_pct": 8,
+          "reason": "Kıyas endeksiyle çekirdek pozisyon; takip hatasını azaltır.",
+          "id": "2026-12-07-us-1",
+          "created_utc": "2026-12-07T02:55:00Z",
+          "status": "pending"
+        },
+        {
+          "side": "buy",
+          "symbol": "BRK-B",
+          "amount_pct": 10,
+          "stop_pct": 10,
+          "reason": "60 günde +%15, SMA50 üstünde; teknoloji satışlarına karşı savunmacı.",
+          "id": "2026-12-07-us-2",
+          "created_utc": "2026-12-07T02:55:00Z",
+          "status": "pending"
+        },
+        {
+          "side": "buy",
+          "symbol": "V",
+          "amount_pct": 10,
+          "stop_pct": 10,
+          "reason": "52 hafta zirvesine yakın güçlü trend, teknoloji dışı kalite.",
+          "id": "2026-12-07-us-3",
+          "created_utc": "2026-12-07T02:55:00Z",
+          "status": "pending"
+        }
+      ],
       "trades": [],
       "benchmark_start_usd": 728.0800170898438,
       "meta": {}

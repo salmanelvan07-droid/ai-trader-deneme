@@ -1,42 +1,42 @@
 {
-  "generated_utc": "2026-12-07T01:27:53Z",
-  "usdtry": 51.0153,
+  "generated_utc": "2026-12-07T02:48:42Z",
+  "usdtry": 51.0116,
   "start_utc": "2026-12-04T19:47:35Z",
   "portfolios": {
     "crypto": {
       "name": "Kripto",
       "currency": "USD",
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 493.49,
-      "value_usd": 493.49,
-      "return_pct": -1.3,
+      "value_local": 496.16,
+      "value_usd": 496.16,
+      "return_pct": -0.77,
       "benchmark": "BTC al-tut",
       "benchmark_start_usd": 49000.21,
-      "benchmark_value_usd": 470.42,
-      "benchmark_return_pct": -5.92,
+      "benchmark_value_usd": 480.67,
+      "benchmark_return_pct": -3.87,
       "cash_local": 371.74,
       "positions": [
         {
           "symbol": "BTC",
           "qty": 0.002087,
-          "price": 46101.49,
+          "price": 47105.82,
           "avg_cost": 47643.131677,
           "stop_pct": 15,
           "stop_price": 40496.6619,
-          "pnl_pct": -3.24,
-          "value_local": 96.21,
-          "weight_pct": 19.5
+          "pnl_pct": -1.13,
+          "value_local": 98.31,
+          "weight_pct": 19.8
         },
         {
           "symbol": "ETH",
           "qty": 0.017847,
-          "price": 1431.0,
+          "price": 1463.2,
           "avg_cost": 1365.42,
           "stop_pct": 15.0,
           "stop_price": 1160.607,
-          "pnl_pct": 4.8,
-          "value_local": 25.54,
-          "weight_pct": 5.2
+          "pnl_pct": 7.16,
+          "value_local": 26.11,
+          "weight_pct": 5.3
         }
       ],
       "pending_orders": [],
@@ -119,15 +119,46 @@
       "currency": "TRY",
       "start_utc": "2026-12-07T01:27:53Z",
       "value_local": 25507.65,
-      "value_usd": 500.0,
-      "return_pct": -0.0,
+      "value_usd": 500.04,
+      "return_pct": 0.01,
       "benchmark": "BIST 100",
       "benchmark_start_usd": 214.10243278519116,
-      "benchmark_value_usd": 500.0,
-      "benchmark_return_pct": 0.0,
+      "benchmark_value_usd": 500.04,
+      "benchmark_return_pct": 0.01,
       "cash_local": 25507.65,
       "positions": [],
-      "pending_orders": [],
+      "pending_orders": [
+        {
+          "side": "buy",
+          "symbol": "THYAO",
+          "amount_pct": 10,
+          "stop_pct": 10,
+          "reason": "Endeks düşerken SMA50 üstünde, 20 günde +%6; göreli güç ve döviz geliri.",
+          "id": "2026-12-07-bist-1",
+          "created_utc": "2026-12-07T02:55:00Z",
+          "status": "pending"
+        },
+        {
+          "side": "buy",
+          "symbol": "BIMAS",
+          "amount_pct": 10,
+          "stop_pct": 10,
+          "reason": "Savunmacı perakende, 52 hafta dibinin çok üstünde; zayıf piyasada dengeleyici.",
+          "id": "2026-12-07-bist-2",
+          "created_utc": "2026-12-07T02:55:00Z",
+          "status": "pending"
+        },
+        {
+          "side": "buy",
+          "symbol": "CCOLA",
+          "amount_pct": 8,
+          "stop_pct": 10,
+          "reason": "SMA20/50 üstünde, 20 günde +%11, hacim destekli yükseliş trendi.",
+          "id": "2026-12-07-bist-3",
+          "created_utc": "2026-12-07T02:55:00Z",
+          "status": "pending"
+        }
+      ],
       "recent_trades": [],
       "trade_count": 0
     },
@@ -144,7 +175,38 @@
       "benchmark_return_pct": 0.0,
       "cash_local": 500,
       "positions": [],
-      "pending_orders": [],
+      "pending_orders": [
+        {
+          "side": "buy",
+          "symbol": "SPY",
+          "amount_pct": 15,
+          "stop_pct": 8,
+          "reason": "Kıyas endeksiyle çekirdek pozisyon; takip hatasını azaltır.",
+          "id": "2026-12-07-us-1",
+          "created_utc": "2026-12-07T02:55:00Z",
+          "status": "pending"
+        },
+        {
+          "side": "buy",
+          "symbol": "BRK-B",
+          "amount_pct": 10,
+          "stop_pct": 10,
+          "reason": "60 günde +%15, SMA50 üstünde; teknoloji satışlarına karşı savunmacı.",
+          "id": "2026-12-07-us-2",
+          "created_utc": "2026-12-07T02:55:00Z",
+          "status": "pending"
+        },
+        {
+          "side": "buy",
+          "symbol": "V",
+          "amount_pct": 10,
+          "stop_pct": 10,
+          "reason": "52 hafta zirvesine yakın güçlü trend, teknoloji dışı kalite.",
+          "id": "2026-12-07-us-3",
+          "created_utc": "2026-12-07T02:55:00Z",
+          "status": "pending"
+        }
+      ],
       "recent_trades": [],
       "trade_count": 0
     }
