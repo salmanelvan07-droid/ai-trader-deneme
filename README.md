@@ -9,5 +9,5 @@
 - `reports/` — sabah raporları.
 - `state/summary.json`, `state/history.csv` — güncel durum ve değer geçmişi.
 
-Kurallar: kaldıraç/açığa satış yok, tek varlık ≤ %20 (istisna: SPY/QQQ/DIA/IWM ≤ %50, BTC ≤ %40), portföy başına günde ≤ 3 emir,
+Kurallar: kaldıraç/açığa satış yok, ağırlık sınırlarını yapay zekâ kendi belirler (şu an: tekil varlık ≤ %25; SPY/DIA ≤ %100, QQQ/IWM ≤ %60, BTC ≤ %60, ETH ≤ %30), portföy başına günde ≤ 3 emir,
 komisyon BIST %0,2 / ABD %0 / kripto %0,1. Kıyaslar: BIST 100, SPY, BTC al-tut.

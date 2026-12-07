@@ -19,8 +19,11 @@ BIST ve ABD 7 Aralık'ta başlar; henüz başlamamış portföy raporda "X tarih
 
 Kurallar (motor bunları zaten uygular; ihlal eden emir reddedilir):
 - Sadece `config.json` içindeki `universe` sembolleri. Açığa satış, kaldıraç yok.
-- Tek varlık portföyün en fazla %20'si. İstisna (7 Aralık'tan itibaren): ABD'de geniş endeks ETF'leri
-  SPY/QQQ/DIA/IWM en fazla %50, kriptoda BTC en fazla %40 (`config.json` → `max_weight_overrides`). Günde portföy başına en fazla 3 emir.
+- Ağırlık sınırları SENİN risk politikandır (Elvan 7 Aralık'ta tüm kararları, % limitleri dahil, sana bıraktı).
+  Şu anki politika (`config.json` → `max_weight` ve `max_weight_overrides`): tekil hisse/coin/sektör ETF'i en fazla %25;
+  SPY ve DIA sınırsız (%100), QQQ ve IWM %60; kriptoda BTC %60, ETH %30.
+  Politikayı değiştirebilirsin ama sadece gerekçesini o günün raporuna yazarak ve en fazla haftada bir;
+  kaybı kovalamak için sınır gevşetme. Günde portföy başına en fazla 3 emir.
 - Komisyon: BIST %0,2, ABD %0, kripto %0,1. Gereksiz al-sat yapma; "bugün işlem yok" geçerli karardır.
 - Dolum: kripto emirleri hemen o anki fiyattan; BIST emirleri bugünkü açılıştan (10:00 TR);
   ABD emirleri bir sonraki açılıştan (09:30 NY). Hafta sonu verilen hisse emirleri pazartesi dolar.
