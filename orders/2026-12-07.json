@@ -1,0 +1,25 @@
+{
+  "created_utc": "2026-12-07T02:55:00Z",
+  "portfolios": {
+    "bist": {
+      "view": "BIST 100 son 60 günde %24 düştü, RSI ~27 ve 52 hafta dibine (10.656) yakın; bankalar aşırı satımda ama düşüş sürüyor. İlk gün temkinli: göreli güçlü ve savunmacı isimlerle ~%28 yatırım, nakit ağırlıklı.",
+      "orders": [
+        {"side": "buy", "symbol": "THYAO", "amount_pct": 10, "stop_pct": 10, "reason": "Endeks düşerken SMA50 üstünde, 20 günde +%6; göreli güç ve döviz geliri."},
+        {"side": "buy", "symbol": "BIMAS", "amount_pct": 10, "stop_pct": 10, "reason": "Savunmacı perakende, 52 hafta dibinin çok üstünde; zayıf piyasada dengeleyici."},
+        {"side": "buy", "symbol": "CCOLA", "amount_pct": 8, "stop_pct": 10, "reason": "SMA20/50 üstünde, 20 günde +%11, hacim destekli yükseliş trendi."}
+      ]
+    },
+    "us": {
+      "view": "SPY SMA50 altında, yapay zekâ/yazılım satışları (ORCL, NVDA, MSFT) sürüyor; bu hafta Fed kararı var. Teknolojiye girmeden önce çekirdek endeks + savunmacı/kaliteli isimlerle ~%35 yatırım.",
+      "orders": [
+        {"side": "buy", "symbol": "SPY", "amount_pct": 15, "stop_pct": 8, "reason": "Kıyas endeksiyle çekirdek pozisyon; takip hatasını azaltır."},
+        {"side": "buy", "symbol": "BRK-B", "amount_pct": 10, "stop_pct": 10, "reason": "60 günde +%15, SMA50 üstünde; teknoloji satışlarına karşı savunmacı."},
+        {"side": "buy", "symbol": "V", "amount_pct": 10, "stop_pct": 10, "reason": "52 hafta zirvesine yakın güçlü trend, teknoloji dışı kalite."}
+      ]
+    },
+    "crypto": {
+      "view": "BTC 46,1 bin $, RSI ~19, 52 hafta dibinin (43,1 bin) üstünde tutunuyor; dip teyidi yok ve ağırlık %19,5 ile sınırda. Fed (9 Aralık) öncesi işlem yok, %75 nakit korunuyor.",
+      "orders": []
+    }
+  }
+}
