@@ -98,26 +98,30 @@ const cls = v => v > 0 ? 'up' : v < 0 ? 'dn' : '';
 const when = t => new Date(t).toLocaleString('tr-TR',{timeZone:'Indian/Maldives',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
 const day = t => new Date(t).toLocaleDateString('tr-TR',{timeZone:'Indian/Maldives',day:'numeric',month:'long'});
 const ORDER = ['crypto','bist','us'];
-let DATA = null, current = null;
+let DATA = null, current = null, RO = null;
 let saved = null; try { saved = localStorage.getItem('tab'); } catch (e) {}
 
 function render(){
   const P = DATA.portfolios, started = ORDER.filter(k => P[k]?.started);
   const end = new Date(DATA.end_utc), first = started.map(k => new Date(P[k].start_utc)).sort((a,b)=>a-b)[0];
-  const total = started.reduce((s,k)=>s+P[k].value_usd,0), btot = started.reduce((s,k)=>s+(P[k].benchmark_value_usd||0),0);
+  const total = started.reduce((s,k)=>s+P[k].value_usd,0);
+  const bok = started.every(k => P[k].benchmark_value_usd != null);  // kıyas verisi eksikse 0 sayma
+  const btot = bok ? started.reduce((s,k)=>s+P[k].benchmark_value_usd,0) : null;
   const cap = DATA.start_capital_usd * started.length;
   if (!started.length){ $('title').textContent = 'Deney henüz başlamadı'; }
+  else if (btot == null){ $('title').textContent = 'Kıyas verisi bekleniyor'; }
   else {
     const diff = total - btot;
     $('title').textContent = diff >= 0 ? `Yapay zekâ kıyasın ${usd(diff)} önünde` : `Yapay zekâ kıyasın ${usd(-diff)} gerisinde`;
   }
-  const dayNo = first ? Math.max(1, Math.ceil((Date.now()-first)/864e5)) : 0;
-  const totalDays = first ? Math.round((end-first)/864e5) : 91;
+  if (!current) current = (saved && P[saved]) ? saved : (started[0] || 'crypto');
+  const ps = P[current]?.started ? new Date(P[current].start_utc) : first;  // gün sayısı seçili portföye göre
+  const dayNo = ps ? Math.min(Math.max(1, Math.ceil((Date.now()-ps)/864e5)), Math.round((end-ps)/864e5)) : 0;
+  const totalDays = ps ? Math.round((end-ps)/864e5) : 91;
   $('meta').textContent = `Gün ${dayNo} / ${totalDays} · son güncelleme ${when(DATA.generated_utc)} (Maldivler)`;
   $('totals').innerHTML = started.length ? `
     <div class="tot"><div class="num">${usd(total)}</div><small>Yapay zekâ toplam · <b class="${cls(total-cap)}">${pct((total/cap-1)*100)}</b></small></div>
-    <div class="tot"><div class="num">${usd(btot)}</div><small>Al-tut kıyas toplamı · <b class="${cls(btot-cap)}">${pct((btot/cap-1)*100)}</b></small></div>` : '';
-  if (!current) current = (saved && P[saved]) ? saved : (started[0] || 'crypto');
+    <div class="tot"><div class="num">${btot == null ? '—' : usd(btot)}</div><small>Al-tut kıyas toplamı · <b class="${btot == null ? '' : cls(btot-cap)}">${btot == null ? '—' : pct((btot/cap-1)*100)}</b></small></div>` : '';
   $('tabs').innerHTML = ORDER.map(k => `<button role="tab" id="t-${k}" aria-selected="${k===current}" data-k="${k}">${esc(P[k].name)}${P[k].started ? ` <span class="${cls(P[k].return_pct)}">${pct(P[k].return_pct)}</span>` : ''}</button>`).join('');
   renderPanel();
 }
@@ -137,17 +141,17 @@ function renderPanel(){
     <div class="legend"><span><i style="background:var(--ink)"></i>Yapay zekâ</span><span class="mut"><i style="background:var(--mut);height:2px"></i>${esc(p.benchmark)}</span></div>
     <h2>Pozisyonlar</h2>
     <div class="rows">${p.positions.length ? p.positions.map(x => `
-      <div class="pos"><b>${esc(x.symbol)}</b><div class="bar"><b style="width:${Math.min(100,x.weight_pct*5)}%"></b></div><span class="r">%${esc(x.weight_pct)}</span>
+      <div class="pos"><b>${esc(x.symbol)}</b><div class="bar"><b style="width:${Math.min(100,Math.max(0,x.weight_pct))}%"></b></div><span class="r">%${esc(x.weight_pct)}</span>
       <small class="mut">${loc(x.price,p.currency)}${x.avg_cost ? ` · maliyet ${loc(x.avg_cost,p.currency)} · <span class="${cls(x.pnl_pct)}">${pct(x.pnl_pct)}</span>` : ''}${x.stop_price ? ` · zarar durdur ${loc(x.stop_price,p.currency)} (%${esc(x.stop_pct)})` : ''}</small></div>`).join('') : '<p class="mut">Pozisyon yok.</p>'}
       <div class="pos"><b>Nakit</b><div class="bar"><b style="width:${Math.min(100,p.cash_local/p.value_local*100)}%;background:var(--mut)"></b></div><span class="r">${loc(p.cash_local,p.currency)}</span></div>
     </div>
     ${views.length ? `<h2>Yapay zekânın görüşü</h2>${views.map(v => `<div class="view"><small class="mut">${esc(v.date)}</small><div>${esc(v.view)}</div></div>`).join('')}` : ''}
     <h2>İşlem defteri</h2>
     ${trades.length ? trades.map(t => `
-      <div class="trade"><div class="h"><span>${t.side==='buy'?'Al':t.side==='stop'?'Zarar durdurma ayarı':t.auto==='stop'?'Sat (zarar durdurma)':'Sat'} ${esc(t.symbol)}</span><span class="tag ${esc(t.status)}">${{filled:'gerçekleşti',pending:'bekliyor',rejected:'reddedildi',expired:'süresi doldu'}[t.status]||esc(t.status)}</span></div>
+      <div class="trade"><div class="h"><span>${t.side==='buy'?'Al':t.side==='stop'?'Zarar durdurma ayarı':t.auto==='stop'?'Sat (zarar durdurma)':t.side==='sell'?'Sat':'Geçersiz emir'} ${esc(t.symbol)}</span><span class="tag ${esc(t.status)}">${{filled:'gerçekleşti',pending:'bekliyor',rejected:'reddedildi',expired:'süresi doldu'}[t.status]||esc(t.status)}</span></div>
         ${t.status==='filled' ? `<small class="mut">${esc(t.qty)} × ${loc(t.price,p.currency)} · ${when(t.filled_utc)}</small>` : ''}
         <p>${esc(t.reason)}</p>${t.note ? `<small class="mut">${esc(t.note)}</small>` : ''}</div>`).join('') : '<p class="mut">Henüz işlem yok.</p>'}
-    ${p.pending_orders?.length ? `<h2>Bekleyen emirler</h2>${p.pending_orders.map(o => `<div class="trade"><div class="h"><span>${o.side==='buy'?'Al':'Sat'} ${esc(o.symbol)}</span><span class="tag pending">bekliyor</span></div><p>${esc(o.reason)}</p></div>`).join('')}` : ''}`;
+    ${p.pending_orders?.length ? `<h2>Bekleyen emirler</h2>${p.pending_orders.map(o => `<div class="trade"><div class="h"><span>${o.side==='buy'?'Al':o.side==='sell'?'Sat':'Zarar durdurma ayarı'} ${esc(o.symbol)}</span><span class="tag pending">bekliyor</span></div><p>${esc(o.reason)}</p></div>`).join('')}` : ''}`;
   const s = $('chart');
   const pts = DATA.history.filter(h => h.p === current).map(h => ({t:new Date(h.t), v:h.v, b:h.b}));
   const draw = () => {
@@ -166,7 +170,8 @@ function renderPanel(){
       <path d="${path('b')}" fill="none" stroke="var(--mut)" stroke-width="2"/>
       <path d="${path('v')}" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/>`;
   };
-  const ro = new ResizeObserver(draw); ro.observe(s);
+  if (RO) RO.disconnect();  // her yenilemede yeni gözlemci birikmesin
+  RO = new ResizeObserver(draw); RO.observe(s);
 }
 
 $('tabs').addEventListener('click', e => {

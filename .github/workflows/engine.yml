@@ -20,6 +20,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # tetikleyen eski commit değil, her zaman en güncel main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -30,7 +32,18 @@ jobs:
         run: |
           git config user.name "ai-trader-engine"
           git config user.email "actions@users.noreply.github.com"
-          git add data state docs
-          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
-          git commit -m "engine: $(date -u +%Y-%m-%dT%H:%MZ)"
-          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+          for i in 1 2 3 4; do
+            git add data state docs
+            if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+            git commit -q -m "engine: $(date -u +%Y-%m-%dT%H:%MZ)"
+            if git push origin HEAD:main; then exit 0; fi
+            # Bu arada main değişti (ör. sabah emir dosyası). Birleştirmeye çalışmak yerine
+            # en güncel main'e geç ve motoru onun üzerinde yeniden çalıştır: hiçbir dolum kaybolmaz.
+            echo "push reddedildi (deneme $i); güncel main üzerinde yeniden çalıştırılıyor"
+            sleep $((i * 5))
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            python engine.py
+          done
+          echo "::error::push 4 denemede başarısız"
+          exit 1

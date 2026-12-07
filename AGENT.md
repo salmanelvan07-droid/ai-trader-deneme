@@ -54,6 +54,11 @@ Kurallar (motor bunları zaten uygular; ihlal eden emir reddedilir):
   }
 }
 ```
+- Motor bir emir dosyasını yalnızca BİR KEZ okur: push edilmiş dosyayı sonradan düzeltme (değişiklik yok sayılır).
+  Aynı gün ek emir gerekirse yeni dosya yaz (`orders/YYYY-MM-DD-2.json`); 3 işlem sınırı gün bazında, tüm dosyalar toplamında sayılır.
+- Sayılar düz sayı olmalı (`10`, `"10%"` değil). Hatalı emir reddedilir ama motor çalışmaya devam eder; raporda kontrol et.
+- `stop_pct` 1–50 aralığına çekilir. Aynı sabah verilen hisse alımına `stop` emri verilirse bekleyen alıma eklenir.
+- Dolum zamanı motorun dosyayı gördüğü ana göre belirlenir (`created_utc` geriye tarihlenemez).
 - `buy`: `amount_pct` = portföy toplam değerinin yüzdesi kadar alım.
 - `sell`: `qty_pct` = eldeki pozisyonun yüzdesi kadar satış (100 = tamamı).
 - Semboller: BIST ve ABD `.IS` eki olmadan (THYAO, AAPL, BRK-B); kripto sade (BTC, ETH).
