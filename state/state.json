@@ -97,6 +97,24 @@
           "stop_pct": 15.0
         }
       }
+    },
+    "bist": {
+      "start_utc": "2026-12-07T01:27:53Z",
+      "cash": 25507.65,
+      "positions": {},
+      "pending": [],
+      "trades": [],
+      "benchmark_start_usd": 214.10243278519116,
+      "meta": {}
+    },
+    "us": {
+      "start_utc": "2026-12-07T01:27:53Z",
+      "cash": 500,
+      "positions": {},
+      "pending": [],
+      "trades": [],
+      "benchmark_start_usd": 728.0800170898438,
+      "meta": {}
     }
   }
 }
