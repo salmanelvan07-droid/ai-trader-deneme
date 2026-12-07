@@ -3,6 +3,17 @@
   "end_utc": "2027-03-08T00:00:00Z",
   "start_capital_usd": 500,
   "max_weight": 0.2,
+  "max_weight_overrides": {
+    "us": {
+      "SPY": 0.5,
+      "QQQ": 0.5,
+      "DIA": 0.5,
+      "IWM": 0.5
+    },
+    "crypto": {
+      "BTC": 0.4
+    }
+  },
   "max_orders_per_day": 3,
   "min_trade_usd": 5,
   "order_expiry_days": 5,

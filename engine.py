@@ -25,6 +25,13 @@ import pandas as pd
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8"))
+
+
+def max_weight(pkey, sym):
+    """Tek varlık sınırı; geniş endeks ETF'leri ve BTC için config'te istisna olabilir."""
+    return CFG.get("max_weight_overrides", {}).get(pkey, {}).get(sym, CFG["max_weight"])
+
+
 STATE_PATH = os.path.join(ROOT, "state", "state.json")
 SUMMARY_PATH = os.path.join(ROOT, "state", "summary.json")
 HISTORY_PATH = os.path.join(ROOT, "state", "history.csv")
@@ -417,7 +424,7 @@ def execute(pkey: str, pf: dict, now: datetime) -> None:
         elif side == "buy":
             total = portfolio_value_local(pkey, pf)
             want = total * min(max(float(o.get("amount_pct", 0)), 0), 100) / 100
-            room = CFG["max_weight"] * total - held * px
+            room = max_weight(pkey, sym) * total - held * px
             budget = min(want, room, pf["cash"] / (1 + p["fee"]))
             qty = math.floor(budget / px * 10**dec) / 10**dec
             note = []
