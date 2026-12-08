@@ -100,8 +100,8 @@
         }
       },
       "last_px": {
-        "BTC": 47492.78,
-        "ETH": 1442.19
+        "BTC": 46783.55,
+        "ETH": 1422.09
       }
     },
     "bist": {
@@ -216,43 +216,23 @@
         }
       },
       "last_px": {
-        "THYAO": 310.5,
-        "BIMAS": 371.0,
-        "CCOLA": 79.4000015258789,
-        "ALARK": 104.4000015258789,
-        "GARAN": 135.10000610351562
+        "THYAO": 309.5,
+        "BIMAS": 372.0,
+        "CCOLA": 79.80000305175781,
+        "ALARK": 102.5,
+        "GARAN": 136.89999389648438
       }
     },
     "us": {
       "start_utc": "2026-12-07T01:27:53Z",
-      "cash": 325.144,
+      "cash": 235.3759,
       "positions": {
-        "SPY": 0.1034,
+        "SPY": 0.1724,
         "BRK-B": 0.0853,
-        "V": 0.1148
+        "V": 0.1148,
+        "LLY": 0.0279
       },
-      "pending": [
-        {
-          "side": "buy",
-          "symbol": "SPY",
-          "amount_pct": 10.0,
-          "stop_pct": 8.0,
-          "reason": "Çekirdek endeks payını %25'e çıkar; kıyasa göre takip hatasını azaltır.",
-          "id": "2026-12-08-us-1",
-          "created_utc": "2026-12-08T02:48:49Z",
-          "status": "pending"
-        },
-        {
-          "side": "buy",
-          "symbol": "LLY",
-          "amount_pct": 8.0,
-          "stop_pct": 10.0,
-          "reason": "60 günde +%27, SMA20/50 üstünde, 52 hafta zirvesine yakın; teknoloji dışı güçlü trend ve sektör çeşitlendirmesi.",
-          "id": "2026-12-08-us-2",
-          "created_utc": "2026-12-08T02:48:49Z",
-          "status": "pending"
-        }
-      ],
+      "pending": [],
       "trades": [
         {
           "side": "buy",
@@ -298,12 +278,42 @@
           "fee": 0.0,
           "filled_utc": "2026-12-07T14:30:00Z",
           "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "SPY",
+          "amount_pct": 10.0,
+          "stop_pct": 8.0,
+          "reason": "Çekirdek endeks payını %25'e çıkar; kıyasa göre takip hatasını azaltır.",
+          "id": "2026-12-08-us-1",
+          "created_utc": "2026-12-08T02:48:49Z",
+          "status": "filled",
+          "qty": 0.069,
+          "price": 722.7899780273438,
+          "fee": 0.0,
+          "filled_utc": "2026-12-08T14:30:00Z",
+          "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "LLY",
+          "amount_pct": 8.0,
+          "stop_pct": 10.0,
+          "reason": "60 günde +%27, SMA20/50 üstünde, 52 hafta zirvesine yakın; teknoloji dışı güçlü trend ve sektör çeşitlendirmesi.",
+          "id": "2026-12-08-us-2",
+          "created_utc": "2026-12-08T02:48:49Z",
+          "status": "filled",
+          "qty": 0.0279,
+          "price": 1429.949951171875,
+          "fee": 0.0,
+          "filled_utc": "2026-12-08T14:30:00Z",
+          "note": null
         }
       ],
       "benchmark_start_usd": 728.0800170898438,
       "meta": {
         "SPY": {
-          "avg_cost": 724.859985,
+          "avg_cost": 724.031502,
           "stop_pct": 8.0
         },
         "BRK-B": {
@@ -313,12 +323,17 @@
         "V": {
           "avg_cost": 435.0,
           "stop_pct": 10.0
+        },
+        "LLY": {
+          "avg_cost": 1429.949951,
+          "stop_pct": 10.0
         }
       },
       "last_px": {
-        "SPY": 721.1400146484375,
-        "BRK-B": 576.280029296875,
-        "V": 433.55999755859375
+        "SPY": 723.0592041015625,
+        "BRK-B": 576.2050170898438,
+        "V": 435.9100036621094,
+        "LLY": 1441.5
       }
     }
   },
