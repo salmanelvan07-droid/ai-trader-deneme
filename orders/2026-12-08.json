@@ -1,0 +1,23 @@
+{
+  "created_utc": "2026-12-08T02:50:00Z",
+  "portfolios": {
+    "bist": {
+      "view": "BIST 100 52 hafta dibine yakın (RSI ~27), bankalar aşırı satımda ama trend aşağı. Dünkü planı sürdürüyorum: göreli güçlü, SMA50 üstündeki isimlerle kademeli olarak ~%44 yatırıma çıkış, nakit ağırlıklı.",
+      "orders": [
+        {"side": "buy", "symbol": "ALARK", "amount_pct": 8, "stop_pct": 10, "reason": "SMA20/50 üstünde, 20 günde +%7,5, RSI 53; endeks düşerken hacimli göreli güç."},
+        {"side": "buy", "symbol": "GARAN", "amount_pct": 8, "stop_pct": 10, "reason": "Bankalar içinde tek SMA50 üstü ve 60 günde pozitif olan; RSI ~32 ile trend içi geri çekilmeden giriş."}
+      ]
+    },
+    "us": {
+      "view": "SPY SMA50 altında, yapay zekâ/yazılım satışı sürüyor; Fed kararı 9 Aralık. Teknolojiye hâlâ girmiyorum; çekirdek endeksi büyütüp savunmacı büyüme (sağlık) ekleyerek ~%53 yatırıma çıkıyorum.",
+      "orders": [
+        {"side": "buy", "symbol": "SPY", "amount_pct": 10, "stop_pct": 8, "reason": "Çekirdek endeks payını %25'e çıkar; kıyasa göre takip hatasını azaltır."},
+        {"side": "buy", "symbol": "LLY", "amount_pct": 8, "stop_pct": 10, "reason": "60 günde +%27, SMA20/50 üstünde, 52 hafta zirvesine yakın; teknoloji dışı güçlü trend ve sektör çeşitlendirmesi."}
+      ]
+    },
+    "crypto": {
+      "view": "BTC 46,8 bin $, RSI ~24, 20 günde −%26; dip teyidi yok. Dünkü plan gereği Fed (9 Aralık) öncesi yeni alım yok; %75 nakit, BTC/ETH stop'ları %15'te kalıyor.",
+      "orders": []
+    }
+  }
+}
