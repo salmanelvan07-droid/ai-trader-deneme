@@ -4,7 +4,8 @@
     "2026-12-05.json",
     "2026-12-05-sabah.json",
     "2026-12-06.json",
-    "2026-12-07.json"
+    "2026-12-07.json",
+    "2026-12-08.json"
   ],
   "portfolios": {
     "crypto": {
@@ -99,8 +100,8 @@
         }
       },
       "last_px": {
-        "BTC": 46844.57,
-        "ETH": 1433.19
+        "BTC": 46952.37,
+        "ETH": 1432.73
       }
     },
     "bist": {
@@ -111,7 +112,28 @@
         "BIMAS": 6.0,
         "CCOLA": 25.0
       },
-      "pending": [],
+      "pending": [
+        {
+          "side": "buy",
+          "symbol": "ALARK",
+          "amount_pct": 8.0,
+          "stop_pct": 10.0,
+          "reason": "SMA20/50 üstünde, 20 günde +%7,5, RSI 53; endeks düşerken hacimli göreli güç.",
+          "id": "2026-12-08-bist-1",
+          "created_utc": "2026-12-08T02:48:49Z",
+          "status": "pending"
+        },
+        {
+          "side": "buy",
+          "symbol": "GARAN",
+          "amount_pct": 8.0,
+          "stop_pct": 10.0,
+          "reason": "Bankalar içinde tek SMA50 üstü ve 60 günde pozitif olan; RSI ~32 ile trend içi geri çekilmeden giriş.",
+          "id": "2026-12-08-bist-2",
+          "created_utc": "2026-12-08T02:48:49Z",
+          "status": "pending"
+        }
+      ],
       "trades": [
         {
           "side": "buy",
@@ -188,7 +210,28 @@
         "BRK-B": 0.0853,
         "V": 0.1148
       },
-      "pending": [],
+      "pending": [
+        {
+          "side": "buy",
+          "symbol": "SPY",
+          "amount_pct": 10.0,
+          "stop_pct": 8.0,
+          "reason": "Çekirdek endeks payını %25'e çıkar; kıyasa göre takip hatasını azaltır.",
+          "id": "2026-12-08-us-1",
+          "created_utc": "2026-12-08T02:48:49Z",
+          "status": "pending"
+        },
+        {
+          "side": "buy",
+          "symbol": "LLY",
+          "amount_pct": 8.0,
+          "stop_pct": 10.0,
+          "reason": "60 günde +%27, SMA20/50 üstünde, 52 hafta zirvesine yakın; teknoloji dışı güçlü trend ve sektör çeşitlendirmesi.",
+          "id": "2026-12-08-us-2",
+          "created_utc": "2026-12-08T02:48:49Z",
+          "status": "pending"
+        }
+      ],
       "trades": [
         {
           "side": "buy",
@@ -252,11 +295,14 @@
         }
       },
       "last_px": {
-        "SPY": 728.0800170898438,
-        "BRK-B": 581.9500122070312,
-        "V": 430.9700012207031
+        "SPY": 721.1400146484375,
+        "BRK-B": 576.280029296875,
+        "V": 433.55999755859375
       }
     }
   },
-  "daily_counts": {}
+  "daily_counts": {
+    "bist:2026-12-08": 2,
+    "us:2026-12-08": 2
+  }
 }

@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-08T01:28:29Z",
-  "usdtry": 51.0388,
+  "generated_utc": "2026-12-08T02:48:49Z",
+  "usdtry": 51.0416,
   "end_utc": "2027-03-08T00:00:00Z",
   "start_capital_usd": 500,
   "portfolios": {
@@ -12,11 +12,11 @@
       "started": true,
       "start_utc": "2026-12-07T01:27:53Z",
       "value_local": 25518.08,
-      "value_usd": 499.97,
+      "value_usd": 499.95,
       "return_pct": -0.01,
       "benchmark_start_usd": 214.10243278519116,
-      "benchmark_value_usd": 499.77,
-      "benchmark_return_pct": -0.05,
+      "benchmark_value_usd": 489.21,
+      "benchmark_return_pct": -2.16,
       "cash_local": 18710.83,
       "positions": [
         {
@@ -53,7 +53,28 @@
           "weight_pct": 9.9
         }
       ],
-      "pending_orders": [],
+      "pending_orders": [
+        {
+          "side": "buy",
+          "symbol": "ALARK",
+          "amount_pct": 8.0,
+          "stop_pct": 10.0,
+          "reason": "SMA20/50 üstünde, 20 günde +%7,5, RSI 53; endeks düşerken hacimli göreli güç.",
+          "id": "2026-12-08-bist-1",
+          "created_utc": "2026-12-08T02:48:49Z",
+          "status": "pending"
+        },
+        {
+          "side": "buy",
+          "symbol": "GARAN",
+          "amount_pct": 8.0,
+          "stop_pct": 10.0,
+          "reason": "Bankalar içinde tek SMA50 üstü ve 60 günde pozitif olan; RSI ~32 ile trend içi geri çekilmeden giriş.",
+          "id": "2026-12-08-bist-2",
+          "created_utc": "2026-12-08T02:48:49Z",
+          "status": "pending"
+        }
+      ],
       "recent_trades": [
         {
           "side": "buy",
@@ -157,49 +178,70 @@
       "planned_start_utc": "2026-12-07T00:30:00Z",
       "started": true,
       "start_utc": "2026-12-07T01:27:53Z",
-      "value_local": 499.54,
-      "value_usd": 499.54,
-      "return_pct": -0.09,
+      "value_local": 498.64,
+      "value_usd": 498.64,
+      "return_pct": -0.27,
       "benchmark_start_usd": 728.0800170898438,
-      "benchmark_value_usd": 500.0,
-      "benchmark_return_pct": 0.0,
+      "benchmark_value_usd": 495.23,
+      "benchmark_return_pct": -0.95,
       "cash_local": 325.14,
       "positions": [
         {
           "symbol": "BRK-B",
           "qty": 0.0853,
-          "price": 581.95,
+          "price": 576.28,
           "avg_cost": 585.784973,
           "stop_pct": 10.0,
           "stop_price": 527.2065,
-          "pnl_pct": -0.65,
-          "value_local": 49.64,
+          "pnl_pct": -1.62,
+          "value_local": 49.16,
           "weight_pct": 9.9
         },
         {
           "symbol": "SPY",
           "qty": 0.1034,
-          "price": 728.08,
+          "price": 721.14,
           "avg_cost": 724.859985,
           "stop_pct": 8.0,
           "stop_price": 666.8712,
-          "pnl_pct": 0.44,
-          "value_local": 75.28,
-          "weight_pct": 15.1
+          "pnl_pct": -0.51,
+          "value_local": 74.57,
+          "weight_pct": 15.0
         },
         {
           "symbol": "V",
           "qty": 0.1148,
-          "price": 430.97,
+          "price": 433.56,
           "avg_cost": 435.0,
           "stop_pct": 10.0,
           "stop_price": 391.5,
-          "pnl_pct": -0.93,
-          "value_local": 49.48,
-          "weight_pct": 9.9
+          "pnl_pct": -0.33,
+          "value_local": 49.77,
+          "weight_pct": 10.0
         }
       ],
-      "pending_orders": [],
+      "pending_orders": [
+        {
+          "side": "buy",
+          "symbol": "SPY",
+          "amount_pct": 10.0,
+          "stop_pct": 8.0,
+          "reason": "Çekirdek endeks payını %25'e çıkar; kıyasa göre takip hatasını azaltır.",
+          "id": "2026-12-08-us-1",
+          "created_utc": "2026-12-08T02:48:49Z",
+          "status": "pending"
+        },
+        {
+          "side": "buy",
+          "symbol": "LLY",
+          "amount_pct": 8.0,
+          "stop_pct": 10.0,
+          "reason": "60 günde +%27, SMA20/50 üstünde, 52 hafta zirvesine yakın; teknoloji dışı güçlü trend ve sektör çeşitlendirmesi.",
+          "id": "2026-12-08-us-2",
+          "created_utc": "2026-12-08T02:48:49Z",
+          "status": "pending"
+        }
+      ],
       "recent_trades": [
         {
           "side": "buy",
@@ -303,34 +345,34 @@
       "planned_start_utc": "2026-12-04T19:45:00Z",
       "started": true,
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 495.08,
-      "value_usd": 495.08,
-      "return_pct": -0.98,
+      "value_local": 495.3,
+      "value_usd": 495.3,
+      "return_pct": -0.94,
       "benchmark_start_usd": 49000.21,
-      "benchmark_value_usd": 478.0,
-      "benchmark_return_pct": -4.4,
+      "benchmark_value_usd": 479.1,
+      "benchmark_return_pct": -4.18,
       "cash_local": 371.74,
       "positions": [
         {
           "symbol": "BTC",
           "qty": 0.002087,
-          "price": 46844.57,
+          "price": 46952.37,
           "avg_cost": 47643.131677,
           "stop_pct": 15,
           "stop_price": 40496.6619,
-          "pnl_pct": -1.68,
-          "value_local": 97.76,
-          "weight_pct": 19.7
+          "pnl_pct": -1.45,
+          "value_local": 97.99,
+          "weight_pct": 19.8
         },
         {
           "symbol": "ETH",
           "qty": 0.017847,
-          "price": 1433.19,
+          "price": 1432.73,
           "avg_cost": 1365.42,
           "stop_pct": 15.0,
           "stop_price": 1160.607,
-          "pnl_pct": 4.96,
-          "value_local": 25.58,
+          "pnl_pct": 4.93,
+          "value_local": 25.57,
           "weight_pct": 5.2
         }
       ],
@@ -1100,6 +1142,24 @@
       "p": "us",
       "v": 499.54,
       "b": 500.0
+    },
+    {
+      "t": "2026-12-08T02:48:49Z",
+      "p": "crypto",
+      "v": 495.3,
+      "b": 479.1
+    },
+    {
+      "t": "2026-12-08T02:48:49Z",
+      "p": "bist",
+      "v": 499.95,
+      "b": 489.21
+    },
+    {
+      "t": "2026-12-08T02:48:49Z",
+      "p": "us",
+      "v": 498.64,
+      "b": 495.23
     }
   ],
   "views": [
@@ -1132,6 +1192,21 @@
       "date": "2026-12-07",
       "p": "crypto",
       "view": "BTC 46,1 bin $, RSI ~19, 52 hafta dibinin (43,1 bin) üstünde tutunuyor; dip teyidi yok ve ağırlık %19,5 ile sınırda. Fed (9 Aralık) öncesi işlem yok, %75 nakit korunuyor."
+    },
+    {
+      "date": "2026-12-08",
+      "p": "bist",
+      "view": "BIST 100 52 hafta dibine yakın (RSI ~27), bankalar aşırı satımda ama trend aşağı. Dünkü planı sürdürüyorum: göreli güçlü, SMA50 üstündeki isimlerle kademeli olarak ~%44 yatırıma çıkış, nakit ağırlıklı."
+    },
+    {
+      "date": "2026-12-08",
+      "p": "us",
+      "view": "SPY SMA50 altında, yapay zekâ/yazılım satışı sürüyor; Fed kararı 9 Aralık. Teknolojiye hâlâ girmiyorum; çekirdek endeksi büyütüp savunmacı büyüme (sağlık) ekleyerek ~%53 yatırıma çıkıyorum."
+    },
+    {
+      "date": "2026-12-08",
+      "p": "crypto",
+      "view": "BTC 46,8 bin $, RSI ~24, 20 günde −%26; dip teyidi yok. Dünkü plan gereği Fed (9 Aralık) öncesi yeni alım yok; %75 nakit, BTC/ETH stop'ları %15'te kalıyor."
     }
   ]
 }
