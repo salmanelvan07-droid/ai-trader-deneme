@@ -100,40 +100,21 @@
         }
       },
       "last_px": {
-        "BTC": 47484.07,
-        "ETH": 1449.19
+        "BTC": 47505.4,
+        "ETH": 1436.59
       }
     },
     "bist": {
       "start_utc": "2026-12-07T01:27:53Z",
-      "cash": 18710.8335,
+      "cash": 14832.2919,
       "positions": {
         "THYAO": 8.0,
         "BIMAS": 6.0,
-        "CCOLA": 25.0
+        "CCOLA": 25.0,
+        "ALARK": 18.0,
+        "GARAN": 14.0
       },
-      "pending": [
-        {
-          "side": "buy",
-          "symbol": "ALARK",
-          "amount_pct": 8.0,
-          "stop_pct": 10.0,
-          "reason": "SMA20/50 üstünde, 20 günde +%7,5, RSI 53; endeks düşerken hacimli göreli güç.",
-          "id": "2026-12-08-bist-1",
-          "created_utc": "2026-12-08T02:48:49Z",
-          "status": "pending"
-        },
-        {
-          "side": "buy",
-          "symbol": "GARAN",
-          "amount_pct": 8.0,
-          "stop_pct": 10.0,
-          "reason": "Bankalar içinde tek SMA50 üstü ve 60 günde pozitif olan; RSI ~32 ile trend içi geri çekilmeden giriş.",
-          "id": "2026-12-08-bist-2",
-          "created_utc": "2026-12-08T02:48:49Z",
-          "status": "pending"
-        }
-      ],
+      "pending": [],
       "trades": [
         {
           "side": "buy",
@@ -179,6 +160,36 @@
           "fee": 4.0625,
           "filled_utc": "2026-12-07T07:00:00Z",
           "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "ALARK",
+          "amount_pct": 8.0,
+          "stop_pct": 10.0,
+          "reason": "SMA20/50 üstünde, 20 günde +%7,5, RSI 53; endeks düşerken hacimli göreli güç.",
+          "id": "2026-12-08-bist-1",
+          "created_utc": "2026-12-08T02:48:49Z",
+          "status": "filled",
+          "qty": 18.0,
+          "price": 108.0999984741211,
+          "fee": 3.8916,
+          "filled_utc": "2026-12-08T07:00:00Z",
+          "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "GARAN",
+          "amount_pct": 8.0,
+          "stop_pct": 10.0,
+          "reason": "Bankalar içinde tek SMA50 üstü ve 60 günde pozitif olan; RSI ~32 ile trend içi geri çekilmeden giriş.",
+          "id": "2026-12-08-bist-2",
+          "created_utc": "2026-12-08T02:48:49Z",
+          "status": "filled",
+          "qty": 14.0,
+          "price": 137.5,
+          "fee": 3.85,
+          "filled_utc": "2026-12-08T07:00:00Z",
+          "note": null
         }
       ],
       "benchmark_start_usd": 214.10243278519116,
@@ -194,12 +205,22 @@
         "CCOLA": {
           "avg_cost": 81.25,
           "stop_pct": 10.0
+        },
+        "ALARK": {
+          "avg_cost": 108.099998,
+          "stop_pct": 10.0
+        },
+        "GARAN": {
+          "avg_cost": 137.5,
+          "stop_pct": 10.0
         }
       },
       "last_px": {
-        "THYAO": 317.25,
-        "BIMAS": 373.0,
-        "CCOLA": 81.25
+        "THYAO": 315.0,
+        "BIMAS": 365.75,
+        "CCOLA": 81.05000305175781,
+        "ALARK": 108.19999694824219,
+        "GARAN": 137.60000610351562
       }
     },
     "us": {
