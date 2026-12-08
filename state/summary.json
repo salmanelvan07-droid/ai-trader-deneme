@@ -1,41 +1,41 @@
 {
-  "generated_utc": "2026-12-08T04:19:21Z",
-  "usdtry": 51.0264,
+  "generated_utc": "2026-12-08T06:12:08Z",
+  "usdtry": 51.0368,
   "start_utc": "2026-12-04T19:47:35Z",
   "portfolios": {
     "crypto": {
       "name": "Kripto",
       "currency": "USD",
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 495.65,
-      "value_usd": 495.65,
-      "return_pct": -0.87,
+      "value_local": 496.7,
+      "value_usd": 496.7,
+      "return_pct": -0.66,
       "benchmark": "BTC al-tut",
       "benchmark_start_usd": 49000.21,
-      "benchmark_value_usd": 480.18,
-      "benchmark_return_pct": -3.96,
+      "benchmark_value_usd": 484.53,
+      "benchmark_return_pct": -3.09,
       "cash_local": 371.74,
       "positions": [
         {
           "symbol": "BTC",
           "qty": 0.002087,
-          "price": 47057.4,
+          "price": 47484.07,
           "avg_cost": 47643.131677,
           "stop_pct": 15,
           "stop_price": 40496.6619,
-          "pnl_pct": -1.23,
-          "value_local": 98.21,
-          "weight_pct": 19.8
+          "pnl_pct": -0.33,
+          "value_local": 99.1,
+          "weight_pct": 20.0
         },
         {
           "symbol": "ETH",
           "qty": 0.017847,
-          "price": 1440.12,
+          "price": 1449.19,
           "avg_cost": 1365.42,
           "stop_pct": 15.0,
           "stop_price": 1160.607,
-          "pnl_pct": 5.47,
-          "value_local": 25.7,
+          "pnl_pct": 6.14,
+          "value_local": 25.86,
           "weight_pct": 5.2
         }
       ],
@@ -119,12 +119,12 @@
       "currency": "TRY",
       "start_utc": "2026-12-07T01:27:53Z",
       "value_local": 25518.08,
-      "value_usd": 500.1,
-      "return_pct": 0.02,
+      "value_usd": 499.99,
+      "return_pct": -0.0,
       "benchmark": "BIST 100",
       "benchmark_start_usd": 214.10243278519116,
-      "benchmark_value_usd": 489.36,
-      "benchmark_return_pct": -2.13,
+      "benchmark_value_usd": 489.26,
+      "benchmark_return_pct": -2.15,
       "cash_local": 18710.83,
       "positions": [
         {
