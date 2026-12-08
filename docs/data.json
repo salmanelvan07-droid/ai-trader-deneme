@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-07T23:19:31Z",
-  "usdtry": 51.019,
+  "generated_utc": "2026-12-08T01:28:29Z",
+  "usdtry": 51.0388,
   "end_utc": "2027-03-08T00:00:00Z",
   "start_capital_usd": 500,
   "portfolios": {
@@ -12,11 +12,11 @@
       "started": true,
       "start_utc": "2026-12-07T01:27:53Z",
       "value_local": 25518.08,
-      "value_usd": 500.17,
-      "return_pct": 0.03,
+      "value_usd": 499.97,
+      "return_pct": -0.01,
       "benchmark_start_usd": 214.10243278519116,
-      "benchmark_value_usd": 499.96,
-      "benchmark_return_pct": -0.01,
+      "benchmark_value_usd": 499.77,
+      "benchmark_return_pct": -0.05,
       "cash_local": 18710.83,
       "positions": [
         {
@@ -157,46 +157,46 @@
       "planned_start_utc": "2026-12-07T00:30:00Z",
       "started": true,
       "start_utc": "2026-12-07T01:27:53Z",
-      "value_local": 498.64,
-      "value_usd": 498.64,
-      "return_pct": -0.27,
+      "value_local": 499.54,
+      "value_usd": 499.54,
+      "return_pct": -0.09,
       "benchmark_start_usd": 728.0800170898438,
-      "benchmark_value_usd": 495.23,
-      "benchmark_return_pct": -0.95,
+      "benchmark_value_usd": 500.0,
+      "benchmark_return_pct": 0.0,
       "cash_local": 325.14,
       "positions": [
         {
           "symbol": "BRK-B",
           "qty": 0.0853,
-          "price": 576.28,
+          "price": 581.95,
           "avg_cost": 585.784973,
           "stop_pct": 10.0,
           "stop_price": 527.2065,
-          "pnl_pct": -1.62,
-          "value_local": 49.16,
+          "pnl_pct": -0.65,
+          "value_local": 49.64,
           "weight_pct": 9.9
         },
         {
           "symbol": "SPY",
           "qty": 0.1034,
-          "price": 721.14,
+          "price": 728.08,
           "avg_cost": 724.859985,
           "stop_pct": 8.0,
           "stop_price": 666.8712,
-          "pnl_pct": -0.51,
-          "value_local": 74.57,
-          "weight_pct": 15.0
+          "pnl_pct": 0.44,
+          "value_local": 75.28,
+          "weight_pct": 15.1
         },
         {
           "symbol": "V",
           "qty": 0.1148,
-          "price": 433.56,
+          "price": 430.97,
           "avg_cost": 435.0,
           "stop_pct": 10.0,
           "stop_price": 391.5,
-          "pnl_pct": -0.33,
-          "value_local": 49.77,
-          "weight_pct": 10.0
+          "pnl_pct": -0.93,
+          "value_local": 49.48,
+          "weight_pct": 9.9
         }
       ],
       "pending_orders": [],
@@ -303,34 +303,34 @@
       "planned_start_utc": "2026-12-04T19:45:00Z",
       "started": true,
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 497.84,
-      "value_usd": 497.84,
-      "return_pct": -0.43,
+      "value_local": 495.08,
+      "value_usd": 495.08,
+      "return_pct": -0.98,
       "benchmark_start_usd": 49000.21,
-      "benchmark_value_usd": 489.14,
-      "benchmark_return_pct": -2.17,
+      "benchmark_value_usd": 478.0,
+      "benchmark_return_pct": -4.4,
       "cash_local": 371.74,
       "positions": [
         {
           "symbol": "BTC",
           "qty": 0.002087,
-          "price": 47936.41,
+          "price": 46844.57,
           "avg_cost": 47643.131677,
           "stop_pct": 15,
           "stop_price": 40496.6619,
-          "pnl_pct": 0.62,
-          "value_local": 100.04,
-          "weight_pct": 20.1
+          "pnl_pct": -1.68,
+          "value_local": 97.76,
+          "weight_pct": 19.7
         },
         {
           "symbol": "ETH",
           "qty": 0.017847,
-          "price": 1459.79,
+          "price": 1433.19,
           "avg_cost": 1365.42,
           "stop_pct": 15.0,
           "stop_price": 1160.607,
-          "pnl_pct": 6.91,
-          "value_local": 26.05,
+          "pnl_pct": 4.96,
+          "value_local": 25.58,
           "weight_pct": 5.2
         }
       ],
@@ -1082,6 +1082,24 @@
       "p": "us",
       "v": 498.64,
       "b": 495.23
+    },
+    {
+      "t": "2026-12-08T01:28:29Z",
+      "p": "crypto",
+      "v": 495.08,
+      "b": 478.0
+    },
+    {
+      "t": "2026-12-08T01:28:29Z",
+      "p": "bist",
+      "v": 499.97,
+      "b": 499.77
+    },
+    {
+      "t": "2026-12-08T01:28:29Z",
+      "p": "us",
+      "v": 499.54,
+      "b": 500.0
     }
   ],
   "views": [
