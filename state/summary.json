@@ -1,41 +1,41 @@
 {
-  "generated_utc": "2026-12-09T01:32:00Z",
-  "usdtry": 51.0559,
+  "generated_utc": "2026-12-09T02:48:44Z",
+  "usdtry": 51.0565,
   "start_utc": "2026-12-04T19:47:35Z",
   "portfolios": {
     "crypto": {
       "name": "Kripto",
       "currency": "USD",
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 496.13,
-      "value_usd": 496.13,
-      "return_pct": -0.77,
+      "value_local": 495.61,
+      "value_usd": 495.61,
+      "return_pct": -0.88,
       "benchmark": "BTC al-tut",
       "benchmark_start_usd": 49000.21,
-      "benchmark_value_usd": 483.71,
-      "benchmark_return_pct": -3.26,
+      "benchmark_value_usd": 481.79,
+      "benchmark_return_pct": -3.64,
       "cash_local": 371.74,
       "positions": [
         {
           "symbol": "BTC",
           "qty": 0.002087,
-          "price": 47404.05,
+          "price": 47215.4,
           "avg_cost": 47643.131677,
           "stop_pct": 15,
           "stop_price": 40496.6619,
-          "pnl_pct": -0.5,
-          "value_local": 98.93,
+          "pnl_pct": -0.9,
+          "value_local": 98.54,
           "weight_pct": 19.9
         },
         {
           "symbol": "ETH",
           "qty": 0.017847,
-          "price": 1426.31,
+          "price": 1419.46,
           "avg_cost": 1365.42,
           "stop_pct": 15.0,
           "stop_price": 1160.607,
-          "pnl_pct": 4.46,
-          "value_local": 25.46,
+          "pnl_pct": 3.96,
+          "value_local": 25.33,
           "weight_pct": 5.1
         }
       ],
@@ -119,11 +119,11 @@
       "currency": "TRY",
       "start_utc": "2026-12-07T01:27:53Z",
       "value_local": 25412.39,
-      "value_usd": 497.74,
+      "value_usd": 497.73,
       "return_pct": -0.45,
       "benchmark": "BIST 100",
       "benchmark_start_usd": 214.10243278519116,
-      "benchmark_value_usd": 487.84,
+      "benchmark_value_usd": 487.83,
       "benchmark_return_pct": -2.43,
       "cash_local": 14832.29,
       "positions": [
@@ -183,7 +183,18 @@
           "weight_pct": 9.8
         }
       ],
-      "pending_orders": [],
+      "pending_orders": [
+        {
+          "side": "buy",
+          "symbol": "TOASO",
+          "amount_pct": 7.0,
+          "stop_pct": 10.0,
+          "reason": "Endeks dibe inerken SMA20/50 üstünde, RSI 51, 20 günde pozitif; otomotiv ile sektör çeşitlendirmesi.",
+          "id": "2026-12-09-bist-1",
+          "created_utc": "2026-12-09T02:48:44Z",
+          "status": "pending"
+        }
+      ],
       "recent_trades": [
         {
           "side": "buy",

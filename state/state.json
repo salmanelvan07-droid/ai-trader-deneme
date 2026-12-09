@@ -5,7 +5,8 @@
     "2026-12-05-sabah.json",
     "2026-12-06.json",
     "2026-12-07.json",
-    "2026-12-08.json"
+    "2026-12-08.json",
+    "2026-12-09.json"
   ],
   "portfolios": {
     "crypto": {
@@ -100,8 +101,8 @@
         }
       },
       "last_px": {
-        "BTC": 47404.05,
-        "ETH": 1426.31
+        "BTC": 47215.4,
+        "ETH": 1419.46
       }
     },
     "bist": {
@@ -114,7 +115,18 @@
         "ALARK": 18.0,
         "GARAN": 14.0
       },
-      "pending": [],
+      "pending": [
+        {
+          "side": "buy",
+          "symbol": "TOASO",
+          "amount_pct": 7.0,
+          "stop_pct": 10.0,
+          "reason": "Endeks dibe inerken SMA20/50 üstünde, RSI 51, 20 günde pozitif; otomotiv ile sektör çeşitlendirmesi.",
+          "id": "2026-12-09-bist-1",
+          "created_utc": "2026-12-09T02:48:44Z",
+          "status": "pending"
+        }
+      ],
       "trades": [
         {
           "side": "buy",
@@ -339,6 +351,7 @@
   },
   "daily_counts": {
     "bist:2026-12-08": 2,
-    "us:2026-12-08": 2
+    "us:2026-12-08": 2,
+    "bist:2026-12-09": 1
   }
 }
