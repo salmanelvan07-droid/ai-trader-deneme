@@ -1,42 +1,42 @@
 {
-  "generated_utc": "2026-12-09T05:47:44Z",
-  "usdtry": 51.068,
+  "generated_utc": "2026-12-09T07:59:41Z",
+  "usdtry": 51.0693,
   "start_utc": "2026-12-04T19:47:35Z",
   "portfolios": {
     "crypto": {
       "name": "Kripto",
       "currency": "USD",
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 496.52,
-      "value_usd": 496.52,
-      "return_pct": -0.7,
+      "value_local": 498.11,
+      "value_usd": 498.11,
+      "return_pct": -0.38,
       "benchmark": "BTC al-tut",
       "benchmark_start_usd": 49000.21,
-      "benchmark_value_usd": 486.03,
-      "benchmark_return_pct": -2.79,
+      "benchmark_value_usd": 492.41,
+      "benchmark_return_pct": -1.52,
       "cash_local": 371.74,
       "positions": [
         {
           "symbol": "BTC",
           "qty": 0.002087,
-          "price": 47630.68,
+          "price": 48255.94,
           "avg_cost": 47643.131677,
           "stop_pct": 15,
           "stop_price": 40496.6619,
-          "pnl_pct": -0.03,
-          "value_local": 99.41,
-          "weight_pct": 20.0
+          "pnl_pct": 1.29,
+          "value_local": 100.71,
+          "weight_pct": 20.2
         },
         {
           "symbol": "ETH",
           "qty": 0.017847,
-          "price": 1421.72,
+          "price": 1437.78,
           "avg_cost": 1365.42,
           "stop_pct": 15.0,
           "stop_price": 1160.607,
-          "pnl_pct": 4.12,
-          "value_local": 25.37,
-          "weight_pct": 5.1
+          "pnl_pct": 5.3,
+          "value_local": 25.66,
+          "weight_pct": 5.2
         }
       ],
       "pending_orders": [],
@@ -118,83 +118,83 @@
       "name": "BIST",
       "currency": "TRY",
       "start_utc": "2026-12-07T01:27:53Z",
-      "value_local": 25412.39,
-      "value_usd": 497.62,
-      "return_pct": -0.48,
+      "value_local": 25305.03,
+      "value_usd": 495.5,
+      "return_pct": -0.9,
       "benchmark": "BIST 100",
       "benchmark_start_usd": 214.10243278519116,
-      "benchmark_value_usd": 487.72,
-      "benchmark_return_pct": -2.46,
-      "cash_local": 14832.29,
+      "benchmark_value_usd": 488.25,
+      "benchmark_return_pct": -2.35,
+      "cash_local": 13075.28,
       "positions": [
         {
           "symbol": "ALARK",
           "qty": 18.0,
-          "price": 107.9,
+          "price": 103.1,
           "avg_cost": 108.099998,
           "stop_pct": 10.0,
           "stop_price": 97.29,
-          "pnl_pct": -0.19,
-          "value_local": 1942.2,
-          "weight_pct": 7.6
+          "pnl_pct": -4.63,
+          "value_local": 1855.8,
+          "weight_pct": 7.3
         },
         {
           "symbol": "BIMAS",
           "qty": 6.0,
-          "price": 365.75,
+          "price": 372.0,
           "avg_cost": 371.0,
           "stop_pct": 10.0,
           "stop_price": 333.9,
-          "pnl_pct": -1.42,
-          "value_local": 2194.5,
-          "weight_pct": 8.6
+          "pnl_pct": 0.27,
+          "value_local": 2232.0,
+          "weight_pct": 8.8
         },
         {
           "symbol": "CCOLA",
           "qty": 25.0,
-          "price": 81.6,
+          "price": 79.15,
           "avg_cost": 81.25,
           "stop_pct": 10.0,
           "stop_price": 73.125,
-          "pnl_pct": 0.43,
-          "value_local": 2040.0,
-          "weight_pct": 8.0
+          "pnl_pct": -2.58,
+          "value_local": 1978.75,
+          "weight_pct": 7.8
         },
         {
           "symbol": "GARAN",
           "qty": 14.0,
-          "price": 137.1,
+          "price": 137.3,
           "avg_cost": 137.5,
           "stop_pct": 10.0,
           "stop_price": 123.75,
-          "pnl_pct": -0.29,
-          "value_local": 1919.4,
+          "pnl_pct": -0.15,
+          "value_local": 1922.2,
           "weight_pct": 7.6
         },
         {
           "symbol": "THYAO",
           "qty": 8.0,
-          "price": 310.5,
+          "price": 308.75,
           "avg_cost": 315.75,
           "stop_pct": 10.0,
           "stop_price": 284.175,
-          "pnl_pct": -1.66,
-          "value_local": 2484.0,
+          "pnl_pct": -2.22,
+          "value_local": 2470.0,
           "weight_pct": 9.8
-        }
-      ],
-      "pending_orders": [
+        },
         {
-          "side": "buy",
           "symbol": "TOASO",
-          "amount_pct": 7.0,
+          "qty": 7.0,
+          "price": 253.0,
+          "avg_cost": 250.5,
           "stop_pct": 10.0,
-          "reason": "Endeks dibe inerken SMA20/50 üstünde, RSI 51, 20 günde pozitif; otomotiv ile sektör çeşitlendirmesi.",
-          "id": "2026-12-09-bist-1",
-          "created_utc": "2026-12-09T02:48:44Z",
-          "status": "pending"
+          "stop_price": 225.45,
+          "pnl_pct": 1.0,
+          "value_local": 1771.0,
+          "weight_pct": 7.0
         }
       ],
+      "pending_orders": [],
       "recent_trades": [
         {
           "side": "buy",
@@ -270,9 +270,24 @@
           "fee": 3.85,
           "filled_utc": "2026-12-08T07:00:00Z",
           "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "TOASO",
+          "amount_pct": 7.0,
+          "stop_pct": 10.0,
+          "reason": "Endeks dibe inerken SMA20/50 üstünde, RSI 51, 20 günde pozitif; otomotiv ile sektör çeşitlendirmesi.",
+          "id": "2026-12-09-bist-1",
+          "created_utc": "2026-12-09T02:48:44Z",
+          "status": "filled",
+          "qty": 7.0,
+          "price": 250.5,
+          "fee": 3.507,
+          "filled_utc": "2026-12-09T07:00:00Z",
+          "note": null
         }
       ],
-      "trade_count": 5
+      "trade_count": 6
     },
     "us": {
       "name": "ABD",

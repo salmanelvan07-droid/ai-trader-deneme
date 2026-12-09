@@ -101,32 +101,22 @@
         }
       },
       "last_px": {
-        "BTC": 47630.68,
-        "ETH": 1421.72
+        "BTC": 48255.94,
+        "ETH": 1437.78
       }
     },
     "bist": {
       "start_utc": "2026-12-07T01:27:53Z",
-      "cash": 14832.2919,
+      "cash": 13075.2849,
       "positions": {
         "THYAO": 8.0,
         "BIMAS": 6.0,
         "CCOLA": 25.0,
         "ALARK": 18.0,
-        "GARAN": 14.0
+        "GARAN": 14.0,
+        "TOASO": 7.0
       },
-      "pending": [
-        {
-          "side": "buy",
-          "symbol": "TOASO",
-          "amount_pct": 7.0,
-          "stop_pct": 10.0,
-          "reason": "Endeks dibe inerken SMA20/50 üstünde, RSI 51, 20 günde pozitif; otomotiv ile sektör çeşitlendirmesi.",
-          "id": "2026-12-09-bist-1",
-          "created_utc": "2026-12-09T02:48:44Z",
-          "status": "pending"
-        }
-      ],
+      "pending": [],
       "trades": [
         {
           "side": "buy",
@@ -202,6 +192,21 @@
           "fee": 3.85,
           "filled_utc": "2026-12-08T07:00:00Z",
           "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "TOASO",
+          "amount_pct": 7.0,
+          "stop_pct": 10.0,
+          "reason": "Endeks dibe inerken SMA20/50 üstünde, RSI 51, 20 günde pozitif; otomotiv ile sektör çeşitlendirmesi.",
+          "id": "2026-12-09-bist-1",
+          "created_utc": "2026-12-09T02:48:44Z",
+          "status": "filled",
+          "qty": 7.0,
+          "price": 250.5,
+          "fee": 3.507,
+          "filled_utc": "2026-12-09T07:00:00Z",
+          "note": null
         }
       ],
       "benchmark_start_usd": 214.10243278519116,
@@ -225,14 +230,19 @@
         "GARAN": {
           "avg_cost": 137.5,
           "stop_pct": 10.0
+        },
+        "TOASO": {
+          "avg_cost": 250.5,
+          "stop_pct": 10.0
         }
       },
       "last_px": {
-        "THYAO": 310.5,
-        "BIMAS": 365.75,
-        "CCOLA": 81.5999984741211,
-        "ALARK": 107.9000015258789,
-        "GARAN": 137.10000610351562
+        "THYAO": 308.75,
+        "BIMAS": 372.0,
+        "CCOLA": 79.1500015258789,
+        "ALARK": 103.0999984741211,
+        "GARAN": 137.3000030517578,
+        "TOASO": 253.0
       }
     },
     "us": {
