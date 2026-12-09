@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-12-09T02:55:00Z",
+  "portfolios": {
+    "bist": {
+      "view": "BIST 100 10.665 ile 52 hafta dibinde (RSI ~29), 60 günde −%25; düşüş trendi sürüyor ama portföy endeksin ~2 puan önünde. Kademeli plan devam: farklı sektörden, SMA20/50 üstünde tutunan tek isimle ~%49 yatırıma çıkış.",
+      "orders": [
+        {"side": "buy", "symbol": "TOASO", "amount_pct": 7, "stop_pct": 10, "reason": "Endeks dibe inerken SMA20/50 üstünde, RSI 51, 20 günde pozitif; otomotiv ile sektör çeşitlendirmesi."}
+      ]
+    },
+    "us": {
+      "view": "SPY SMA50 altında, NVDA/ORCL/AMD satışı sürüyor; bu hafta Fed kararı var ve şahin sürpriz (artırım) konuşuluyor. Emirler kararın öncesinde açılışta dolacağı için yeni alım yok; %47 nakit korunuyor.",
+      "orders": []
+    },
+    "crypto": {
+      "view": "BTC 47,4 bin $, 5 günde +%4 tepki ama SMA20 (55,5 bin) çok altında, RSI ~22. Plan gereği Fed kararı netleşmeden yeni alım yok; %75 nakit, stop'lar %15'te.",
+      "orders": []
+    }
+  }
+}
