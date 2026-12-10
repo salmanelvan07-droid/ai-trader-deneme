@@ -1,0 +1,24 @@
+{
+  "created_utc": "2026-12-10T02:48:19Z",
+  "portfolios": {
+    "bist": {
+      "view": "BIST 100 9 Aralık'ta %1,4 tepkiyle 10.812'ye çıktı ama 52 hafta dibine yakın ve SMA20/50 altında; Fed'in 2027 için artırım sinyali gelişmekte olan piyasalar için olumsuz. Kademeli plan sürüyor: SMA50 üstünde kalan tek ek isimle ~%55 yatırım.",
+      "orders": [
+        {"side": "buy", "symbol": "TAVHL", "amount_pct": 6, "stop_pct": 10, "reason": "SMA50 üstünde, 60 günde +%5, RSI 43; döviz gelirli havalimanı işletmecisi, THYAO dışında turizm/ulaşım çeşitlendirmesi."}
+      ]
+    },
+    "us": {
+      "view": "Fed beklendiği gibi faizi %4,00–4,25'e artırdı, 2027'de daha fazla artırım sinyali verdi; piyasa yatay kapandı. Belirsizlik geride kaldı, nakdi (%47) azaltmaya başlıyorum: çekirdek endeks + teknoloji dışı savunmacı kalite.",
+      "orders": [
+        {"side": "buy", "symbol": "SPY", "amount_pct": 10, "stop_pct": 8, "reason": "Fed sonrası çekirdek endeks payını ~%35'e çıkar; kıyasa yakın kalmak için."},
+        {"side": "buy", "symbol": "COST", "amount_pct": 6, "stop_pct": 10, "reason": "60 günde +%20, SMA50 üstünde, RSI 43 ile geri çekilmeden giriş; şahin Fed ortamında savunmacı tüketim."}
+      ]
+    },
+    "crypto": {
+      "view": "Fed artırımı beklendiği gibi geldi, BTC 50 bin $ civarında tuttu; 5 günde +%16 ama SMA20 (55,2 bin) altında, RSI 31. Fed engeli kalktı, ikinci kademeyle yatırımı ~%36'ya çıkarıyorum; ETH sabit.",
+      "orders": [
+        {"side": "buy", "symbol": "BTC", "amount_pct": 10, "stop_pct": 15, "reason": "Fed belirsizliği geride, 43 bin dibinden toparlanma sürüyor; BTC ağırlığı ~%31'e (sınır %60), stop %15."}
+      ]
+    }
+  }
+}
