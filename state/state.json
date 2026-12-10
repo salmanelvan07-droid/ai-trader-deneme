@@ -117,33 +117,23 @@
         }
       },
       "last_px": {
-        "BTC": 48790.73,
-        "ETH": 1486.49
+        "BTC": 47763.88,
+        "ETH": 1460.41
       }
     },
     "bist": {
       "start_utc": "2026-12-07T01:27:53Z",
-      "cash": 13075.2849,
+      "cash": 11671.2324,
       "positions": {
         "THYAO": 8.0,
         "BIMAS": 6.0,
         "CCOLA": 25.0,
         "ALARK": 18.0,
         "GARAN": 14.0,
-        "TOASO": 7.0
+        "TOASO": 7.0,
+        "TAVHL": 5.0
       },
-      "pending": [
-        {
-          "side": "buy",
-          "symbol": "TAVHL",
-          "amount_pct": 6.0,
-          "stop_pct": 10.0,
-          "reason": "SMA50 üstünde, 60 günde +%5, RSI 43; döviz gelirli havalimanı işletmecisi, THYAO dışında turizm/ulaşım çeşitlendirmesi.",
-          "id": "2026-12-10-bist-1",
-          "created_utc": "2026-12-10T02:48:19Z",
-          "status": "pending"
-        }
-      ],
+      "pending": [],
       "trades": [
         {
           "side": "buy",
@@ -234,6 +224,21 @@
           "fee": 3.507,
           "filled_utc": "2026-12-09T07:00:00Z",
           "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "TAVHL",
+          "amount_pct": 6.0,
+          "stop_pct": 10.0,
+          "reason": "SMA50 üstünde, 60 günde +%5, RSI 43; döviz gelirli havalimanı işletmecisi, THYAO dışında turizm/ulaşım çeşitlendirmesi.",
+          "id": "2026-12-10-bist-1",
+          "created_utc": "2026-12-10T02:48:19Z",
+          "status": "filled",
+          "qty": 5.0,
+          "price": 280.25,
+          "fee": 2.8025,
+          "filled_utc": "2026-12-10T07:00:00Z",
+          "note": null
         }
       ],
       "benchmark_start_usd": 214.10243278519116,
@@ -261,15 +266,20 @@
         "TOASO": {
           "avg_cost": 250.5,
           "stop_pct": 10.0
+        },
+        "TAVHL": {
+          "avg_cost": 280.25,
+          "stop_pct": 10.0
         }
       },
       "last_px": {
-        "THYAO": 309.75,
-        "BIMAS": 372.25,
-        "CCOLA": 79.6500015258789,
-        "ALARK": 102.4000015258789,
-        "GARAN": 136.89999389648438,
-        "TOASO": 252.0
+        "THYAO": 314.5,
+        "BIMAS": 372.0,
+        "CCOLA": 77.80000305175781,
+        "ALARK": 103.80000305175781,
+        "GARAN": 136.10000610351562,
+        "TOASO": 267.75,
+        "TAVHL": 278.75
       }
     },
     "us": {
