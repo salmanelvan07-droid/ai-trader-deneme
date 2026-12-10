@@ -1,41 +1,41 @@
 {
-  "generated_utc": "2026-12-10T00:21:14Z",
-  "usdtry": 51.0865,
+  "generated_utc": "2026-12-10T02:48:46Z",
+  "usdtry": 51.0886,
   "start_utc": "2026-12-04T19:47:35Z",
   "portfolios": {
     "crypto": {
       "name": "Kripto",
       "currency": "USD",
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 503.2,
-      "value_usd": 503.2,
-      "return_pct": 0.64,
+      "value_local": 500.31,
+      "value_usd": 500.31,
+      "return_pct": 0.06,
       "benchmark": "BTC al-tut",
       "benchmark_start_usd": 49000.21,
-      "benchmark_value_usd": 511.54,
-      "benchmark_return_pct": 2.31,
-      "cash_local": 371.74,
+      "benchmark_value_usd": 499.56,
+      "benchmark_return_pct": -0.09,
+      "cash_local": 321.66,
       "positions": [
         {
           "symbol": "BTC",
-          "qty": 0.002087,
-          "price": 50131.59,
-          "avg_cost": 47643.131677,
-          "stop_pct": 15,
-          "stop_price": 40496.6619,
-          "pnl_pct": 5.22,
-          "value_local": 104.62,
-          "weight_pct": 20.8
+          "qty": 0.003109,
+          "price": 48957.45,
+          "avg_cost": 48075.178421,
+          "stop_pct": 15.0,
+          "stop_price": 40863.9017,
+          "pnl_pct": 1.84,
+          "value_local": 152.21,
+          "weight_pct": 30.4
         },
         {
           "symbol": "ETH",
           "qty": 0.017847,
-          "price": 1503.81,
+          "price": 1481.67,
           "avg_cost": 1365.42,
           "stop_pct": 15.0,
           "stop_price": 1160.607,
-          "pnl_pct": 10.14,
-          "value_local": 26.84,
+          "pnl_pct": 8.51,
+          "value_local": 26.44,
           "weight_pct": 5.3
         }
       ],
@@ -110,21 +110,36 @@
           "fee": 0.0244,
           "filled_utc": "2026-12-06T02:45:12Z",
           "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "BTC",
+          "amount_pct": 10.0,
+          "stop_pct": 15.0,
+          "reason": "Fed belirsizliği geride, 43 bin dibinden toparlanma sürüyor; BTC ağırlığı ~%31'e (sınır %60), stop %15.",
+          "id": "2026-12-10-crypto-1",
+          "created_utc": "2026-12-10T02:48:19Z",
+          "status": "filled",
+          "qty": 0.001022,
+          "price": 48957.45,
+          "fee": 0.05,
+          "filled_utc": "2026-12-10T02:48:46Z",
+          "note": null
         }
       ],
-      "trade_count": 5
+      "trade_count": 6
     },
     "bist": {
       "name": "BIST",
       "currency": "TRY",
       "start_utc": "2026-12-07T01:27:53Z",
       "value_local": 25301.83,
-      "value_usd": 495.27,
+      "value_usd": 495.25,
       "return_pct": -0.95,
       "benchmark": "BIST 100",
       "benchmark_start_usd": 214.10243278519116,
-      "benchmark_value_usd": 487.55,
-      "benchmark_return_pct": -2.49,
+      "benchmark_value_usd": 494.24,
+      "benchmark_return_pct": -1.15,
       "cash_local": 13075.28,
       "positions": [
         {
@@ -194,7 +209,18 @@
           "weight_pct": 7.0
         }
       ],
-      "pending_orders": [],
+      "pending_orders": [
+        {
+          "side": "buy",
+          "symbol": "TAVHL",
+          "amount_pct": 6.0,
+          "stop_pct": 10.0,
+          "reason": "SMA50 üstünde, 60 günde +%5, RSI 43; döviz gelirli havalimanı işletmecisi, THYAO dışında turizm/ulaşım çeşitlendirmesi.",
+          "id": "2026-12-10-bist-1",
+          "created_utc": "2026-12-10T02:48:19Z",
+          "status": "pending"
+        }
+      ],
       "recent_trades": [
         {
           "side": "buy",
@@ -347,7 +373,28 @@
           "weight_pct": 10.1
         }
       ],
-      "pending_orders": [],
+      "pending_orders": [
+        {
+          "side": "buy",
+          "symbol": "SPY",
+          "amount_pct": 10.0,
+          "stop_pct": 8.0,
+          "reason": "Fed sonrası çekirdek endeks payını ~%35'e çıkar; kıyasa yakın kalmak için.",
+          "id": "2026-12-10-us-1",
+          "created_utc": "2026-12-10T02:48:19Z",
+          "status": "pending"
+        },
+        {
+          "side": "buy",
+          "symbol": "COST",
+          "amount_pct": 6.0,
+          "stop_pct": 10.0,
+          "reason": "60 günde +%20, SMA50 üstünde, RSI 43 ile geri çekilmeden giriş; şahin Fed ortamında savunmacı tüketim.",
+          "id": "2026-12-10-us-2",
+          "created_utc": "2026-12-10T02:48:19Z",
+          "status": "pending"
+        }
+      ],
       "recent_trades": [
         {
           "side": "buy",

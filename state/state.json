@@ -6,14 +6,15 @@
     "2026-12-06.json",
     "2026-12-07.json",
     "2026-12-08.json",
-    "2026-12-09.json"
+    "2026-12-09.json",
+    "2026-12-10.json"
   ],
   "portfolios": {
     "crypto": {
       "start_utc": "2026-12-04T19:47:35Z",
-      "cash": 371.7406,
+      "cash": 321.6561,
       "positions": {
-        "BTC": 0.002087,
+        "BTC": 0.003109,
         "ETH": 0.017847
       },
       "pending": [],
@@ -87,13 +88,28 @@
           "fee": 0.0244,
           "filled_utc": "2026-12-06T02:45:12Z",
           "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "BTC",
+          "amount_pct": 10.0,
+          "stop_pct": 15.0,
+          "reason": "Fed belirsizliği geride, 43 bin dibinden toparlanma sürüyor; BTC ağırlığı ~%31'e (sınır %60), stop %15.",
+          "id": "2026-12-10-crypto-1",
+          "created_utc": "2026-12-10T02:48:19Z",
+          "status": "filled",
+          "qty": 0.001022,
+          "price": 48957.45,
+          "fee": 0.05,
+          "filled_utc": "2026-12-10T02:48:46Z",
+          "note": null
         }
       ],
       "benchmark_start_usd": 49000.21,
       "meta": {
         "BTC": {
-          "avg_cost": 47643.131677,
-          "stop_pct": 15
+          "avg_cost": 48075.178421,
+          "stop_pct": 15.0
         },
         "ETH": {
           "avg_cost": 1365.42,
@@ -101,8 +117,8 @@
         }
       },
       "last_px": {
-        "BTC": 50131.59,
-        "ETH": 1503.81
+        "BTC": 48957.45,
+        "ETH": 1481.67
       }
     },
     "bist": {
@@ -116,7 +132,18 @@
         "GARAN": 14.0,
         "TOASO": 7.0
       },
-      "pending": [],
+      "pending": [
+        {
+          "side": "buy",
+          "symbol": "TAVHL",
+          "amount_pct": 6.0,
+          "stop_pct": 10.0,
+          "reason": "SMA50 üstünde, 60 günde +%5, RSI 43; döviz gelirli havalimanı işletmecisi, THYAO dışında turizm/ulaşım çeşitlendirmesi.",
+          "id": "2026-12-10-bist-1",
+          "created_utc": "2026-12-10T02:48:19Z",
+          "status": "pending"
+        }
+      ],
       "trades": [
         {
           "side": "buy",
@@ -254,7 +281,28 @@
         "V": 0.1148,
         "LLY": 0.0279
       },
-      "pending": [],
+      "pending": [
+        {
+          "side": "buy",
+          "symbol": "SPY",
+          "amount_pct": 10.0,
+          "stop_pct": 8.0,
+          "reason": "Fed sonrası çekirdek endeks payını ~%35'e çıkar; kıyasa yakın kalmak için.",
+          "id": "2026-12-10-us-1",
+          "created_utc": "2026-12-10T02:48:19Z",
+          "status": "pending"
+        },
+        {
+          "side": "buy",
+          "symbol": "COST",
+          "amount_pct": 6.0,
+          "stop_pct": 10.0,
+          "reason": "60 günde +%20, SMA50 üstünde, RSI 43 ile geri çekilmeden giriş; şahin Fed ortamında savunmacı tüketim.",
+          "id": "2026-12-10-us-2",
+          "created_utc": "2026-12-10T02:48:19Z",
+          "status": "pending"
+        }
+      ],
       "trades": [
         {
           "side": "buy",
@@ -362,6 +410,9 @@
   "daily_counts": {
     "bist:2026-12-08": 2,
     "us:2026-12-08": 2,
-    "bist:2026-12-09": 1
+    "bist:2026-12-09": 1,
+    "bist:2026-12-10": 1,
+    "us:2026-12-10": 2,
+    "crypto:2026-12-10": 1
   }
 }
