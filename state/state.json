@@ -117,8 +117,8 @@
         }
       },
       "last_px": {
-        "BTC": 48188.95,
-        "ETH": 1471.6
+        "BTC": 47403.0,
+        "ETH": 1459.81
       }
     },
     "bist": {
@@ -273,46 +273,26 @@
         }
       },
       "last_px": {
-        "THYAO": 315.0,
-        "BIMAS": 379.0,
-        "CCOLA": 79.1500015258789,
-        "ALARK": 104.5999984741211,
-        "GARAN": 137.39999389648438,
-        "TOASO": 278.0,
-        "TAVHL": 284.75
+        "THYAO": 314.0,
+        "BIMAS": 376.0,
+        "CCOLA": 78.5999984741211,
+        "ALARK": 103.69999694824219,
+        "GARAN": 137.3000030517578,
+        "TOASO": 276.0,
+        "TAVHL": 282.5
       }
     },
     "us": {
       "start_utc": "2026-12-07T01:27:53Z",
-      "cash": 235.3759,
+      "cash": 156.2567,
       "positions": {
-        "SPY": 0.1724,
+        "SPY": 0.2413,
         "BRK-B": 0.0853,
         "V": 0.1148,
-        "LLY": 0.0279
+        "LLY": 0.0279,
+        "COST": 0.0276
       },
-      "pending": [
-        {
-          "side": "buy",
-          "symbol": "SPY",
-          "amount_pct": 10.0,
-          "stop_pct": 8.0,
-          "reason": "Fed sonrası çekirdek endeks payını ~%35'e çıkar; kıyasa yakın kalmak için.",
-          "id": "2026-12-10-us-1",
-          "created_utc": "2026-12-10T02:48:19Z",
-          "status": "pending"
-        },
-        {
-          "side": "buy",
-          "symbol": "COST",
-          "amount_pct": 6.0,
-          "stop_pct": 10.0,
-          "reason": "60 günde +%20, SMA50 üstünde, RSI 43 ile geri çekilmeden giriş; şahin Fed ortamında savunmacı tüketim.",
-          "id": "2026-12-10-us-2",
-          "created_utc": "2026-12-10T02:48:19Z",
-          "status": "pending"
-        }
-      ],
+      "pending": [],
       "trades": [
         {
           "side": "buy",
@@ -388,12 +368,42 @@
           "fee": 0.0,
           "filled_utc": "2026-12-08T14:30:00Z",
           "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "SPY",
+          "amount_pct": 10.0,
+          "stop_pct": 8.0,
+          "reason": "Fed sonrası çekirdek endeks payını ~%35'e çıkar; kıyasa yakın kalmak için.",
+          "id": "2026-12-10-us-1",
+          "created_utc": "2026-12-10T02:48:19Z",
+          "status": "filled",
+          "qty": 0.0689,
+          "price": 717.9600219726562,
+          "fee": 0.0,
+          "filled_utc": "2026-12-10T14:30:00Z",
+          "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "COST",
+          "amount_pct": 6.0,
+          "stop_pct": 10.0,
+          "reason": "60 günde +%20, SMA50 üstünde, RSI 43 ile geri çekilmeden giriş; şahin Fed ortamında savunmacı tüketim.",
+          "id": "2026-12-10-us-2",
+          "created_utc": "2026-12-10T02:48:19Z",
+          "status": "filled",
+          "qty": 0.0276,
+          "price": 1074.3399658203125,
+          "fee": 0.0,
+          "filled_utc": "2026-12-10T14:30:00Z",
+          "note": null
         }
       ],
       "benchmark_start_usd": 728.0800170898438,
       "meta": {
         "SPY": {
-          "avg_cost": 724.031502,
+          "avg_cost": 722.297872,
           "stop_pct": 8.0
         },
         "BRK-B": {
@@ -407,13 +417,18 @@
         "LLY": {
           "avg_cost": 1429.949951,
           "stop_pct": 10.0
+        },
+        "COST": {
+          "avg_cost": 1074.339966,
+          "stop_pct": 10.0
         }
       },
       "last_px": {
-        "SPY": 724.75,
-        "BRK-B": 571.489990234375,
-        "V": 439.7200012207031,
-        "LLY": 1407.68994140625
+        "SPY": 713.5900268554688,
+        "BRK-B": 567.094970703125,
+        "V": 432.25,
+        "LLY": 1386.3499755859375,
+        "COST": 1072.6199951171875
       }
     }
   },

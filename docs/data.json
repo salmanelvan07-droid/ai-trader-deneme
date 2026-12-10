@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-10T13:59:33Z",
-  "usdtry": 51.0949,
+  "generated_utc": "2026-12-10T15:57:51Z",
+  "usdtry": 51.092,
   "end_utc": "2027-03-08T00:00:00Z",
   "start_capital_usd": 500,
   "portfolios": {
@@ -11,89 +11,89 @@
       "planned_start_utc": "2026-12-07T00:30:00Z",
       "started": true,
       "start_utc": "2026-12-07T01:27:53Z",
-      "value_local": 25620.13,
-      "value_usd": 501.42,
-      "return_pct": 0.28,
+      "value_local": 25537.53,
+      "value_usd": 499.83,
+      "return_pct": -0.03,
       "benchmark_start_usd": 214.10243278519116,
-      "benchmark_value_usd": 496.71,
-      "benchmark_return_pct": -0.66,
+      "benchmark_value_usd": 495.45,
+      "benchmark_return_pct": -0.91,
       "cash_local": 11671.23,
       "positions": [
         {
           "symbol": "ALARK",
           "qty": 18.0,
-          "price": 104.6,
+          "price": 103.7,
           "avg_cost": 108.099998,
           "stop_pct": 10.0,
           "stop_price": 97.29,
-          "pnl_pct": -3.24,
-          "value_local": 1882.8,
+          "pnl_pct": -4.07,
+          "value_local": 1866.6,
           "weight_pct": 7.3
         },
         {
           "symbol": "BIMAS",
           "qty": 6.0,
-          "price": 379.0,
+          "price": 376.0,
           "avg_cost": 371.0,
           "stop_pct": 10.0,
           "stop_price": 333.9,
-          "pnl_pct": 2.16,
-          "value_local": 2274.0,
-          "weight_pct": 8.9
+          "pnl_pct": 1.35,
+          "value_local": 2256.0,
+          "weight_pct": 8.8
         },
         {
           "symbol": "CCOLA",
           "qty": 25.0,
-          "price": 79.15,
+          "price": 78.6,
           "avg_cost": 81.25,
           "stop_pct": 10.0,
           "stop_price": 73.125,
-          "pnl_pct": -2.58,
-          "value_local": 1978.75,
+          "pnl_pct": -3.26,
+          "value_local": 1965.0,
           "weight_pct": 7.7
         },
         {
           "symbol": "GARAN",
           "qty": 14.0,
-          "price": 137.4,
+          "price": 137.3,
           "avg_cost": 137.5,
           "stop_pct": 10.0,
           "stop_price": 123.75,
-          "pnl_pct": -0.07,
-          "value_local": 1923.6,
+          "pnl_pct": -0.15,
+          "value_local": 1922.2,
           "weight_pct": 7.5
         },
         {
           "symbol": "TAVHL",
           "qty": 5.0,
-          "price": 284.75,
+          "price": 282.5,
           "avg_cost": 280.25,
           "stop_pct": 10.0,
           "stop_price": 252.225,
-          "pnl_pct": 1.61,
-          "value_local": 1423.75,
-          "weight_pct": 5.6
+          "pnl_pct": 0.8,
+          "value_local": 1412.5,
+          "weight_pct": 5.5
         },
         {
           "symbol": "THYAO",
           "qty": 8.0,
-          "price": 315.0,
+          "price": 314.0,
           "avg_cost": 315.75,
           "stop_pct": 10.0,
           "stop_price": 284.175,
-          "pnl_pct": -0.24,
-          "value_local": 2520.0,
+          "pnl_pct": -0.55,
+          "value_local": 2512.0,
           "weight_pct": 9.8
         },
         {
           "symbol": "TOASO",
           "qty": 7.0,
-          "price": 278.0,
+          "price": 276.0,
           "avg_cost": 250.5,
           "stop_pct": 10.0,
           "stop_price": 225.45,
-          "pnl_pct": 10.98,
-          "value_local": 1946.0,
+          "pnl_pct": 10.18,
+          "value_local": 1932.0,
           "weight_pct": 7.6
         }
       ],
@@ -321,81 +321,71 @@
       "planned_start_utc": "2026-12-07T00:30:00Z",
       "started": true,
       "start_utc": "2026-12-07T01:27:53Z",
-      "value_local": 498.83,
-      "value_usd": 498.83,
-      "return_pct": -0.23,
+      "value_local": 494.72,
+      "value_usd": 494.72,
+      "return_pct": -1.06,
       "benchmark_start_usd": 728.0800170898438,
-      "benchmark_value_usd": 497.71,
-      "benchmark_return_pct": -0.46,
-      "cash_local": 235.38,
+      "benchmark_value_usd": 490.05,
+      "benchmark_return_pct": -1.99,
+      "cash_local": 156.26,
       "positions": [
         {
           "symbol": "BRK-B",
           "qty": 0.0853,
-          "price": 571.49,
+          "price": 567.095,
           "avg_cost": 585.784973,
           "stop_pct": 10.0,
           "stop_price": 527.2065,
-          "pnl_pct": -2.44,
-          "value_local": 48.75,
+          "pnl_pct": -3.19,
+          "value_local": 48.37,
           "weight_pct": 9.8
+        },
+        {
+          "symbol": "COST",
+          "qty": 0.0276,
+          "price": 1072.62,
+          "avg_cost": 1074.339966,
+          "stop_pct": 10.0,
+          "stop_price": 966.906,
+          "pnl_pct": -0.16,
+          "value_local": 29.6,
+          "weight_pct": 6.0
         },
         {
           "symbol": "LLY",
           "qty": 0.0279,
-          "price": 1407.6899,
+          "price": 1386.35,
           "avg_cost": 1429.949951,
           "stop_pct": 10.0,
           "stop_price": 1286.955,
-          "pnl_pct": -1.56,
-          "value_local": 39.27,
-          "weight_pct": 7.9
+          "pnl_pct": -3.05,
+          "value_local": 38.68,
+          "weight_pct": 7.8
         },
         {
           "symbol": "SPY",
-          "qty": 0.1724,
-          "price": 724.75,
-          "avg_cost": 724.031502,
+          "qty": 0.2413,
+          "price": 713.59,
+          "avg_cost": 722.297872,
           "stop_pct": 8.0,
-          "stop_price": 666.109,
-          "pnl_pct": 0.1,
-          "value_local": 124.95,
-          "weight_pct": 25.0
+          "stop_price": 664.514,
+          "pnl_pct": -1.21,
+          "value_local": 172.19,
+          "weight_pct": 34.8
         },
         {
           "symbol": "V",
           "qty": 0.1148,
-          "price": 439.72,
+          "price": 432.25,
           "avg_cost": 435.0,
           "stop_pct": 10.0,
           "stop_price": 391.5,
-          "pnl_pct": 1.09,
-          "value_local": 50.48,
-          "weight_pct": 10.1
+          "pnl_pct": -0.63,
+          "value_local": 49.62,
+          "weight_pct": 10.0
         }
       ],
-      "pending_orders": [
-        {
-          "side": "buy",
-          "symbol": "SPY",
-          "amount_pct": 10.0,
-          "stop_pct": 8.0,
-          "reason": "Fed sonrası çekirdek endeks payını ~%35'e çıkar; kıyasa yakın kalmak için.",
-          "id": "2026-12-10-us-1",
-          "created_utc": "2026-12-10T02:48:19Z",
-          "status": "pending"
-        },
-        {
-          "side": "buy",
-          "symbol": "COST",
-          "amount_pct": 6.0,
-          "stop_pct": 10.0,
-          "reason": "60 günde +%20, SMA50 üstünde, RSI 43 ile geri çekilmeden giriş; şahin Fed ortamında savunmacı tüketim.",
-          "id": "2026-12-10-us-2",
-          "created_utc": "2026-12-10T02:48:19Z",
-          "status": "pending"
-        }
-      ],
+      "pending_orders": [],
       "recent_trades": [
         {
           "side": "buy",
@@ -471,9 +461,39 @@
           "fee": 0.0,
           "filled_utc": "2026-12-08T14:30:00Z",
           "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "SPY",
+          "amount_pct": 10.0,
+          "stop_pct": 8.0,
+          "reason": "Fed sonrası çekirdek endeks payını ~%35'e çıkar; kıyasa yakın kalmak için.",
+          "id": "2026-12-10-us-1",
+          "created_utc": "2026-12-10T02:48:19Z",
+          "status": "filled",
+          "qty": 0.0689,
+          "price": 717.9600219726562,
+          "fee": 0.0,
+          "filled_utc": "2026-12-10T14:30:00Z",
+          "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "COST",
+          "amount_pct": 6.0,
+          "stop_pct": 10.0,
+          "reason": "60 günde +%20, SMA50 üstünde, RSI 43 ile geri çekilmeden giriş; şahin Fed ortamında savunmacı tüketim.",
+          "id": "2026-12-10-us-2",
+          "created_utc": "2026-12-10T02:48:19Z",
+          "status": "filled",
+          "qty": 0.0276,
+          "price": 1074.3399658203125,
+          "fee": 0.0,
+          "filled_utc": "2026-12-10T14:30:00Z",
+          "note": null
         }
       ],
-      "trade_count": 5,
+      "trade_count": 7,
       "trades": [
         {
           "side": "buy",
@@ -549,6 +569,36 @@
           "fee": 0.0,
           "filled_utc": "2026-12-08T14:30:00Z",
           "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "SPY",
+          "amount_pct": 10.0,
+          "stop_pct": 8.0,
+          "reason": "Fed sonrası çekirdek endeks payını ~%35'e çıkar; kıyasa yakın kalmak için.",
+          "id": "2026-12-10-us-1",
+          "created_utc": "2026-12-10T02:48:19Z",
+          "status": "filled",
+          "qty": 0.0689,
+          "price": 717.9600219726562,
+          "fee": 0.0,
+          "filled_utc": "2026-12-10T14:30:00Z",
+          "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "COST",
+          "amount_pct": 6.0,
+          "stop_pct": 10.0,
+          "reason": "60 günde +%20, SMA50 üstünde, RSI 43 ile geri çekilmeden giriş; şahin Fed ortamında savunmacı tüketim.",
+          "id": "2026-12-10-us-2",
+          "created_utc": "2026-12-10T02:48:19Z",
+          "status": "filled",
+          "qty": 0.0276,
+          "price": 1074.3399658203125,
+          "fee": 0.0,
+          "filled_utc": "2026-12-10T14:30:00Z",
+          "note": null
         }
       ]
     },
@@ -559,34 +609,34 @@
       "planned_start_utc": "2026-12-04T19:45:00Z",
       "started": true,
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 497.74,
-      "value_usd": 497.74,
-      "return_pct": -0.45,
+      "value_local": 495.09,
+      "value_usd": 495.09,
+      "return_pct": -0.98,
       "benchmark_start_usd": 49000.21,
-      "benchmark_value_usd": 491.72,
-      "benchmark_return_pct": -1.66,
+      "benchmark_value_usd": 483.7,
+      "benchmark_return_pct": -3.26,
       "cash_local": 321.66,
       "positions": [
         {
           "symbol": "BTC",
           "qty": 0.003109,
-          "price": 48188.95,
+          "price": 47403.0,
           "avg_cost": 48075.178421,
           "stop_pct": 15.0,
           "stop_price": 40863.9017,
-          "pnl_pct": 0.24,
-          "value_local": 149.82,
-          "weight_pct": 30.1
+          "pnl_pct": -1.4,
+          "value_local": 147.38,
+          "weight_pct": 29.8
         },
         {
           "symbol": "ETH",
           "qty": 0.017847,
-          "price": 1471.6,
+          "price": 1459.81,
           "avg_cost": 1365.42,
           "stop_pct": 15.0,
           "stop_price": 1160.607,
-          "pnl_pct": 7.78,
-          "value_local": 26.26,
+          "pnl_pct": 6.91,
+          "value_local": 26.05,
           "weight_pct": 5.3
         }
       ],
@@ -2052,6 +2102,24 @@
       "p": "us",
       "v": 498.83,
       "b": 497.71
+    },
+    {
+      "t": "2026-12-10T15:57:51Z",
+      "p": "crypto",
+      "v": 495.09,
+      "b": 483.7
+    },
+    {
+      "t": "2026-12-10T15:57:51Z",
+      "p": "bist",
+      "v": 499.83,
+      "b": 495.45
+    },
+    {
+      "t": "2026-12-10T15:57:51Z",
+      "p": "us",
+      "v": 494.72,
+      "b": 490.05
     }
   ],
   "views": [
