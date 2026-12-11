@@ -133,13 +133,13 @@
         }
       },
       "last_px": {
-        "BTC": 46694.04,
-        "ETH": 1447.45
+        "BTC": 46284.3,
+        "ETH": 1433.7
       }
     },
     "bist": {
       "start_utc": "2026-12-07T01:27:53Z",
-      "cash": 11671.2324,
+      "cash": 10287.4704,
       "positions": {
         "THYAO": 8.0,
         "BIMAS": 6.0,
@@ -147,20 +147,10 @@
         "ALARK": 18.0,
         "GARAN": 14.0,
         "TOASO": 7.0,
-        "TAVHL": 5.0
+        "TAVHL": 5.0,
+        "ASELS": 4.0
       },
-      "pending": [
-        {
-          "side": "buy",
-          "symbol": "ASELS",
-          "amount_pct": 6.0,
-          "stop_pct": 10.0,
-          "reason": "SMA20 ve SMA50 üstünde, RSI 57; zayıf piyasada göreceli güç, savunma sanayii çeşitlendirmesi.",
-          "id": "2026-12-11-bist-1",
-          "created_utc": "2026-12-11T02:51:47Z",
-          "status": "pending"
-        }
-      ],
+      "pending": [],
       "trades": [
         {
           "side": "buy",
@@ -266,6 +256,21 @@
           "fee": 2.8025,
           "filled_utc": "2026-12-10T07:00:00Z",
           "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "ASELS",
+          "amount_pct": 6.0,
+          "stop_pct": 10.0,
+          "reason": "SMA20 ve SMA50 üstünde, RSI 57; zayıf piyasada göreceli güç, savunma sanayii çeşitlendirmesi.",
+          "id": "2026-12-11-bist-1",
+          "created_utc": "2026-12-11T02:51:47Z",
+          "status": "filled",
+          "qty": 4.0,
+          "price": 345.25,
+          "fee": 2.762,
+          "filled_utc": "2026-12-11T07:00:00Z",
+          "note": null
         }
       ],
       "benchmark_start_usd": 214.10243278519116,
@@ -297,16 +302,21 @@
         "TAVHL": {
           "avg_cost": 280.25,
           "stop_pct": 10.0
+        },
+        "ASELS": {
+          "avg_cost": 345.25,
+          "stop_pct": 10.0
         }
       },
       "last_px": {
-        "THYAO": 309.5,
-        "BIMAS": 377.25,
-        "CCOLA": 76.80000305175781,
-        "ALARK": 103.80000305175781,
-        "GARAN": 136.3000030517578,
-        "TOASO": 255.25,
-        "TAVHL": 280.25
+        "THYAO": 319.5,
+        "BIMAS": 374.5,
+        "CCOLA": 77.4000015258789,
+        "ALARK": 100.80000305175781,
+        "GARAN": 136.1999969482422,
+        "TOASO": 271.5,
+        "TAVHL": 284.25,
+        "ASELS": 346.75
       }
     },
     "us": {
