@@ -133,8 +133,8 @@
         }
       },
       "last_px": {
-        "BTC": 46611.83,
-        "ETH": 1445.7
+        "BTC": 46520.52,
+        "ETH": 1434.59
       }
     },
     "bist": {
@@ -309,38 +309,28 @@
         }
       },
       "last_px": {
-        "THYAO": 331.75,
-        "BIMAS": 373.75,
-        "CCOLA": 76.75,
-        "ALARK": 101.5999984741211,
-        "GARAN": 138.6999969482422,
-        "TOASO": 271.5,
-        "TAVHL": 288.0,
-        "ASELS": 348.75
+        "THYAO": 334.0,
+        "BIMAS": 375.75,
+        "CCOLA": 77.0999984741211,
+        "ALARK": 100.5,
+        "GARAN": 138.8000030517578,
+        "TOASO": 272.25,
+        "TAVHL": 291.25,
+        "ASELS": 349.0
       }
     },
     "us": {
       "start_utc": "2026-12-07T01:27:53Z",
-      "cash": 156.2567,
+      "cash": 126.7335,
       "positions": {
         "SPY": 0.2413,
         "BRK-B": 0.0853,
         "V": 0.1148,
         "LLY": 0.0279,
-        "COST": 0.0276
+        "COST": 0.0276,
+        "XLV": 0.1642
       },
-      "pending": [
-        {
-          "side": "buy",
-          "symbol": "XLV",
-          "amount_pct": 6.0,
-          "stop_pct": 10.0,
-          "reason": "SMA20/50 üstünde, RSI 55; savunmacı sektör ETF'i, tekil hisse riski yok.",
-          "id": "2026-12-11-us-1",
-          "created_utc": "2026-12-11T02:51:47Z",
-          "status": "pending"
-        }
-      ],
+      "pending": [],
       "trades": [
         {
           "side": "buy",
@@ -446,6 +436,21 @@
           "fee": 0.0,
           "filled_utc": "2026-12-10T14:30:00Z",
           "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "XLV",
+          "amount_pct": 6.0,
+          "stop_pct": 10.0,
+          "reason": "SMA20/50 üstünde, RSI 55; savunmacı sektör ETF'i, tekil hisse riski yok.",
+          "id": "2026-12-11-us-1",
+          "created_utc": "2026-12-11T02:51:47Z",
+          "status": "filled",
+          "qty": 0.1642,
+          "price": 179.8000030517578,
+          "fee": 0.0,
+          "filled_utc": "2026-12-11T14:30:00Z",
+          "note": null
         }
       ],
       "benchmark_start_usd": 728.0800170898438,
@@ -469,14 +474,19 @@
         "COST": {
           "avg_cost": 1074.339966,
           "stop_pct": 10.0
+        },
+        "XLV": {
+          "avg_cost": 179.800003,
+          "stop_pct": 10.0
         }
       },
       "last_px": {
-        "SPY": 703.5,
-        "BRK-B": 563.5499877929688,
-        "V": 430.510009765625,
-        "LLY": 1369.97998046875,
-        "COST": 1066.3199462890625
+        "SPY": 707.1199951171875,
+        "BRK-B": 564.010009765625,
+        "V": 433.1499938964844,
+        "LLY": 1380.3199462890625,
+        "COST": 1053.1099853515625,
+        "XLV": 180.74000549316406
       }
     }
   },
