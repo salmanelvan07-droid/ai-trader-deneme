@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-11T01:52:39Z",
-  "usdtry": 51.1475,
+  "generated_utc": "2026-12-11T02:52:03Z",
+  "usdtry": 51.1485,
   "end_utc": "2027-03-08T00:00:00Z",
   "start_capital_usd": 500,
   "portfolios": {
@@ -12,11 +12,11 @@
       "started": true,
       "start_utc": "2026-12-07T01:27:53Z",
       "value_local": 25295.33,
-      "value_usd": 494.56,
+      "value_usd": 494.55,
       "return_pct": -1.09,
       "benchmark_start_usd": 214.10243278519116,
-      "benchmark_value_usd": 493.67,
-      "benchmark_return_pct": -1.27,
+      "benchmark_value_usd": 494.91,
+      "benchmark_return_pct": -1.02,
       "cash_local": 11671.23,
       "positions": [
         {
@@ -97,7 +97,18 @@
           "weight_pct": 7.1
         }
       ],
-      "pending_orders": [],
+      "pending_orders": [
+        {
+          "side": "buy",
+          "symbol": "ASELS",
+          "amount_pct": 6.0,
+          "stop_pct": 10.0,
+          "reason": "SMA20 ve SMA50 üstünde, RSI 57; zayıf piyasada göreceli güç, savunma sanayii çeşitlendirmesi.",
+          "id": "2026-12-11-bist-1",
+          "created_utc": "2026-12-11T02:51:47Z",
+          "status": "pending"
+        }
+      ],
       "recent_trades": [
         {
           "side": "buy",
@@ -321,71 +332,82 @@
       "planned_start_utc": "2026-12-07T00:30:00Z",
       "started": true,
       "start_utc": "2026-12-07T01:27:53Z",
-      "value_local": 499.48,
-      "value_usd": 499.48,
-      "return_pct": -0.1,
+      "value_local": 491.16,
+      "value_usd": 491.16,
+      "return_pct": -1.77,
       "benchmark_start_usd": 728.0800170898438,
-      "benchmark_value_usd": 497.71,
-      "benchmark_return_pct": -0.46,
+      "benchmark_value_usd": 483.12,
+      "benchmark_return_pct": -3.38,
       "cash_local": 156.26,
       "positions": [
         {
           "symbol": "BRK-B",
           "qty": 0.0853,
-          "price": 571.49,
+          "price": 563.55,
           "avg_cost": 585.784973,
           "stop_pct": 10.0,
           "stop_price": 527.2065,
-          "pnl_pct": -2.44,
-          "value_local": 48.75,
+          "pnl_pct": -3.8,
+          "value_local": 48.07,
           "weight_pct": 9.8
         },
         {
           "symbol": "COST",
           "qty": 0.0276,
-          "price": 1081.25,
+          "price": 1066.3199,
           "avg_cost": 1074.339966,
           "stop_pct": 10.0,
           "stop_price": 966.906,
-          "pnl_pct": 0.64,
-          "value_local": 29.84,
+          "pnl_pct": -0.75,
+          "value_local": 29.43,
           "weight_pct": 6.0
         },
         {
           "symbol": "LLY",
           "qty": 0.0279,
-          "price": 1407.6899,
+          "price": 1369.98,
           "avg_cost": 1429.949951,
           "stop_pct": 10.0,
           "stop_price": 1286.955,
-          "pnl_pct": -1.56,
-          "value_local": 39.27,
-          "weight_pct": 7.9
+          "pnl_pct": -4.19,
+          "value_local": 38.22,
+          "weight_pct": 7.8
         },
         {
           "symbol": "SPY",
           "qty": 0.2413,
-          "price": 724.75,
+          "price": 703.5,
           "avg_cost": 722.297872,
           "stop_pct": 8.0,
           "stop_price": 664.514,
-          "pnl_pct": 0.34,
-          "value_local": 174.88,
-          "weight_pct": 35.0
+          "pnl_pct": -2.6,
+          "value_local": 169.75,
+          "weight_pct": 34.6
         },
         {
           "symbol": "V",
           "qty": 0.1148,
-          "price": 439.72,
+          "price": 430.51,
           "avg_cost": 435.0,
           "stop_pct": 10.0,
           "stop_price": 391.5,
-          "pnl_pct": 1.09,
-          "value_local": 50.48,
+          "pnl_pct": -1.03,
+          "value_local": 49.42,
           "weight_pct": 10.1
         }
       ],
-      "pending_orders": [],
+      "pending_orders": [
+        {
+          "side": "buy",
+          "symbol": "XLV",
+          "amount_pct": 6.0,
+          "stop_pct": 10.0,
+          "reason": "SMA20/50 üstünde, RSI 55; savunmacı sektör ETF'i, tekil hisse riski yok.",
+          "id": "2026-12-11-us-1",
+          "created_utc": "2026-12-11T02:51:47Z",
+          "status": "pending"
+        }
+      ],
       "recent_trades": [
         {
           "side": "buy",
@@ -609,35 +631,35 @@
       "planned_start_utc": "2026-12-04T19:45:00Z",
       "started": true,
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 494.14,
-      "value_usd": 494.14,
-      "return_pct": -1.17,
+      "value_local": 492.86,
+      "value_usd": 492.86,
+      "return_pct": -1.43,
       "benchmark_start_usd": 49000.21,
-      "benchmark_value_usd": 480.96,
-      "benchmark_return_pct": -3.81,
-      "cash_local": 321.66,
+      "benchmark_value_usd": 477.19,
+      "benchmark_return_pct": -4.56,
+      "cash_local": 297.03,
       "positions": [
         {
           "symbol": "BTC",
-          "qty": 0.003109,
-          "price": 47134.28,
-          "avg_cost": 48075.178421,
+          "qty": 0.003635,
+          "price": 46765.27,
+          "avg_cost": 47885.629087,
           "stop_pct": 15.0,
-          "stop_price": 40863.9017,
-          "pnl_pct": -1.96,
-          "value_local": 146.54,
-          "weight_pct": 29.7
+          "stop_price": 40702.7847,
+          "pnl_pct": -2.34,
+          "value_local": 169.99,
+          "weight_pct": 34.5
         },
         {
           "symbol": "ETH",
           "qty": 0.017847,
-          "price": 1453.61,
+          "price": 1447.8,
           "avg_cost": 1365.42,
           "stop_pct": 15.0,
           "stop_price": 1160.607,
-          "pnl_pct": 6.46,
-          "value_local": 25.94,
-          "weight_pct": 5.3
+          "pnl_pct": 6.03,
+          "value_local": 25.84,
+          "weight_pct": 5.2
         }
       ],
       "pending_orders": [],
@@ -726,9 +748,24 @@
           "fee": 0.05,
           "filled_utc": "2026-12-10T02:48:46Z",
           "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "BTC",
+          "amount_pct": 5.0,
+          "stop_pct": 15.0,
+          "reason": "Aşırı satım (RSI 28), ortalama maliyeti düşür; yalnızca küçük kademe, yeni stop altında risk sınırlı.",
+          "id": "2026-12-11-crypto-1",
+          "created_utc": "2026-12-11T02:51:47Z",
+          "status": "filled",
+          "qty": 0.000526,
+          "price": 46765.27,
+          "fee": 0.0246,
+          "filled_utc": "2026-12-11T02:52:03Z",
+          "note": null
         }
       ],
-      "trade_count": 6,
+      "trade_count": 7,
       "trades": [
         {
           "side": "buy",
@@ -813,6 +850,21 @@
           "price": 48957.45,
           "fee": 0.05,
           "filled_utc": "2026-12-10T02:48:46Z",
+          "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "BTC",
+          "amount_pct": 5.0,
+          "stop_pct": 15.0,
+          "reason": "Aşırı satım (RSI 28), ortalama maliyeti düşür; yalnızca küçük kademe, yeni stop altında risk sınırlı.",
+          "id": "2026-12-11-crypto-1",
+          "created_utc": "2026-12-11T02:51:47Z",
+          "status": "filled",
+          "qty": 0.000526,
+          "price": 46765.27,
+          "fee": 0.0246,
+          "filled_utc": "2026-12-11T02:52:03Z",
           "note": null
         }
       ]
@@ -2210,6 +2262,24 @@
       "p": "us",
       "v": 499.48,
       "b": 497.71
+    },
+    {
+      "t": "2026-12-11T02:52:03Z",
+      "p": "crypto",
+      "v": 492.86,
+      "b": 477.19
+    },
+    {
+      "t": "2026-12-11T02:52:03Z",
+      "p": "bist",
+      "v": 494.55,
+      "b": 494.91
+    },
+    {
+      "t": "2026-12-11T02:52:03Z",
+      "p": "us",
+      "v": 491.16,
+      "b": 483.12
     }
   ],
   "views": [
@@ -2287,6 +2357,21 @@
       "date": "2026-12-10",
       "p": "crypto",
       "view": "Fed artırımı beklendiği gibi geldi, BTC 50 bin $ civarında tuttu; 5 günde +%16 ama SMA20 (55,2 bin) altında, RSI 31. Fed engeli kalktı, ikinci kademeyle yatırımı ~%36'ya çıkarıyorum; ETH sabit."
+    },
+    {
+      "date": "2026-12-11",
+      "p": "bist",
+      "view": "BIST hâlâ SMA20/50 altında, çoğu hisse aşırı satımda; nakit %46. Sadece SMA20/50 üstündeki savunma/sanayi ismiyle kademeli devam."
+    },
+    {
+      "date": "2026-12-11",
+      "p": "us",
+      "view": "SPY yatay, SMA50 altında; nakit %31. Aşırı alınmış hisselerden (V, PG) kaçınıp SMA50 üstü, RSI 55 sağlık ETF'iyle kademeli ilerliyorum."
+    },
+    {
+      "date": "2026-12-11",
+      "p": "crypto",
+      "view": "BTC 47 bin $'a geri çekildi (RSI 28, SMA20/50 çok altında), 50 bin tutunması bozuldu. Düşen bıçağa kovalamıyorum; maliyet 48 bin civarı, küçük bir ek kademe, nakit %65 kalıyor."
     }
   ]
 }

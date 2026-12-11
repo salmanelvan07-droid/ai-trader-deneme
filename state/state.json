@@ -7,14 +7,15 @@
     "2026-12-07.json",
     "2026-12-08.json",
     "2026-12-09.json",
-    "2026-12-10.json"
+    "2026-12-10.json",
+    "2026-12-11.json"
   ],
   "portfolios": {
     "crypto": {
       "start_utc": "2026-12-04T19:47:35Z",
-      "cash": 321.6561,
+      "cash": 297.033,
       "positions": {
-        "BTC": 0.003109,
+        "BTC": 0.003635,
         "ETH": 0.017847
       },
       "pending": [],
@@ -103,12 +104,27 @@
           "fee": 0.05,
           "filled_utc": "2026-12-10T02:48:46Z",
           "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "BTC",
+          "amount_pct": 5.0,
+          "stop_pct": 15.0,
+          "reason": "Aşırı satım (RSI 28), ortalama maliyeti düşür; yalnızca küçük kademe, yeni stop altında risk sınırlı.",
+          "id": "2026-12-11-crypto-1",
+          "created_utc": "2026-12-11T02:51:47Z",
+          "status": "filled",
+          "qty": 0.000526,
+          "price": 46765.27,
+          "fee": 0.0246,
+          "filled_utc": "2026-12-11T02:52:03Z",
+          "note": null
         }
       ],
       "benchmark_start_usd": 49000.21,
       "meta": {
         "BTC": {
-          "avg_cost": 48075.178421,
+          "avg_cost": 47885.629087,
           "stop_pct": 15.0
         },
         "ETH": {
@@ -117,8 +133,8 @@
         }
       },
       "last_px": {
-        "BTC": 47134.28,
-        "ETH": 1453.61
+        "BTC": 46765.27,
+        "ETH": 1447.8
       }
     },
     "bist": {
@@ -133,7 +149,18 @@
         "TOASO": 7.0,
         "TAVHL": 5.0
       },
-      "pending": [],
+      "pending": [
+        {
+          "side": "buy",
+          "symbol": "ASELS",
+          "amount_pct": 6.0,
+          "stop_pct": 10.0,
+          "reason": "SMA20 ve SMA50 üstünde, RSI 57; zayıf piyasada göreceli güç, savunma sanayii çeşitlendirmesi.",
+          "id": "2026-12-11-bist-1",
+          "created_utc": "2026-12-11T02:51:47Z",
+          "status": "pending"
+        }
+      ],
       "trades": [
         {
           "side": "buy",
@@ -292,7 +319,18 @@
         "LLY": 0.0279,
         "COST": 0.0276
       },
-      "pending": [],
+      "pending": [
+        {
+          "side": "buy",
+          "symbol": "XLV",
+          "amount_pct": 6.0,
+          "stop_pct": 10.0,
+          "reason": "SMA20/50 üstünde, RSI 55; savunmacı sektör ETF'i, tekil hisse riski yok.",
+          "id": "2026-12-11-us-1",
+          "created_utc": "2026-12-11T02:51:47Z",
+          "status": "pending"
+        }
+      ],
       "trades": [
         {
           "side": "buy",
@@ -424,11 +462,11 @@
         }
       },
       "last_px": {
-        "SPY": 724.75,
-        "BRK-B": 571.489990234375,
-        "V": 439.7200012207031,
-        "LLY": 1407.68994140625,
-        "COST": 1081.25
+        "SPY": 703.5,
+        "BRK-B": 563.5499877929688,
+        "V": 430.510009765625,
+        "LLY": 1369.97998046875,
+        "COST": 1066.3199462890625
       }
     }
   },
@@ -438,6 +476,9 @@
     "bist:2026-12-09": 1,
     "bist:2026-12-10": 1,
     "us:2026-12-10": 2,
-    "crypto:2026-12-10": 1
+    "crypto:2026-12-10": 1,
+    "bist:2026-12-11": 1,
+    "us:2026-12-11": 1,
+    "crypto:2026-12-11": 1
   }
 }
