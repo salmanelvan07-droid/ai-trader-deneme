@@ -1,0 +1,23 @@
+{
+  "created_utc": "2026-12-11T02:51:47Z",
+  "portfolios": {
+    "bist": {
+      "view": "BIST hâlâ SMA20/50 altında, çoğu hisse aşırı satımda; nakit %46. Sadece SMA20/50 üstündeki savunma/sanayi ismiyle kademeli devam.",
+      "orders": [
+        {"side": "buy", "symbol": "ASELS", "amount_pct": 6, "stop_pct": 10, "reason": "SMA20 ve SMA50 üstünde, RSI 57; zayıf piyasada göreceli güç, savunma sanayii çeşitlendirmesi."}
+      ]
+    },
+    "us": {
+      "view": "SPY yatay, SMA50 altında; nakit %31. Aşırı alınmış hisselerden (V, PG) kaçınıp SMA50 üstü, RSI 55 sağlık ETF'iyle kademeli ilerliyorum.",
+      "orders": [
+        {"side": "buy", "symbol": "XLV", "amount_pct": 6, "stop_pct": 10, "reason": "SMA20/50 üstünde, RSI 55; savunmacı sektör ETF'i, tekil hisse riski yok."}
+      ]
+    },
+    "crypto": {
+      "view": "BTC 47 bin $'a geri çekildi (RSI 28, SMA20/50 çok altında), 50 bin tutunması bozuldu. Düşen bıçağa kovalamıyorum; maliyet 48 bin civarı, küçük bir ek kademe, nakit %65 kalıyor.",
+      "orders": [
+        {"side": "buy", "symbol": "BTC", "amount_pct": 5, "stop_pct": 15, "reason": "Aşırı satım (RSI 28), ortalama maliyeti düşür; yalnızca küçük kademe, yeni stop altında risk sınırlı."}
+      ]
+    }
+  }
+}
