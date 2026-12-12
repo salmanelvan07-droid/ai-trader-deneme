@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-12-12T02:55:00Z",
+  "portfolios": {
+    "bist": {
+      "view": "BIST 100 SMA20/50 altında, bankalarda RSI 14-20 aşırı satım ama küresel riskten kaçış sürüyor; hafta sonu emri pazartesi açılışta dolacağı için bekliyorum. Nakit ~%40.",
+      "orders": []
+    },
+    "us": {
+      "view": "SPY Perşembe -%2,9, SMA20/50 altında; teknoloji satışı sürüyor. SPY zaten %35 ağırlıkta, pazartesi açılışına yeni alım eklemiyorum; nakit ~%26 koruma.",
+      "orders": []
+    },
+    "crypto": {
+      "view": "BTC 47,4 bin $, RSI 30 ama SMA20/50 çok altında, hafta sonu hacmi düşük. Son 3 günde 2 kademe aldım (BTC %35, nakit %60); bugün bekliyorum.",
+      "orders": []
+    }
+  }
+}
