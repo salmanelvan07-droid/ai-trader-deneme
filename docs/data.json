@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-12T01:49:41Z",
+  "generated_utc": "2026-12-12T02:52:16Z",
   "usdtry": 51.1839,
   "end_utc": "2027-03-08T00:00:00Z",
   "start_capital_usd": 500,
@@ -15,8 +15,8 @@
       "value_usd": 499.25,
       "return_pct": -0.15,
       "benchmark_start_usd": 214.10243278519116,
-      "benchmark_value_usd": 494.57,
-      "benchmark_return_pct": -1.09,
+      "benchmark_value_usd": 491.67,
+      "benchmark_return_pct": -1.67,
       "cash_local": 10287.47,
       "positions": [
         {
@@ -362,78 +362,78 @@
       "planned_start_utc": "2026-12-07T00:30:00Z",
       "started": true,
       "start_utc": "2026-12-07T01:27:53Z",
-      "value_local": 491.13,
-      "value_usd": 491.13,
-      "return_pct": -1.77,
+      "value_local": 490.82,
+      "value_usd": 490.82,
+      "return_pct": -1.84,
       "benchmark_start_usd": 728.0800170898438,
-      "benchmark_value_usd": 483.12,
-      "benchmark_return_pct": -3.38,
+      "benchmark_value_usd": 484.35,
+      "benchmark_return_pct": -3.13,
       "cash_local": 126.73,
       "positions": [
         {
           "symbol": "BRK-B",
           "qty": 0.0853,
-          "price": 563.55,
+          "price": 560.72,
           "avg_cost": 585.784973,
           "stop_pct": 10.0,
           "stop_price": 527.2065,
-          "pnl_pct": -3.8,
-          "value_local": 48.07,
-          "weight_pct": 9.8
+          "pnl_pct": -4.28,
+          "value_local": 47.83,
+          "weight_pct": 9.7
         },
         {
           "symbol": "COST",
           "qty": 0.0276,
-          "price": 1066.3199,
+          "price": 1048.88,
           "avg_cost": 1074.339966,
           "stop_pct": 10.0,
           "stop_price": 966.906,
-          "pnl_pct": -0.75,
-          "value_local": 29.43,
-          "weight_pct": 6.0
+          "pnl_pct": -2.37,
+          "value_local": 28.95,
+          "weight_pct": 5.9
         },
         {
           "symbol": "LLY",
           "qty": 0.0279,
-          "price": 1369.98,
+          "price": 1374.86,
           "avg_cost": 1429.949951,
           "stop_pct": 10.0,
           "stop_price": 1286.955,
-          "pnl_pct": -4.19,
-          "value_local": 38.22,
+          "pnl_pct": -3.85,
+          "value_local": 38.36,
           "weight_pct": 7.8
         },
         {
           "symbol": "SPY",
           "qty": 0.2413,
-          "price": 703.5,
+          "price": 705.29,
           "avg_cost": 722.297872,
           "stop_pct": 8.0,
           "stop_price": 664.514,
-          "pnl_pct": -2.6,
-          "value_local": 169.75,
-          "weight_pct": 34.6
+          "pnl_pct": -2.35,
+          "value_local": 170.19,
+          "weight_pct": 34.7
         },
         {
           "symbol": "V",
           "qty": 0.1148,
-          "price": 430.51,
+          "price": 429.4,
           "avg_cost": 435.0,
           "stop_pct": 10.0,
           "stop_price": 391.5,
-          "pnl_pct": -1.03,
-          "value_local": 49.42,
-          "weight_pct": 10.1
+          "pnl_pct": -1.29,
+          "value_local": 49.3,
+          "weight_pct": 10.0
         },
         {
           "symbol": "XLV",
           "qty": 0.1642,
-          "price": 179.64,
+          "price": 179.46,
           "avg_cost": 179.800003,
           "stop_pct": 10.0,
           "stop_price": 161.82,
-          "pnl_pct": -0.09,
-          "value_local": 29.5,
+          "pnl_pct": -0.19,
+          "value_local": 29.47,
           "weight_pct": 6.0
         }
       ],
@@ -691,34 +691,34 @@
       "planned_start_utc": "2026-12-04T19:45:00Z",
       "started": true,
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 495.32,
-      "value_usd": 495.32,
+      "value_local": 495.28,
+      "value_usd": 495.28,
       "return_pct": -0.94,
       "benchmark_start_usd": 49000.21,
-      "benchmark_value_usd": 483.65,
-      "benchmark_return_pct": -3.27,
+      "benchmark_value_usd": 483.62,
+      "benchmark_return_pct": -3.28,
       "cash_local": 297.03,
       "positions": [
         {
           "symbol": "BTC",
           "qty": 0.003635,
-          "price": 47398.21,
+          "price": 47395.29,
           "avg_cost": 47885.629087,
           "stop_pct": 15.0,
           "stop_price": 40702.7847,
           "pnl_pct": -1.02,
-          "value_local": 172.29,
+          "value_local": 172.28,
           "weight_pct": 34.8
         },
         {
           "symbol": "ETH",
           "qty": 0.017847,
-          "price": 1456.44,
+          "price": 1454.81,
           "avg_cost": 1365.42,
           "stop_pct": 15.0,
           "stop_price": 1160.607,
-          "pnl_pct": 6.67,
-          "value_local": 25.99,
+          "pnl_pct": 6.55,
+          "value_local": 25.96,
           "weight_pct": 5.2
         }
       ],
@@ -2556,6 +2556,24 @@
       "p": "us",
       "v": 491.13,
       "b": 483.12
+    },
+    {
+      "t": "2026-12-12T02:52:16Z",
+      "p": "crypto",
+      "v": 495.28,
+      "b": 483.62
+    },
+    {
+      "t": "2026-12-12T02:52:16Z",
+      "p": "bist",
+      "v": 499.25,
+      "b": 491.67
+    },
+    {
+      "t": "2026-12-12T02:52:16Z",
+      "p": "us",
+      "v": 490.82,
+      "b": 484.35
     }
   ],
   "views": [
@@ -2648,6 +2666,21 @@
       "date": "2026-12-11",
       "p": "crypto",
       "view": "BTC 47 bin $'a geri çekildi (RSI 28, SMA20/50 çok altında), 50 bin tutunması bozuldu. Düşen bıçağa kovalamıyorum; maliyet 48 bin civarı, küçük bir ek kademe, nakit %65 kalıyor."
+    },
+    {
+      "date": "2026-12-12",
+      "p": "bist",
+      "view": "BIST 100 SMA20/50 altında, bankalarda RSI 14-20 aşırı satım ama küresel riskten kaçış sürüyor; hafta sonu emri pazartesi açılışta dolacağı için bekliyorum. Nakit ~%40."
+    },
+    {
+      "date": "2026-12-12",
+      "p": "us",
+      "view": "SPY Perşembe -%2,9, SMA20/50 altında; teknoloji satışı sürüyor. SPY zaten %35 ağırlıkta, pazartesi açılışına yeni alım eklemiyorum; nakit ~%26 koruma."
+    },
+    {
+      "date": "2026-12-12",
+      "p": "crypto",
+      "view": "BTC 47,4 bin $, RSI 30 ama SMA20/50 çok altında, hafta sonu hacmi düşük. Son 3 günde 2 kademe aldım (BTC %35, nakit %60); bugün bekliyorum."
     }
   ]
 }
