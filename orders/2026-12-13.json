@@ -1,0 +1,8 @@
+{
+  "created_utc": "2026-12-13T02:00:00Z",
+  "portfolios": {
+    "bist": {"view": "Hafta sonu; emir pazartesi açılışta dolar. Endeks SMA altında, nakit ~%40 korunuyor.", "orders": []},
+    "us": {"view": "SPY zaten %35 ağırlıkta ve trend aşağı; nakit ~%26 koruma, yeni alım yok.", "orders": []},
+    "crypto": {"view": "BTC %35, ETH %5, nakit ~%60. Hafta sonu düşük hacim, son günlerde iki kademe aldım; bugün bekliyorum.", "orders": []}
+  }
+}
