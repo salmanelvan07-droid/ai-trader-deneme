@@ -1,0 +1,8 @@
+{
+  "created_utc": "2026-12-14T02:00:00Z",
+  "portfolios": {
+    "bist": {"view": "BIST 100 SMA20/50 altında, 52 hafta dibine (10.656) yakın; düşen bıçağa atılmıyorum. Nakit ~%40 korunuyor, mevcut pozisyonlar stop altında.", "orders": []},
+    "us": {"view": "SPY SMA20/50 altında, haftalık -%3; nakit ~%26 ile bekliyorum, trend dönmeden yeni alım yok.", "orders": []},
+    "crypto": {"view": "BTC 47,4 bin $, RSI 29 ama SMA20/50 çok altında. Son haftada iki kademe aldım (BTC %35, nakit ~%60); yeni alım yok, stop'lar yerinde.", "orders": []}
+  }
+}
