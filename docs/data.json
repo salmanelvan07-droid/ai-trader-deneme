@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-15T00:21:47Z",
-  "usdtry": 51.231,
+  "generated_utc": "2026-12-15T02:52:15Z",
+  "usdtry": 51.2531,
   "end_utc": "2027-03-08T00:00:00Z",
   "start_capital_usd": 500,
   "portfolios": {
@@ -12,11 +12,11 @@
       "started": true,
       "start_utc": "2026-12-07T01:27:53Z",
       "value_local": 25651.67,
-      "value_usd": 500.71,
-      "return_pct": 0.14,
+      "value_usd": 500.49,
+      "return_pct": 0.1,
       "benchmark_start_usd": 214.10243278519116,
-      "benchmark_value_usd": 491.22,
-      "benchmark_return_pct": -1.76,
+      "benchmark_value_usd": 496.12,
+      "benchmark_return_pct": -0.78,
       "cash_local": 10287.47,
       "positions": [
         {
@@ -691,34 +691,34 @@
       "planned_start_utc": "2026-12-04T19:45:00Z",
       "started": true,
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 487.58,
-      "value_usd": 487.58,
-      "return_pct": -2.48,
+      "value_local": 486.77,
+      "value_usd": 486.77,
+      "return_pct": -2.65,
       "benchmark_start_usd": 49000.21,
-      "benchmark_value_usd": 465.57,
-      "benchmark_return_pct": -6.89,
+      "benchmark_value_usd": 463.13,
+      "benchmark_return_pct": -7.37,
       "cash_local": 297.03,
       "positions": [
         {
           "symbol": "BTC",
           "qty": 0.003635,
-          "price": 45626.04,
+          "price": 45387.05,
           "avg_cost": 47885.629087,
           "stop_pct": 15.0,
           "stop_price": 40702.7847,
-          "pnl_pct": -4.72,
-          "value_local": 165.85,
-          "weight_pct": 34.0
+          "pnl_pct": -5.22,
+          "value_local": 164.98,
+          "weight_pct": 33.9
         },
         {
           "symbol": "ETH",
           "qty": 0.017847,
-          "price": 1383.63,
+          "price": 1387.06,
           "avg_cost": 1365.42,
           "stop_pct": 15.0,
           "stop_price": 1160.607,
-          "pnl_pct": 1.33,
-          "value_local": 24.69,
+          "pnl_pct": 1.58,
+          "value_local": 24.75,
           "weight_pct": 5.1
         }
       ],
@@ -3294,6 +3294,24 @@
       "p": "us",
       "v": 488.06,
       "b": 478.95
+    },
+    {
+      "t": "2026-12-15T02:52:15Z",
+      "p": "crypto",
+      "v": 486.77,
+      "b": 463.13
+    },
+    {
+      "t": "2026-12-15T02:52:15Z",
+      "p": "bist",
+      "v": 500.49,
+      "b": 496.12
+    },
+    {
+      "t": "2026-12-15T02:52:15Z",
+      "p": "us",
+      "v": 488.06,
+      "b": 478.95
     }
   ],
   "views": [
@@ -3431,6 +3449,21 @@
       "date": "2026-12-14",
       "p": "crypto",
       "view": "BTC 47,4 bin $, RSI 29 ama SMA20/50 çok altında. Son haftada iki kademe aldım (BTC %35, nakit ~%60); yeni alım yok, stop'lar yerinde."
+    },
+    {
+      "date": "2026-12-15",
+      "p": "bist",
+      "view": "BIST 100 SMA20/50 altında, 52 hafta dibine yakın; ALARK stop'a yakın. Nakit ~%40 korunuyor, yeni alım yok."
+    },
+    {
+      "date": "2026-12-15",
+      "p": "us",
+      "view": "SPY SMA20/50 altında, S&P Şükran öncesi seviyesine geriledi, Fed öncesi temkin. Nakit ~%26, trend dönmeden alım yok."
+    },
+    {
+      "date": "2026-12-15",
+      "p": "crypto",
+      "view": "BTC RSI ~27 aşırı satım ama SMA20/50 çok altında; BTC %34, nakit ~%60. Son haftada iki kademe aldım, bugün bekliyorum."
     }
   ]
 }
