@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-16T00:23:09Z",
-  "usdtry": 51.2486,
+  "generated_utc": "2026-12-16T02:05:54Z",
+  "usdtry": 51.2643,
   "end_utc": "2027-03-08T00:00:00Z",
   "start_capital_usd": 500,
   "portfolios": {
@@ -12,11 +12,11 @@
       "started": true,
       "start_utc": "2026-12-07T01:27:53Z",
       "value_local": 25802.62,
-      "value_usd": 503.48,
-      "return_pct": 0.7,
+      "value_usd": 503.33,
+      "return_pct": 0.67,
       "benchmark_start_usd": 214.10243278519116,
-      "benchmark_value_usd": 496.17,
-      "benchmark_return_pct": -0.77,
+      "benchmark_value_usd": 496.01,
+      "benchmark_return_pct": -0.8,
       "cash_local": 10287.47,
       "positions": [
         {
@@ -362,78 +362,78 @@
       "planned_start_utc": "2026-12-07T00:30:00Z",
       "started": true,
       "start_utc": "2026-12-07T01:27:53Z",
-      "value_local": 482.44,
-      "value_usd": 482.44,
-      "return_pct": -3.51,
+      "value_local": 488.06,
+      "value_usd": 488.06,
+      "return_pct": -2.39,
       "benchmark_start_usd": 728.0800170898438,
-      "benchmark_value_usd": 472.87,
-      "benchmark_return_pct": -5.43,
+      "benchmark_value_usd": 478.95,
+      "benchmark_return_pct": -4.21,
       "cash_local": 126.73,
       "positions": [
         {
           "symbol": "BRK-B",
           "qty": 0.0853,
-          "price": 554.25,
+          "price": 561.38,
           "avg_cost": 585.784973,
           "stop_pct": 10.0,
           "stop_price": 527.2065,
-          "pnl_pct": -5.38,
-          "value_local": 47.28,
+          "pnl_pct": -4.17,
+          "value_local": 47.89,
           "weight_pct": 9.8
         },
         {
           "symbol": "COST",
           "qty": 0.0276,
-          "price": 1011.81,
+          "price": 1036.5601,
           "avg_cost": 1074.339966,
           "stop_pct": 10.0,
           "stop_price": 966.906,
-          "pnl_pct": -5.82,
-          "value_local": 27.93,
-          "weight_pct": 5.8
+          "pnl_pct": -3.52,
+          "value_local": 28.61,
+          "weight_pct": 5.9
         },
         {
           "symbol": "LLY",
           "qty": 0.0279,
-          "price": 1347.48,
+          "price": 1363.35,
           "avg_cost": 1429.949951,
           "stop_pct": 10.0,
           "stop_price": 1286.955,
-          "pnl_pct": -5.77,
-          "value_local": 37.59,
+          "pnl_pct": -4.66,
+          "value_local": 38.04,
           "weight_pct": 7.8
         },
         {
           "symbol": "SPY",
           "qty": 0.2413,
-          "price": 688.57,
+          "price": 697.43,
           "avg_cost": 722.297872,
           "stop_pct": 8.0,
           "stop_price": 664.514,
-          "pnl_pct": -4.67,
-          "value_local": 166.15,
-          "weight_pct": 34.4
+          "pnl_pct": -3.44,
+          "value_local": 168.29,
+          "weight_pct": 34.5
         },
         {
           "symbol": "V",
           "qty": 0.1148,
-          "price": 417.06,
+          "price": 428.69,
           "avg_cost": 435.0,
           "stop_pct": 10.0,
           "stop_price": 391.5,
-          "pnl_pct": -4.12,
-          "value_local": 47.88,
-          "weight_pct": 9.9
+          "pnl_pct": -1.45,
+          "value_local": 49.21,
+          "weight_pct": 10.1
         },
         {
           "symbol": "XLV",
           "qty": 0.1642,
-          "price": 175.89,
+          "price": 178.4,
           "avg_cost": 179.800003,
           "stop_pct": 10.0,
           "stop_price": 161.82,
-          "pnl_pct": -2.17,
-          "value_local": 28.88,
+          "pnl_pct": -0.78,
+          "value_local": 29.29,
           "weight_pct": 6.0
         }
       ],
@@ -691,34 +691,34 @@
       "planned_start_utc": "2026-12-04T19:45:00Z",
       "started": true,
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 483.12,
-      "value_usd": 483.12,
-      "return_pct": -3.38,
+      "value_local": 484.46,
+      "value_usd": 484.46,
+      "return_pct": -3.11,
       "benchmark_start_usd": 49000.21,
-      "benchmark_value_usd": 452.99,
-      "benchmark_return_pct": -9.4,
+      "benchmark_value_usd": 456.39,
+      "benchmark_return_pct": -8.72,
       "cash_local": 297.03,
       "positions": [
         {
           "symbol": "BTC",
           "qty": 0.003635,
-          "price": 44393.57,
+          "price": 44726.33,
           "avg_cost": 47885.629087,
           "stop_pct": 15.0,
           "stop_price": 40702.7847,
-          "pnl_pct": -7.29,
-          "value_local": 161.37,
-          "weight_pct": 33.4
+          "pnl_pct": -6.6,
+          "value_local": 162.58,
+          "weight_pct": 33.6
         },
         {
           "symbol": "ETH",
           "qty": 0.017847,
-          "price": 1384.7,
+          "price": 1391.94,
           "avg_cost": 1365.42,
           "stop_pct": 15.0,
           "stop_price": 1160.607,
-          "pnl_pct": 1.41,
-          "value_local": 24.71,
+          "pnl_pct": 1.94,
+          "value_local": 24.84,
           "weight_pct": 5.1
         }
       ],
@@ -3528,6 +3528,24 @@
       "p": "us",
       "v": 482.44,
       "b": 472.87
+    },
+    {
+      "t": "2026-12-16T02:05:54Z",
+      "p": "crypto",
+      "v": 484.46,
+      "b": 456.39
+    },
+    {
+      "t": "2026-12-16T02:05:54Z",
+      "p": "bist",
+      "v": 503.33,
+      "b": 496.01
+    },
+    {
+      "t": "2026-12-16T02:05:54Z",
+      "p": "us",
+      "v": 488.06,
+      "b": 478.95
     }
   ],
   "views": [
