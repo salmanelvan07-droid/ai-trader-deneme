@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-12-16T02:51:51Z",
+  "portfolios": {
+    "bist": {
+      "view": "BIST 100 SMA20/50 altında, dibe yakın; ALARK stop'a yakın. Nakit ~%40 korunuyor, yeni alım yok.",
+      "orders": []
+    },
+    "us": {
+      "view": "SPY SMA20/50 altında; Fed'in faiz artırıp 2027'de iki artış daha sinyali vermesi risk iştahını kısıyor. Nakit ~%26, trend dönmeden alım yok.",
+      "orders": []
+    },
+    "crypto": {
+      "view": "BTC RSI aşırı satımda ama trend aşağı; BTC %34, nakit ~%61. Son haftada iki kademe aldım, bugün bekliyorum.",
+      "orders": []
+    }
+  }
+}
