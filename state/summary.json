@@ -1,41 +1,41 @@
 {
-  "generated_utc": "2026-12-16T07:07:02Z",
-  "usdtry": 51.2777,
+  "generated_utc": "2026-12-16T08:05:20Z",
+  "usdtry": 51.2778,
   "start_utc": "2026-12-04T19:47:35Z",
   "portfolios": {
     "crypto": {
       "name": "Kripto",
       "currency": "USD",
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 481.82,
-      "value_usd": 481.82,
-      "return_pct": -3.64,
+      "value_local": 483.46,
+      "value_usd": 483.46,
+      "return_pct": -3.31,
       "benchmark": "BTC al-tut",
       "benchmark_start_usd": 49000.21,
-      "benchmark_value_usd": 449.36,
-      "benchmark_return_pct": -10.13,
+      "benchmark_value_usd": 453.6,
+      "benchmark_return_pct": -9.28,
       "cash_local": 297.03,
       "positions": [
         {
           "symbol": "BTC",
           "qty": 0.003635,
-          "price": 44037.01,
+          "price": 44452.84,
           "avg_cost": 47885.629087,
           "stop_pct": 15.0,
           "stop_price": 40702.7847,
-          "pnl_pct": -8.04,
-          "value_local": 160.07,
-          "weight_pct": 33.2
+          "pnl_pct": -7.17,
+          "value_local": 161.59,
+          "weight_pct": 33.4
         },
         {
           "symbol": "ETH",
           "qty": 0.017847,
-          "price": 1384.65,
+          "price": 1392.13,
           "avg_cost": 1365.42,
           "stop_pct": 15.0,
           "stop_price": 1160.607,
-          "pnl_pct": 1.41,
-          "value_local": 24.71,
+          "pnl_pct": 1.96,
+          "value_local": 24.85,
           "weight_pct": 5.1
         }
       ],
@@ -148,58 +148,58 @@
       "name": "BIST",
       "currency": "TRY",
       "start_utc": "2026-12-07T01:27:53Z",
-      "value_local": 25802.62,
-      "value_usd": 503.19,
-      "return_pct": 0.64,
+      "value_local": 25928.07,
+      "value_usd": 505.64,
+      "return_pct": 1.13,
       "benchmark": "BIST 100",
       "benchmark_start_usd": 214.10243278519116,
-      "benchmark_value_usd": 495.88,
-      "benchmark_return_pct": -0.82,
+      "benchmark_value_usd": 495.72,
+      "benchmark_return_pct": -0.86,
       "cash_local": 10287.47,
       "positions": [
         {
           "symbol": "ALARK",
           "qty": 18.0,
-          "price": 102.4,
+          "price": 104.8,
           "avg_cost": 108.099998,
           "stop_pct": 10.0,
           "stop_price": 97.29,
-          "pnl_pct": -5.27,
-          "value_local": 1843.2,
-          "weight_pct": 7.1
+          "pnl_pct": -3.05,
+          "value_local": 1886.4,
+          "weight_pct": 7.3
         },
         {
           "symbol": "ASELS",
           "qty": 4.0,
-          "price": 354.5,
+          "price": 352.0,
           "avg_cost": 345.25,
           "stop_pct": 10.0,
           "stop_price": 310.725,
-          "pnl_pct": 2.68,
-          "value_local": 1418.0,
-          "weight_pct": 5.5
+          "pnl_pct": 1.96,
+          "value_local": 1408.0,
+          "weight_pct": 5.4
         },
         {
           "symbol": "BIMAS",
           "qty": 6.0,
-          "price": 388.0,
+          "price": 385.75,
           "avg_cost": 371.0,
           "stop_pct": 10.0,
           "stop_price": 333.9,
-          "pnl_pct": 4.58,
-          "value_local": 2328.0,
-          "weight_pct": 9.0
+          "pnl_pct": 3.98,
+          "value_local": 2314.5,
+          "weight_pct": 8.9
         },
         {
           "symbol": "CCOLA",
           "qty": 25.0,
-          "price": 80.8,
+          "price": 79.8,
           "avg_cost": 81.25,
           "stop_pct": 10.0,
           "stop_price": 73.125,
-          "pnl_pct": -0.55,
-          "value_local": 2020.0,
-          "weight_pct": 7.8
+          "pnl_pct": -1.78,
+          "value_local": 1995.0,
+          "weight_pct": 7.7
         },
         {
           "symbol": "GARAN",
@@ -210,40 +210,40 @@
           "stop_price": 123.75,
           "pnl_pct": 0.22,
           "value_local": 1929.2,
-          "weight_pct": 7.5
+          "weight_pct": 7.4
         },
         {
           "symbol": "TAVHL",
           "qty": 5.0,
-          "price": 286.0,
+          "price": 285.25,
           "avg_cost": 280.25,
           "stop_pct": 10.0,
           "stop_price": 252.225,
-          "pnl_pct": 2.05,
-          "value_local": 1430.0,
+          "pnl_pct": 1.78,
+          "value_local": 1426.25,
           "weight_pct": 5.5
         },
         {
           "symbol": "THYAO",
           "qty": 8.0,
-          "price": 332.75,
+          "price": 337.75,
           "avg_cost": 315.75,
           "stop_pct": 10.0,
           "stop_price": 284.175,
-          "pnl_pct": 5.38,
-          "value_local": 2662.0,
-          "weight_pct": 10.3
+          "pnl_pct": 6.97,
+          "value_local": 2702.0,
+          "weight_pct": 10.4
         },
         {
           "symbol": "TOASO",
           "qty": 7.0,
-          "price": 269.25,
+          "price": 282.75,
           "avg_cost": 250.5,
           "stop_pct": 10.0,
           "stop_price": 225.45,
-          "pnl_pct": 7.49,
-          "value_local": 1884.75,
-          "weight_pct": 7.3
+          "pnl_pct": 12.87,
+          "value_local": 1979.25,
+          "weight_pct": 7.6
         }
       ],
       "pending_orders": [],
