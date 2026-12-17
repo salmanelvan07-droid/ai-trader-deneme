@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-17T21:47:56Z",
-  "usdtry": 51.2968,
+  "generated_utc": "2026-12-17T22:44:13Z",
+  "usdtry": 51.36,
   "end_utc": "2027-03-08T00:00:00Z",
   "start_capital_usd": 500,
   "portfolios": {
@@ -12,11 +12,11 @@
       "started": true,
       "start_utc": "2026-12-07T01:27:53Z",
       "value_local": 25651.67,
-      "value_usd": 500.06,
-      "return_pct": 0.01,
+      "value_usd": 499.45,
+      "return_pct": -0.11,
       "benchmark_start_usd": 214.10243278519116,
-      "benchmark_value_usd": 487.48,
-      "benchmark_return_pct": -2.5,
+      "benchmark_value_usd": 486.88,
+      "benchmark_return_pct": -2.62,
       "cash_local": 10287.47,
       "positions": [
         {
@@ -691,34 +691,34 @@
       "planned_start_utc": "2026-12-04T19:45:00Z",
       "started": true,
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 490.72,
-      "value_usd": 490.72,
-      "return_pct": -1.86,
+      "value_local": 489.85,
+      "value_usd": 489.85,
+      "return_pct": -2.03,
       "benchmark_start_usd": 49000.21,
-      "benchmark_value_usd": 468.98,
-      "benchmark_return_pct": -6.2,
+      "benchmark_value_usd": 467.31,
+      "benchmark_return_pct": -6.54,
       "cash_local": 297.03,
       "positions": [
         {
           "symbol": "BTC",
           "qty": 0.003635,
-          "price": 45960.1,
+          "price": 45796.73,
           "avg_cost": 47885.629087,
           "stop_pct": 15.0,
           "stop_price": 40702.7847,
-          "pnl_pct": -4.02,
-          "value_local": 167.06,
+          "pnl_pct": -4.36,
+          "value_local": 166.47,
           "weight_pct": 34.0
         },
         {
           "symbol": "ETH",
           "qty": 0.017847,
-          "price": 1491.6,
+          "price": 1476.29,
           "avg_cost": 1365.42,
           "stop_pct": 15.0,
           "stop_price": 1160.607,
-          "pnl_pct": 9.24,
-          "value_local": 26.62,
+          "pnl_pct": 8.12,
+          "value_local": 26.35,
           "weight_pct": 5.4
         }
       ],
@@ -4371,6 +4371,24 @@
     },
     {
       "t": "2026-12-17T21:47:56Z",
+      "p": "us",
+      "v": 491.53,
+      "b": 493.86
+    },
+    {
+      "t": "2026-12-17T22:44:13Z",
+      "p": "crypto",
+      "v": 489.85,
+      "b": 467.31
+    },
+    {
+      "t": "2026-12-17T22:44:13Z",
+      "p": "bist",
+      "v": 499.45,
+      "b": 486.88
+    },
+    {
+      "t": "2026-12-17T22:44:13Z",
       "p": "us",
       "v": 491.53,
       "b": 493.86
