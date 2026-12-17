@@ -1,0 +1,8 @@
+{
+  "created_utc": "2026-12-17T02:51:51Z",
+  "portfolios": {
+    "bist": {"view": "BIST 100 SMA20/50 altında, 52 hafta dibine yakın; THYAO/TOASO RSI ~73 aşırı alımda, kovalamıyorum. Nakit ~%40, stop'lar yerinde.", "orders": []},
+    "us": {"view": "SPY SMA20/50 altında (RSI 32), haftalık -%5; trend dönmeden alım yok. Nakit ~%26 korunuyor.", "orders": []},
+    "crypto": {"view": "BTC 45 bin $, 52 hafta dibine (43,1 bin) yakın, RSI 35 ama SMA20/50 çok altında; BTC %34, nakit ~%61. Yeni kademe için dönüş teyidi bekliyorum.", "orders": []}
+  }
+}
