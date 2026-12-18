@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-18T01:59:27Z",
-  "usdtry": 51.3551,
+  "generated_utc": "2026-12-18T02:52:24Z",
+  "usdtry": 51.3559,
   "end_utc": "2027-03-08T00:00:00Z",
   "start_capital_usd": 500,
   "portfolios": {
@@ -12,11 +12,11 @@
       "started": true,
       "start_utc": "2026-12-07T01:27:53Z",
       "value_local": 25651.67,
-      "value_usd": 499.5,
+      "value_usd": 499.49,
       "return_pct": -0.1,
       "benchmark_start_usd": 214.10243278519116,
-      "benchmark_value_usd": 486.93,
-      "benchmark_return_pct": -2.61,
+      "benchmark_value_usd": 495.27,
+      "benchmark_return_pct": -0.95,
       "cash_local": 10287.47,
       "positions": [
         {
@@ -362,79 +362,79 @@
       "planned_start_utc": "2026-12-07T00:30:00Z",
       "started": true,
       "start_utc": "2026-12-07T01:27:53Z",
-      "value_local": 484.49,
-      "value_usd": 484.49,
-      "return_pct": -3.1,
+      "value_local": 491.53,
+      "value_usd": 491.53,
+      "return_pct": -1.69,
       "benchmark_start_usd": 728.0800170898438,
-      "benchmark_value_usd": 478.07,
-      "benchmark_return_pct": -4.39,
+      "benchmark_value_usd": 493.86,
+      "benchmark_return_pct": -1.23,
       "cash_local": 126.73,
       "positions": [
         {
           "symbol": "BRK-B",
           "qty": 0.0853,
-          "price": 558.17,
+          "price": 566.62,
           "avg_cost": 585.784973,
           "stop_pct": 10.0,
           "stop_price": 527.2065,
-          "pnl_pct": -4.71,
-          "value_local": 47.61,
+          "pnl_pct": -3.27,
+          "value_local": 48.33,
           "weight_pct": 9.8
         },
         {
           "symbol": "COST",
           "qty": 0.0276,
-          "price": 1013.51,
+          "price": 1019.7,
           "avg_cost": 1074.339966,
           "stop_pct": 10.0,
           "stop_price": 966.906,
-          "pnl_pct": -5.66,
-          "value_local": 27.97,
-          "weight_pct": 5.8
+          "pnl_pct": -5.09,
+          "value_local": 28.14,
+          "weight_pct": 5.7
         },
         {
           "symbol": "LLY",
           "qty": 0.0279,
-          "price": 1331.11,
+          "price": 1325.0,
           "avg_cost": 1429.949951,
           "stop_pct": 10.0,
           "stop_price": 1286.955,
-          "pnl_pct": -6.91,
-          "value_local": 37.14,
-          "weight_pct": 7.7
+          "pnl_pct": -7.34,
+          "value_local": 36.97,
+          "weight_pct": 7.5
         },
         {
           "symbol": "SPY",
           "qty": 0.2413,
-          "price": 696.15,
+          "price": 719.14,
           "avg_cost": 722.297872,
           "stop_pct": 8.0,
           "stop_price": 664.514,
-          "pnl_pct": -3.62,
-          "value_local": 167.98,
-          "weight_pct": 34.7
+          "pnl_pct": -0.44,
+          "value_local": 173.53,
+          "weight_pct": 35.3
         },
         {
           "symbol": "V",
           "qty": 0.1148,
-          "price": 418.96,
+          "price": 423.64,
           "avg_cost": 435.0,
           "stop_pct": 10.0,
           "stop_price": 391.5,
-          "pnl_pct": -3.69,
-          "value_local": 48.1,
+          "pnl_pct": -2.61,
+          "value_local": 48.63,
           "weight_pct": 9.9
         },
         {
           "symbol": "XLV",
           "qty": 0.1642,
-          "price": 176.34,
+          "price": 177.8,
           "avg_cost": 179.800003,
           "stop_pct": 10.0,
           "stop_price": 161.82,
-          "pnl_pct": -1.92,
-          "value_local": 28.96,
-          "weight_pct": 6.0
+          "pnl_pct": -1.11,
+          "value_local": 29.19,
+          "weight_pct": 5.9
         }
       ],
       "pending_orders": [],
@@ -691,35 +691,35 @@
       "planned_start_utc": "2026-12-04T19:45:00Z",
       "started": true,
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 487.3,
-      "value_usd": 487.3,
-      "return_pct": -2.54,
+      "value_local": 484.18,
+      "value_usd": 484.18,
+      "return_pct": -3.16,
       "benchmark_start_usd": 49000.21,
-      "benchmark_value_usd": 461.49,
-      "benchmark_return_pct": -7.7,
+      "benchmark_value_usd": 454.14,
+      "benchmark_return_pct": -9.17,
       "cash_local": 297.03,
       "positions": [
         {
           "symbol": "BTC",
           "qty": 0.003635,
-          "price": 45226.06,
+          "price": 44505.69,
           "avg_cost": 47885.629087,
           "stop_pct": 15.0,
           "stop_price": 40702.7847,
-          "pnl_pct": -5.55,
-          "value_local": 164.4,
-          "weight_pct": 33.7
+          "pnl_pct": -7.06,
+          "value_local": 161.78,
+          "weight_pct": 33.4
         },
         {
           "symbol": "ETH",
           "qty": 0.017847,
-          "price": 1449.69,
+          "price": 1421.63,
           "avg_cost": 1365.42,
           "stop_pct": 15.0,
           "stop_price": 1160.607,
-          "pnl_pct": 6.17,
-          "value_local": 25.87,
-          "weight_pct": 5.3
+          "pnl_pct": 4.12,
+          "value_local": 25.37,
+          "weight_pct": 5.2
         }
       ],
       "pending_orders": [],
@@ -4446,6 +4446,24 @@
       "p": "us",
       "v": 484.49,
       "b": 478.07
+    },
+    {
+      "t": "2026-12-18T02:52:24Z",
+      "p": "crypto",
+      "v": 484.18,
+      "b": 454.14
+    },
+    {
+      "t": "2026-12-18T02:52:24Z",
+      "p": "bist",
+      "v": 499.49,
+      "b": 495.27
+    },
+    {
+      "t": "2026-12-18T02:52:24Z",
+      "p": "us",
+      "v": 491.53,
+      "b": 493.86
     }
   ],
   "views": [
@@ -4628,6 +4646,21 @@
       "date": "2026-12-17",
       "p": "crypto",
       "view": "BTC 45 bin $, 52 hafta dibine (43,1 bin) yakın, RSI 35 ama SMA20/50 çok altında; BTC %34, nakit ~%61. Yeni kademe için dönüş teyidi bekliyorum."
+    },
+    {
+      "date": "2026-12-18",
+      "p": "bist",
+      "view": "BIST 100 zayıf, THYAO/TOASO RSI 64-70 yüksek; kovalamıyorum. Nakit ~%40, stop'lar yerinde."
+    },
+    {
+      "date": "2026-12-18",
+      "p": "us",
+      "view": "SPY SMA20/50 altında (RSI 39); trend dönmeden alım yok. Nakit ~%26 korunuyor."
+    },
+    {
+      "date": "2026-12-18",
+      "p": "crypto",
+      "view": "BTC 45 bin $, SMA20/50 altında; dönüş teyidi yok. BTC %34, nakit ~%61 korunuyor."
     }
   ]
 }
