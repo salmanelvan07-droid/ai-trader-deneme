@@ -1,0 +1,8 @@
+{
+  "created_utc": "2026-12-18T02:00:00Z",
+  "portfolios": {
+    "bist": {"view": "BIST 100 zayıf, THYAO/TOASO RSI 64-70 yüksek; kovalamıyorum. Nakit ~%40, stop'lar yerinde.", "orders": []},
+    "us": {"view": "SPY SMA20/50 altında (RSI 39); trend dönmeden alım yok. Nakit ~%26 korunuyor.", "orders": []},
+    "crypto": {"view": "BTC 45 bin $, SMA20/50 altında; dönüş teyidi yok. BTC %34, nakit ~%61 korunuyor.", "orders": []}
+  }
+}
