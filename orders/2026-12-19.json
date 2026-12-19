@@ -1,0 +1,8 @@
+{
+  "created_utc": "2026-12-19T02:00:00Z",
+  "portfolios": {
+    "bist": {"view": "BIST 100 toparlanıyor ama SMA50 altında; nakit ~%40, stop'lar yerinde. Kovalamıyorum.", "orders": []},
+    "us": {"view": "Hafta sonu; hisse emirleri pazartesi dolar. Trend teyidi yok, nakit ~%26 korunuyor.", "orders": []},
+    "crypto": {"view": "BTC 47 bin $'a toparladı ama SMA20/50 altında; ağırlık %34, nakit ~%60 korunuyor.", "orders": []}
+  }
+}
