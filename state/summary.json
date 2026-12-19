@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-19T08:48:29Z",
+  "generated_utc": "2026-12-19T09:45:27Z",
   "usdtry": 51.365,
   "start_utc": "2026-12-04T19:47:35Z",
   "portfolios": {
@@ -7,36 +7,36 @@
       "name": "Kripto",
       "currency": "USD",
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 496.57,
-      "value_usd": 496.57,
-      "return_pct": -0.69,
+      "value_local": 495.75,
+      "value_usd": 495.75,
+      "return_pct": -0.85,
       "benchmark": "BTC al-tut",
       "benchmark_start_usd": 49000.21,
-      "benchmark_value_usd": 481.18,
-      "benchmark_return_pct": -3.76,
+      "benchmark_value_usd": 479.36,
+      "benchmark_return_pct": -4.13,
       "cash_local": 297.03,
       "positions": [
         {
           "symbol": "BTC",
           "qty": 0.003635,
-          "price": 47155.45,
+          "price": 46977.5,
           "avg_cost": 47885.629087,
           "stop_pct": 15.0,
           "stop_price": 40702.7847,
-          "pnl_pct": -1.52,
-          "value_local": 171.41,
-          "weight_pct": 34.5
+          "pnl_pct": -1.9,
+          "value_local": 170.76,
+          "weight_pct": 34.4
         },
         {
           "symbol": "ETH",
           "qty": 0.017847,
-          "price": 1576.1,
+          "price": 1566.51,
           "avg_cost": 1365.42,
           "stop_pct": 15.0,
           "stop_price": 1160.607,
-          "pnl_pct": 15.43,
-          "value_local": 28.13,
-          "weight_pct": 5.7
+          "pnl_pct": 14.73,
+          "value_local": 27.96,
+          "weight_pct": 5.6
         }
       ],
       "pending_orders": [],
