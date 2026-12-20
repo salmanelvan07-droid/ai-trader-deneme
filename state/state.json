@@ -17,7 +17,8 @@
     "2026-12-17.json",
     "2026-12-18.json",
     "2026-12-19.json",
-    "2026-12-20.json"
+    "2026-12-20.json",
+    "2026-12-20-2.json"
   ],
   "portfolios": {
     "crypto": {
@@ -128,6 +129,17 @@
           "fee": 0.0246,
           "filled_utc": "2026-12-11T02:52:03Z",
           "note": null
+        },
+        {
+          "side": "stop",
+          "symbol": "ETH",
+          "stop_pct": 1.0,
+          "reason": "+%13,5 kâr kilitle",
+          "id": "2026-12-20-2-crypto-1",
+          "created_utc": "2026-12-20T11:30:48Z",
+          "status": "filled",
+          "filled_utc": "2026-12-20T17:30:48Z",
+          "note": "zarar durdurma %1 olarak ayarlandı"
         }
       ],
       "benchmark_start_usd": 49000.21,
@@ -138,12 +150,12 @@
         },
         "ETH": {
           "avg_cost": 1365.42,
-          "stop_pct": 15.0
+          "stop_pct": 1.0
         }
       },
       "last_px": {
-        "BTC": 46850.93,
-        "ETH": 1546.7
+        "BTC": 46806.04,
+        "ETH": 1550.01
       }
     },
     "bist": {
@@ -280,17 +292,50 @@
           "fee": 2.762,
           "filled_utc": "2026-12-11T07:00:00Z",
           "note": null
+        },
+        {
+          "side": "stop",
+          "symbol": "TOASO",
+          "stop_pct": 1.0,
+          "reason": "+%15 kâr; zarara dönmesin",
+          "id": "2026-12-20-2-bist-1",
+          "created_utc": "2026-12-20T11:30:48Z",
+          "status": "filled",
+          "filled_utc": "2026-12-20T17:30:48Z",
+          "note": "zarar durdurma %1 olarak ayarlandı"
+        },
+        {
+          "side": "stop",
+          "symbol": "THYAO",
+          "stop_pct": 1.0,
+          "reason": "+%7 kâr kilitle",
+          "id": "2026-12-20-2-bist-2",
+          "created_utc": "2026-12-20T11:30:48Z",
+          "status": "filled",
+          "filled_utc": "2026-12-20T17:30:48Z",
+          "note": "zarar durdurma %1 olarak ayarlandı"
+        },
+        {
+          "side": "stop",
+          "symbol": "BIMAS",
+          "stop_pct": 2.0,
+          "reason": "+%5 kâr kilitle",
+          "id": "2026-12-20-2-bist-3",
+          "created_utc": "2026-12-20T11:30:48Z",
+          "status": "filled",
+          "filled_utc": "2026-12-20T17:30:48Z",
+          "note": "zarar durdurma %2 olarak ayarlandı"
         }
       ],
       "benchmark_start_usd": 214.10243278519116,
       "meta": {
         "THYAO": {
           "avg_cost": 315.75,
-          "stop_pct": 10.0
+          "stop_pct": 1.0
         },
         "BIMAS": {
           "avg_cost": 371.0,
-          "stop_pct": 10.0
+          "stop_pct": 2.0
         },
         "CCOLA": {
           "avg_cost": 81.25,
@@ -306,7 +351,7 @@
         },
         "TOASO": {
           "avg_cost": 250.5,
-          "stop_pct": 10.0
+          "stop_pct": 1.0
         },
         "TAVHL": {
           "avg_cost": 280.25,
@@ -339,7 +384,28 @@
         "COST": 0.0276,
         "XLV": 0.1642
       },
-      "pending": [],
+      "pending": [
+        {
+          "side": "buy",
+          "symbol": "HD",
+          "amount_pct": 7.0,
+          "stop_pct": 8.0,
+          "reason": "RSI 23, 60g +%14; aşırı satım sıçraması",
+          "id": "2026-12-20-2-us-1",
+          "created_utc": "2026-12-20T11:30:48Z",
+          "status": "pending"
+        },
+        {
+          "side": "buy",
+          "symbol": "WMT",
+          "amount_pct": 7.0,
+          "stop_pct": 8.0,
+          "reason": "RSI 23,5, 60g +%13; aşırı satım sıçraması",
+          "id": "2026-12-20-2-us-2",
+          "created_utc": "2026-12-20T11:30:48Z",
+          "status": "pending"
+        }
+      ],
       "trades": [
         {
           "side": "buy",
@@ -508,6 +574,7 @@
     "crypto:2026-12-10": 1,
     "bist:2026-12-11": 1,
     "us:2026-12-11": 1,
-    "crypto:2026-12-11": 1
+    "crypto:2026-12-11": 1,
+    "us:2026-12-20": 2
   }
 }

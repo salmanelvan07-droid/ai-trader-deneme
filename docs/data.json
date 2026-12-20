@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-20T17:02:26Z",
-  "usdtry": 51.365,
+  "generated_utc": "2026-12-20T17:30:48Z",
+  "usdtry": 51.4004,
   "end_utc": "2027-03-08T00:00:00Z",
   "start_capital_usd": 500,
   "portfolios": {
@@ -12,11 +12,11 @@
       "started": true,
       "start_utc": "2026-12-07T01:27:53Z",
       "value_local": 26081.02,
-      "value_usd": 507.76,
-      "return_pct": 1.55,
+      "value_usd": 507.41,
+      "return_pct": 1.48,
       "benchmark_start_usd": 214.10243278519116,
-      "benchmark_value_usd": 500.57,
-      "benchmark_return_pct": 0.11,
+      "benchmark_value_usd": 500.23,
+      "benchmark_return_pct": 0.05,
       "cash_local": 10287.47,
       "positions": [
         {
@@ -46,8 +46,8 @@
           "qty": 6.0,
           "price": 390.5,
           "avg_cost": 371.0,
-          "stop_pct": 10.0,
-          "stop_price": 333.9,
+          "stop_pct": 2.0,
+          "stop_price": 363.58,
           "pnl_pct": 5.26,
           "value_local": 2343.0,
           "weight_pct": 9.0
@@ -90,8 +90,8 @@
           "qty": 8.0,
           "price": 337.75,
           "avg_cost": 315.75,
-          "stop_pct": 10.0,
-          "stop_price": 284.175,
+          "stop_pct": 1.0,
+          "stop_price": 312.5925,
           "pnl_pct": 6.97,
           "value_local": 2702.0,
           "weight_pct": 10.4
@@ -101,8 +101,8 @@
           "qty": 7.0,
           "price": 288.0,
           "avg_cost": 250.5,
-          "stop_pct": 10.0,
-          "stop_price": 225.45,
+          "stop_pct": 1.0,
+          "stop_price": 247.995,
           "pnl_pct": 14.97,
           "value_local": 2016.0,
           "weight_pct": 7.7
@@ -229,6 +229,39 @@
           "fee": 2.762,
           "filled_utc": "2026-12-11T07:00:00Z",
           "note": null
+        },
+        {
+          "side": "stop",
+          "symbol": "TOASO",
+          "stop_pct": 1.0,
+          "reason": "+%15 kâr; zarara dönmesin",
+          "id": "2026-12-20-2-bist-1",
+          "created_utc": "2026-12-20T11:30:48Z",
+          "status": "filled",
+          "filled_utc": "2026-12-20T17:30:48Z",
+          "note": "zarar durdurma %1 olarak ayarlandı"
+        },
+        {
+          "side": "stop",
+          "symbol": "THYAO",
+          "stop_pct": 1.0,
+          "reason": "+%7 kâr kilitle",
+          "id": "2026-12-20-2-bist-2",
+          "created_utc": "2026-12-20T11:30:48Z",
+          "status": "filled",
+          "filled_utc": "2026-12-20T17:30:48Z",
+          "note": "zarar durdurma %1 olarak ayarlandı"
+        },
+        {
+          "side": "stop",
+          "symbol": "BIMAS",
+          "stop_pct": 2.0,
+          "reason": "+%5 kâr kilitle",
+          "id": "2026-12-20-2-bist-3",
+          "created_utc": "2026-12-20T11:30:48Z",
+          "status": "filled",
+          "filled_utc": "2026-12-20T17:30:48Z",
+          "note": "zarar durdurma %2 olarak ayarlandı"
         }
       ],
       "trade_count": 8,
@@ -352,6 +385,39 @@
           "fee": 2.762,
           "filled_utc": "2026-12-11T07:00:00Z",
           "note": null
+        },
+        {
+          "side": "stop",
+          "symbol": "TOASO",
+          "stop_pct": 1.0,
+          "reason": "+%15 kâr; zarara dönmesin",
+          "id": "2026-12-20-2-bist-1",
+          "created_utc": "2026-12-20T11:30:48Z",
+          "status": "filled",
+          "filled_utc": "2026-12-20T17:30:48Z",
+          "note": "zarar durdurma %1 olarak ayarlandı"
+        },
+        {
+          "side": "stop",
+          "symbol": "THYAO",
+          "stop_pct": 1.0,
+          "reason": "+%7 kâr kilitle",
+          "id": "2026-12-20-2-bist-2",
+          "created_utc": "2026-12-20T11:30:48Z",
+          "status": "filled",
+          "filled_utc": "2026-12-20T17:30:48Z",
+          "note": "zarar durdurma %1 olarak ayarlandı"
+        },
+        {
+          "side": "stop",
+          "symbol": "BIMAS",
+          "stop_pct": 2.0,
+          "reason": "+%5 kâr kilitle",
+          "id": "2026-12-20-2-bist-3",
+          "created_utc": "2026-12-20T11:30:48Z",
+          "status": "filled",
+          "filled_utc": "2026-12-20T17:30:48Z",
+          "note": "zarar durdurma %2 olarak ayarlandı"
         }
       ]
     },
@@ -437,7 +503,28 @@
           "weight_pct": 5.9
         }
       ],
-      "pending_orders": [],
+      "pending_orders": [
+        {
+          "side": "buy",
+          "symbol": "HD",
+          "amount_pct": 7.0,
+          "stop_pct": 8.0,
+          "reason": "RSI 23, 60g +%14; aşırı satım sıçraması",
+          "id": "2026-12-20-2-us-1",
+          "created_utc": "2026-12-20T11:30:48Z",
+          "status": "pending"
+        },
+        {
+          "side": "buy",
+          "symbol": "WMT",
+          "amount_pct": 7.0,
+          "stop_pct": 8.0,
+          "reason": "RSI 23,5, 60g +%13; aşırı satım sıçraması",
+          "id": "2026-12-20-2-us-2",
+          "created_utc": "2026-12-20T11:30:48Z",
+          "status": "pending"
+        }
+      ],
       "recent_trades": [
         {
           "side": "buy",
@@ -691,34 +778,34 @@
       "planned_start_utc": "2026-12-04T19:45:00Z",
       "started": true,
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 494.94,
-      "value_usd": 494.94,
-      "return_pct": -1.01,
+      "value_local": 494.84,
+      "value_usd": 494.84,
+      "return_pct": -1.03,
       "benchmark_start_usd": 49000.21,
-      "benchmark_value_usd": 478.07,
-      "benchmark_return_pct": -4.39,
+      "benchmark_value_usd": 477.61,
+      "benchmark_return_pct": -4.48,
       "cash_local": 297.03,
       "positions": [
         {
           "symbol": "BTC",
           "qty": 0.003635,
-          "price": 46850.93,
+          "price": 46806.04,
           "avg_cost": 47885.629087,
           "stop_pct": 15.0,
           "stop_price": 40702.7847,
-          "pnl_pct": -2.16,
-          "value_local": 170.3,
+          "pnl_pct": -2.25,
+          "value_local": 170.14,
           "weight_pct": 34.4
         },
         {
           "symbol": "ETH",
           "qty": 0.017847,
-          "price": 1546.7,
+          "price": 1550.01,
           "avg_cost": 1365.42,
-          "stop_pct": 15.0,
-          "stop_price": 1160.607,
-          "pnl_pct": 13.28,
-          "value_local": 27.6,
+          "stop_pct": 1.0,
+          "stop_price": 1351.7658,
+          "pnl_pct": 13.52,
+          "value_local": 27.66,
           "weight_pct": 5.6
         }
       ],
@@ -823,6 +910,17 @@
           "fee": 0.0246,
           "filled_utc": "2026-12-11T02:52:03Z",
           "note": null
+        },
+        {
+          "side": "stop",
+          "symbol": "ETH",
+          "stop_pct": 1.0,
+          "reason": "+%13,5 kâr kilitle",
+          "id": "2026-12-20-2-crypto-1",
+          "created_utc": "2026-12-20T11:30:48Z",
+          "status": "filled",
+          "filled_utc": "2026-12-20T17:30:48Z",
+          "note": "zarar durdurma %1 olarak ayarlandı"
         }
       ],
       "trade_count": 7,
@@ -926,6 +1024,17 @@
           "fee": 0.0246,
           "filled_utc": "2026-12-11T02:52:03Z",
           "note": null
+        },
+        {
+          "side": "stop",
+          "symbol": "ETH",
+          "stop_pct": 1.0,
+          "reason": "+%13,5 kâr kilitle",
+          "id": "2026-12-20-2-crypto-1",
+          "created_utc": "2026-12-20T11:30:48Z",
+          "status": "filled",
+          "filled_utc": "2026-12-20T17:30:48Z",
+          "note": "zarar durdurma %1 olarak ayarlandı"
         }
       ]
     }
@@ -5634,6 +5743,24 @@
       "p": "us",
       "v": 495.21,
       "b": 499.53
+    },
+    {
+      "t": "2026-12-20T17:30:48Z",
+      "p": "crypto",
+      "v": 494.84,
+      "b": 477.61
+    },
+    {
+      "t": "2026-12-20T17:30:48Z",
+      "p": "bist",
+      "v": 507.41,
+      "b": 500.23
+    },
+    {
+      "t": "2026-12-20T17:30:48Z",
+      "p": "us",
+      "v": 495.21,
+      "b": 499.53
     }
   ],
   "views": [
@@ -5846,6 +5973,21 @@
       "date": "2026-12-19",
       "p": "crypto",
       "view": "BTC 47 bin $'a toparladı ama SMA20/50 altında; ağırlık %34, nakit ~%60 korunuyor."
+    },
+    {
+      "date": "2026-12-20-2",
+      "p": "bist",
+      "view": "Kesit testinde BIST'te momentum/ters dönüş sinyali yok (ρ≈0); kanıt yoksa alım yok. Kârdaki pozisyonların stop'u maliyete çekildi."
+    },
+    {
+      "date": "2026-12-20-2",
+      "p": "us",
+      "view": "ABD kesitinde 5 günlük ters dönüş güçlü (kaybedenler +%5,8, kazananlar +%0,3). Trendi yukarı ama aşırı satım HD ve WMT'ye küçük, stop'lu alım."
+    },
+    {
+      "date": "2026-12-20-2",
+      "p": "crypto",
+      "view": "Kriptoda sinyal zayıf (ρ≈-0,2), trend aşağı; alım yok. ETH kârı kilitlendi."
     },
     {
       "date": "2026-12-20",
