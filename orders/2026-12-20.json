@@ -1,0 +1,8 @@
+{
+  "created_utc": "2026-12-20T02:55:00Z",
+  "portfolios": {
+    "bist": {"view": "Pazar; BIST emirleri pazartesi dolar. Trend teyidi yok, nakit ~%40 korunuyor, stop'lar yerinde.", "orders": []},
+    "us": {"view": "Hafta sonu; hisse emirleri pazartesi dolar. LLY -%8'de ama stop (%10) yerinde; nakit ~%26 korunuyor.", "orders": []},
+    "crypto": {"view": "BTC 46,7 bin $, SMA'ların altında; ağırlık %34, nakit ~%60 korunuyor. Düşen bıçağa ek alım yok.", "orders": []}
+  }
+}
