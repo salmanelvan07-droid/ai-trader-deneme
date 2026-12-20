@@ -90,3 +90,10 @@ https://salmanelvan07-droid.github.io/ai-trader-deneme/ Değerleri summary.json'
 her portföyün toplam getirisi vs kıyas, işlem sayısı, en iyi/kötü kararlar, öğrenilenler.
 
 Son mesajın rapor metninin kendisi olsun.
+
+## 6. Strateji notları (20 Aralık 2026, Elvan: "kâr bekliyorum, açığa satışı değerlendir")
+- Motor açığa satışı desteklemiyor. Düşüş görüşü için ABD'de ters ETF'ler (SH, PSQ; 1x, kaldıraçsız) evrene eklendi. Kriptoda ve BIST'te düşüş korunması = nakit.
+- Yeni evren: ABD'de PLTR, SOFI, F, PYPL, T, COIN (sınır %10 her biri); kriptoda DOT, NEAR, LTC, SUI, AAVE, UNI (%10). SOL sınırı %20.
+- Kesit testi (20 Aralık): ABD'de 5 günlük ters dönüş güçlü (aşırı satım + 60g pozitif alınır), BIST'te sinyal yok, kriptoda zayıf. Sinyal yoksa işlem yok.
+- Aşırı alımı kovalama (RSI>70: PLTR, LTC, DOT). Kârdaki pozisyonun stop'unu maliyete çek.
+- SH/PSQ: SPY SMA50 altında VE yeni 20 günlük dip kırılırsa, toplam değerin en fazla %15'i kadar koruma olarak düşün; SPY SMA50 üstüne çıkınca sat.
