@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-20T02:50:20Z",
+  "generated_utc": "2026-12-20T02:52:44Z",
   "usdtry": 51.365,
   "start_utc": "2026-12-04T19:47:35Z",
   "portfolios": {
@@ -7,8 +7,8 @@
       "name": "Kripto",
       "currency": "USD",
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 494.45,
-      "value_usd": 494.45,
+      "value_local": 494.46,
+      "value_usd": 494.46,
       "return_pct": -1.11,
       "benchmark": "BTC al-tut",
       "benchmark_start_usd": 49000.21,
@@ -19,7 +19,7 @@
         {
           "symbol": "BTC",
           "qty": 0.003635,
-          "price": 46699.5,
+          "price": 46699.01,
           "avg_cost": 47885.629087,
           "stop_pct": 15.0,
           "stop_price": 40702.7847,
@@ -30,12 +30,12 @@
         {
           "symbol": "ETH",
           "qty": 0.017847,
-          "price": 1550.0,
+          "price": 1550.78,
           "avg_cost": 1365.42,
           "stop_pct": 15.0,
           "stop_price": 1160.607,
-          "pnl_pct": 13.52,
-          "value_local": 27.66,
+          "pnl_pct": 13.58,
+          "value_local": 27.68,
           "weight_pct": 5.6
         }
       ],
