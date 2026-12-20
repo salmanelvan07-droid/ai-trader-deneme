@@ -8,11 +8,26 @@
       "SPY": 1.0,
       "QQQ": 0.6,
       "DIA": 1.0,
-      "IWM": 0.6
+      "IWM": 0.6,
+      "SH": 0.35,
+      "PSQ": 0.25,
+      "PLTR": 0.1,
+      "SOFI": 0.1,
+      "F": 0.1,
+      "PYPL": 0.1,
+      "T": 0.1,
+      "COIN": 0.1
     },
     "crypto": {
       "BTC": 0.6,
-      "ETH": 0.3
+      "ETH": 0.3,
+      "DOT": 0.1,
+      "NEAR": 0.1,
+      "LTC": 0.1,
+      "SUI": 0.1,
+      "AAVE": 0.1,
+      "UNI": 0.1,
+      "SOL": 0.2
     }
   },
   "max_orders_per_day": 3,
@@ -124,7 +139,15 @@
         "XLK",
         "XLV",
         "GLD",
-        "TLT"
+        "TLT",
+        "SH",
+        "PSQ",
+        "PLTR",
+        "SOFI",
+        "F",
+        "PYPL",
+        "T",
+        "COIN"
       ],
       "close_time": "16:00"
     },
@@ -147,7 +170,13 @@
         "ADA",
         "TRX",
         "AVAX",
-        "LINK"
+        "LINK",
+        "DOT",
+        "NEAR",
+        "LTC",
+        "SUI",
+        "AAVE",
+        "UNI"
       ]
     }
   }
