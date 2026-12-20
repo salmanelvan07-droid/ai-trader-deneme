@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-12-20T03:10:00Z",
+  "portfolios": {
+    "bist": {"view": "Kesit testinde BIST'te momentum/ters dönüş sinyali yok (ρ≈0); kanıt yoksa alım yok. Kârdaki pozisyonların stop'u maliyete çekildi.", "orders": [
+      {"side": "stop", "symbol": "TOASO", "stop_pct": 1, "reason": "+%15 kâr; zarara dönmesin"},
+      {"side": "stop", "symbol": "THYAO", "stop_pct": 1, "reason": "+%7 kâr kilitle"},
+      {"side": "stop", "symbol": "BIMAS", "stop_pct": 2, "reason": "+%5 kâr kilitle"}
+    ]},
+    "us": {"view": "ABD kesitinde 5 günlük ters dönüş güçlü (kaybedenler +%5,8, kazananlar +%0,3). Trendi yukarı ama aşırı satım HD ve WMT'ye küçük, stop'lu alım.", "orders": [
+      {"side": "buy", "symbol": "HD", "amount_pct": 7, "stop_pct": 8, "reason": "RSI 23, 60g +%14; aşırı satım sıçraması"},
+      {"side": "buy", "symbol": "WMT", "amount_pct": 7, "stop_pct": 8, "reason": "RSI 23,5, 60g +%13; aşırı satım sıçraması"}
+    ]},
+    "crypto": {"view": "Kriptoda sinyal zayıf (ρ≈-0,2), trend aşağı; alım yok. ETH kârı kilitlendi.", "orders": [
+      {"side": "stop", "symbol": "ETH", "stop_pct": 1, "reason": "+%13,5 kâr kilitle"}
+    ]}
+  }
+}
