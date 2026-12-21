@@ -155,8 +155,8 @@
         }
       },
       "last_px": {
-        "BTC": 45064.47,
-        "ETH": 1489.59
+        "BTC": 44800.04,
+        "ETH": 1473.36
       }
     },
     "bist": {
@@ -364,49 +364,30 @@
         }
       },
       "last_px": {
-        "THYAO": 340.5,
-        "BIMAS": 396.5,
-        "CCOLA": 78.0,
-        "ALARK": 107.5999984741211,
-        "GARAN": 142.1999969482422,
-        "TOASO": 291.5,
-        "TAVHL": 287.0,
-        "ASELS": 359.25
+        "THYAO": 337.75,
+        "BIMAS": 390.5,
+        "CCOLA": 80.30000305175781,
+        "ALARK": 107.19999694824219,
+        "GARAN": 139.8000030517578,
+        "TOASO": 288.0,
+        "TAVHL": 284.25,
+        "ASELS": 354.25
       }
     },
     "us": {
       "start_utc": "2026-12-07T01:27:53Z",
-      "cash": 126.7335,
+      "cash": 57.2511,
       "positions": {
         "SPY": 0.2413,
         "BRK-B": 0.0853,
         "V": 0.1148,
         "LLY": 0.0279,
         "COST": 0.0276,
-        "XLV": 0.1642
+        "XLV": 0.1642,
+        "HD": 0.1051,
+        "WMT": 0.2856
       },
-      "pending": [
-        {
-          "side": "buy",
-          "symbol": "HD",
-          "amount_pct": 7.0,
-          "stop_pct": 8.0,
-          "reason": "RSI 23, 60g +%14; aşırı satım sıçraması",
-          "id": "2026-12-20-2-us-1",
-          "created_utc": "2026-12-20T11:30:48Z",
-          "status": "pending"
-        },
-        {
-          "side": "buy",
-          "symbol": "WMT",
-          "amount_pct": 7.0,
-          "stop_pct": 8.0,
-          "reason": "RSI 23,5, 60g +%13; aşırı satım sıçraması",
-          "id": "2026-12-20-2-us-2",
-          "created_utc": "2026-12-20T11:30:48Z",
-          "status": "pending"
-        }
-      ],
+      "pending": [],
       "trades": [
         {
           "side": "buy",
@@ -527,6 +508,36 @@
           "fee": 0.0,
           "filled_utc": "2026-12-11T14:30:00Z",
           "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "HD",
+          "amount_pct": 7.0,
+          "stop_pct": 8.0,
+          "reason": "RSI 23, 60g +%14; aşırı satım sıçraması",
+          "id": "2026-12-20-2-us-1",
+          "created_utc": "2026-12-20T11:30:48Z",
+          "status": "filled",
+          "qty": 0.1051,
+          "price": 330.6700134277344,
+          "fee": 0.0,
+          "filled_utc": "2026-12-21T14:30:00Z",
+          "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "WMT",
+          "amount_pct": 7.0,
+          "stop_pct": 8.0,
+          "reason": "RSI 23,5, 60g +%13; aşırı satım sıçraması",
+          "id": "2026-12-20-2-us-2",
+          "created_utc": "2026-12-20T11:30:48Z",
+          "status": "filled",
+          "qty": 0.2856,
+          "price": 121.5999984741211,
+          "fee": 0.0,
+          "filled_utc": "2026-12-21T14:30:00Z",
+          "note": null
         }
       ],
       "benchmark_start_usd": 728.0800170898438,
@@ -554,15 +565,25 @@
         "XLV": {
           "avg_cost": 179.800003,
           "stop_pct": 10.0
+        },
+        "HD": {
+          "avg_cost": 330.670013,
+          "stop_pct": 8.0
+        },
+        "WMT": {
+          "avg_cost": 121.599998,
+          "stop_pct": 8.0
         }
       },
       "last_px": {
-        "SPY": 727.3900146484375,
-        "BRK-B": 576.1699829101562,
-        "V": 428.2099914550781,
-        "LLY": 1315.0,
-        "COST": 1041.02001953125,
-        "XLV": 178.0399932861328
+        "SPY": 731.47998046875,
+        "BRK-B": 577.739990234375,
+        "V": 432.70001220703125,
+        "LLY": 1314.469970703125,
+        "COST": 1030.56005859375,
+        "XLV": 178.05999755859375,
+        "HD": 327.55999755859375,
+        "WMT": 121.66000366210938
       }
     }
   },
