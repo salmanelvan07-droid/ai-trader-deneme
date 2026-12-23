@@ -1,0 +1,8 @@
+{
+  "created_utc": "2026-12-23T02:00:00Z",
+  "portfolios": {
+    "bist": {"view": "BIST 100 SMA50 altında, 60g -%14; kesit sinyali yok. Nakit ~%40 korunuyor, kârdaki stop'lar maliyette.", "orders": []},
+    "us": {"view": "SPY SMA50 (740) altında ama yeni 20g dibi yok; SH/PSQ tetikleyicisi yok. HD/WMT alımları geçerli, nakit ~%11, ek işlem yok.", "orders": []},
+    "crypto": {"view": "BTC 47,6 bin $ ile 5 günde +%4 toparlandı ama SMA20/50 altında, 60g -%41; teyit yok. Nakit ~%60, BTC stop'u 40,7 bin $.", "orders": []}
+  }
+}
