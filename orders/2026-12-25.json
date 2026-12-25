@@ -1,0 +1,8 @@
+{
+  "created_utc": "2026-12-25T02:55:00Z",
+  "portfolios": {
+    "bist": {"view": "BIST 100 SMA50 altında, kesit sinyali yok. Nakit ~%40 korunuyor, kârdaki stop'lar yerinde.", "orders": []},
+    "us": {"view": "Noel tatili, ABD borsası kapalı. SPY SMA50 altında ama yeni 20g dibi yok; SH/PSQ tetikleyicisi yok. Nakit ~%11, ek işlem yok.", "orders": []},
+    "crypto": {"view": "BTC 49,6 bin $ ile toparlanıyor ama SMA50 altında, hacim düşük; Noel opsiyon vadesi belirsizliği var. Nakit ~%59, BTC stop'u 40,7 bin $, ek işlem yok.", "orders": []}
+  }
+}
