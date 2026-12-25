@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-25T02:34:40Z",
-  "usdtry": 51.6098,
+  "generated_utc": "2026-12-25T02:52:14Z",
+  "usdtry": 51.6093,
   "end_utc": "2027-03-08T00:00:00Z",
   "start_capital_usd": 500,
   "portfolios": {
@@ -839,34 +839,34 @@
       "planned_start_utc": "2026-12-04T19:45:00Z",
       "started": true,
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 505.19,
-      "value_usd": 505.19,
-      "return_pct": 1.04,
+      "value_local": 504.5,
+      "value_usd": 504.5,
+      "return_pct": 0.9,
       "benchmark_start_usd": 49000.21,
-      "benchmark_value_usd": 505.76,
-      "benchmark_return_pct": 1.15,
+      "benchmark_value_usd": 504.03,
+      "benchmark_return_pct": 0.81,
       "cash_local": 297.03,
       "positions": [
         {
           "symbol": "BTC",
           "qty": 0.003635,
-          "price": 49564.35,
+          "price": 49395.03,
           "avg_cost": 47885.629087,
           "stop_pct": 15.0,
           "stop_price": 40702.7847,
-          "pnl_pct": 3.51,
-          "value_local": 180.17,
-          "weight_pct": 35.7
+          "pnl_pct": 3.15,
+          "value_local": 179.55,
+          "weight_pct": 35.6
         },
         {
           "symbol": "ETH",
           "qty": 0.017847,
-          "price": 1568.33,
+          "price": 1563.92,
           "avg_cost": 1365.42,
           "stop_pct": 1.0,
           "stop_price": 1351.7658,
-          "pnl_pct": 14.86,
-          "value_local": 27.99,
+          "pnl_pct": 14.54,
+          "value_local": 27.91,
           "weight_pct": 5.5
         }
       ],
@@ -6362,6 +6362,24 @@
       "p": "us",
       "v": 504.42,
       "b": 508.34
+    },
+    {
+      "t": "2026-12-25T02:52:14Z",
+      "p": "crypto",
+      "v": 504.5,
+      "b": 504.03
+    },
+    {
+      "t": "2026-12-25T02:52:14Z",
+      "p": "bist",
+      "v": 503.3,
+      "b": 502.02
+    },
+    {
+      "t": "2026-12-25T02:52:14Z",
+      "p": "us",
+      "v": 504.42,
+      "b": 508.34
     }
   ],
   "views": [
@@ -6664,6 +6682,21 @@
       "date": "2026-12-24",
       "p": "crypto",
       "view": "BTC 47,1 bin $, SMA20 üstünde ama SMA50 (57 bin) altında, 60g -%41, hacim çok zayıf; teyit yok. Nakit ~%60, BTC stop'u 40,7 bin $."
+    },
+    {
+      "date": "2026-12-25",
+      "p": "bist",
+      "view": "BIST 100 SMA50 altında, kesit sinyali yok. Nakit ~%40 korunuyor, kârdaki stop'lar yerinde."
+    },
+    {
+      "date": "2026-12-25",
+      "p": "us",
+      "view": "Noel tatili, ABD borsası kapalı. SPY SMA50 altında ama yeni 20g dibi yok; SH/PSQ tetikleyicisi yok. Nakit ~%11, ek işlem yok."
+    },
+    {
+      "date": "2026-12-25",
+      "p": "crypto",
+      "view": "BTC 49,6 bin $ ile toparlanıyor ama SMA50 altında, hacim düşük; Noel opsiyon vadesi belirsizliği var. Nakit ~%59, BTC stop'u 40,7 bin $, ek işlem yok."
     }
   ]
 }
