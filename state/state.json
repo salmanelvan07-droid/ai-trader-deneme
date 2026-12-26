@@ -23,7 +23,8 @@
     "2026-12-22.json",
     "2026-12-23.json",
     "2026-12-24.json",
-    "2026-12-25.json"
+    "2026-12-25.json",
+    "2026-12-26.json"
   ],
   "portfolios": {
     "crypto": {
@@ -159,8 +160,8 @@
         }
       },
       "last_px": {
-        "BTC": 49830.19,
-        "ETH": 1587.3
+        "BTC": 49607.71,
+        "ETH": 1579.72
       }
     },
     "bist": {
@@ -330,6 +331,17 @@
           "status": "filled",
           "filled_utc": "2026-12-20T17:30:48Z",
           "note": "zarar durdurma %2 olarak ayarlandı"
+        },
+        {
+          "side": "stop",
+          "symbol": "ASELS",
+          "stop_pct": 5.0,
+          "reason": "RSI 71, +%16 sıçrama; kârı koru, stop maliyete yaklaşsın",
+          "id": "2026-12-26-bist-1",
+          "created_utc": "2026-12-26T02:51:51Z",
+          "status": "filled",
+          "filled_utc": "2026-12-26T02:52:17Z",
+          "note": "zarar durdurma %5 olarak ayarlandı"
         }
       ],
       "benchmark_start_usd": 214.10243278519116,
@@ -364,7 +376,7 @@
         },
         "ASELS": {
           "avg_cost": 345.25,
-          "stop_pct": 10.0
+          "stop_pct": 5.0
         }
       },
       "last_px": {

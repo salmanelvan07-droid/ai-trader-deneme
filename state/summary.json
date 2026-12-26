@@ -1,41 +1,41 @@
 {
-  "generated_utc": "2026-12-25T22:53:46Z",
-  "usdtry": 51.6098,
+  "generated_utc": "2026-12-26T02:52:17Z",
+  "usdtry": 51.6168,
   "start_utc": "2026-12-04T19:47:35Z",
   "portfolios": {
     "crypto": {
       "name": "Kripto",
       "currency": "USD",
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 506.49,
-      "value_usd": 506.49,
-      "return_pct": 1.3,
+      "value_local": 505.55,
+      "value_usd": 505.55,
+      "return_pct": 1.11,
       "benchmark": "BTC al-tut",
       "benchmark_start_usd": 49000.21,
-      "benchmark_value_usd": 508.47,
-      "benchmark_return_pct": 1.69,
+      "benchmark_value_usd": 506.2,
+      "benchmark_return_pct": 1.24,
       "cash_local": 297.03,
       "positions": [
         {
           "symbol": "BTC",
           "qty": 0.003635,
-          "price": 49830.19,
+          "price": 49607.71,
           "avg_cost": 47885.629087,
           "stop_pct": 15.0,
           "stop_price": 40702.7847,
-          "pnl_pct": 4.06,
-          "value_local": 181.13,
-          "weight_pct": 35.8
+          "pnl_pct": 3.6,
+          "value_local": 180.32,
+          "weight_pct": 35.7
         },
         {
           "symbol": "ETH",
           "qty": 0.017847,
-          "price": 1587.3,
+          "price": 1579.72,
           "avg_cost": 1365.42,
           "stop_pct": 1.0,
           "stop_price": 1351.7658,
-          "pnl_pct": 16.25,
-          "value_local": 28.33,
+          "pnl_pct": 15.69,
+          "value_local": 28.19,
           "weight_pct": 5.6
         }
       ],
@@ -160,12 +160,12 @@
       "currency": "TRY",
       "start_utc": "2026-12-07T01:27:53Z",
       "value_local": 26057.22,
-      "value_usd": 504.89,
-      "return_pct": 0.98,
+      "value_usd": 504.82,
+      "return_pct": 0.96,
       "benchmark": "BIST 100",
       "benchmark_start_usd": 214.10243278519116,
-      "benchmark_value_usd": 502.02,
-      "benchmark_return_pct": 0.4,
+      "benchmark_value_usd": 501.01,
+      "benchmark_return_pct": 0.2,
       "cash_local": 10287.47,
       "positions": [
         {
@@ -184,8 +184,8 @@
           "qty": 4.0,
           "price": 365.25,
           "avg_cost": 345.25,
-          "stop_pct": 10.0,
-          "stop_price": 310.725,
+          "stop_pct": 5.0,
+          "stop_price": 327.9875,
           "pnl_pct": 5.79,
           "value_local": 1461.0,
           "weight_pct": 5.6
@@ -411,6 +411,17 @@
           "status": "filled",
           "filled_utc": "2026-12-20T17:30:48Z",
           "note": "zarar durdurma %2 olarak ayarlandı"
+        },
+        {
+          "side": "stop",
+          "symbol": "ASELS",
+          "stop_pct": 5.0,
+          "reason": "RSI 71, +%16 sıçrama; kârı koru, stop maliyete yaklaşsın",
+          "id": "2026-12-26-bist-1",
+          "created_utc": "2026-12-26T02:51:51Z",
+          "status": "filled",
+          "filled_utc": "2026-12-26T02:52:17Z",
+          "note": "zarar durdurma %5 olarak ayarlandı"
         }
       ],
       "trade_count": 8

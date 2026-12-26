@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-25T22:53:46Z",
-  "usdtry": 51.6098,
+  "generated_utc": "2026-12-26T02:52:17Z",
+  "usdtry": 51.6168,
   "end_utc": "2027-03-08T00:00:00Z",
   "start_capital_usd": 500,
   "portfolios": {
@@ -12,11 +12,11 @@
       "started": true,
       "start_utc": "2026-12-07T01:27:53Z",
       "value_local": 26057.22,
-      "value_usd": 504.89,
-      "return_pct": 0.98,
+      "value_usd": 504.82,
+      "return_pct": 0.96,
       "benchmark_start_usd": 214.10243278519116,
-      "benchmark_value_usd": 502.02,
-      "benchmark_return_pct": 0.4,
+      "benchmark_value_usd": 501.01,
+      "benchmark_return_pct": 0.2,
       "cash_local": 10287.47,
       "positions": [
         {
@@ -35,8 +35,8 @@
           "qty": 4.0,
           "price": 365.25,
           "avg_cost": 345.25,
-          "stop_pct": 10.0,
-          "stop_price": 310.725,
+          "stop_pct": 5.0,
+          "stop_price": 327.9875,
           "pnl_pct": 5.79,
           "value_local": 1461.0,
           "weight_pct": 5.6
@@ -262,6 +262,17 @@
           "status": "filled",
           "filled_utc": "2026-12-20T17:30:48Z",
           "note": "zarar durdurma %2 olarak ayarlandı"
+        },
+        {
+          "side": "stop",
+          "symbol": "ASELS",
+          "stop_pct": 5.0,
+          "reason": "RSI 71, +%16 sıçrama; kârı koru, stop maliyete yaklaşsın",
+          "id": "2026-12-26-bist-1",
+          "created_utc": "2026-12-26T02:51:51Z",
+          "status": "filled",
+          "filled_utc": "2026-12-26T02:52:17Z",
+          "note": "zarar durdurma %5 olarak ayarlandı"
         }
       ],
       "trade_count": 8,
@@ -418,6 +429,17 @@
           "status": "filled",
           "filled_utc": "2026-12-20T17:30:48Z",
           "note": "zarar durdurma %2 olarak ayarlandı"
+        },
+        {
+          "side": "stop",
+          "symbol": "ASELS",
+          "stop_pct": 5.0,
+          "reason": "RSI 71, +%16 sıçrama; kârı koru, stop maliyete yaklaşsın",
+          "id": "2026-12-26-bist-1",
+          "created_utc": "2026-12-26T02:51:51Z",
+          "status": "filled",
+          "filled_utc": "2026-12-26T02:52:17Z",
+          "note": "zarar durdurma %5 olarak ayarlandı"
         }
       ]
     },
@@ -839,34 +861,34 @@
       "planned_start_utc": "2026-12-04T19:45:00Z",
       "started": true,
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 506.49,
-      "value_usd": 506.49,
-      "return_pct": 1.3,
+      "value_local": 505.55,
+      "value_usd": 505.55,
+      "return_pct": 1.11,
       "benchmark_start_usd": 49000.21,
-      "benchmark_value_usd": 508.47,
-      "benchmark_return_pct": 1.69,
+      "benchmark_value_usd": 506.2,
+      "benchmark_return_pct": 1.24,
       "cash_local": 297.03,
       "positions": [
         {
           "symbol": "BTC",
           "qty": 0.003635,
-          "price": 49830.19,
+          "price": 49607.71,
           "avg_cost": 47885.629087,
           "stop_pct": 15.0,
           "stop_price": 40702.7847,
-          "pnl_pct": 4.06,
-          "value_local": 181.13,
-          "weight_pct": 35.8
+          "pnl_pct": 3.6,
+          "value_local": 180.32,
+          "weight_pct": 35.7
         },
         {
           "symbol": "ETH",
           "qty": 0.017847,
-          "price": 1587.3,
+          "price": 1579.72,
           "avg_cost": 1365.42,
           "stop_pct": 1.0,
           "stop_price": 1351.7658,
-          "pnl_pct": 16.25,
-          "value_local": 28.33,
+          "pnl_pct": 15.69,
+          "value_local": 28.19,
           "weight_pct": 5.6
         }
       ],
@@ -6434,6 +6456,24 @@
       "p": "us",
       "v": 504.42,
       "b": 508.34
+    },
+    {
+      "t": "2026-12-26T02:52:17Z",
+      "p": "crypto",
+      "v": 505.55,
+      "b": 506.2
+    },
+    {
+      "t": "2026-12-26T02:52:17Z",
+      "p": "bist",
+      "v": 504.82,
+      "b": 501.01
+    },
+    {
+      "t": "2026-12-26T02:52:17Z",
+      "p": "us",
+      "v": 504.42,
+      "b": 508.34
     }
   ],
   "views": [
@@ -6751,6 +6791,21 @@
       "date": "2026-12-25",
       "p": "crypto",
       "view": "BTC 49,6 bin $ ile toparlanıyor ama SMA50 altında, hacim düşük; Noel opsiyon vadesi belirsizliği var. Nakit ~%59, BTC stop'u 40,7 bin $, ek işlem yok."
+    },
+    {
+      "date": "2026-12-26",
+      "p": "bist",
+      "view": "BIST 100 SMA50 (11.187) altında, 60g -%7; kesit sinyali yok. ASELS RSI 71 ve 20g +%16: stop'u sıkılaştırıyorum. Nakit ~%40."
+    },
+    {
+      "date": "2026-12-26",
+      "p": "us",
+      "view": "SPY SMA50'nin (738,6) hafif üstüne çıktı, SH/PSQ gerekmiyor. Yeni sinyal yok, nakit ~%11, pozisyonlar stop'lu. Pazartesi açılışı beklenir."
+    },
+    {
+      "date": "2026-12-26",
+      "p": "crypto",
+      "view": "BTC 49,8 bin $, SMA20 üstünde ama SMA50 (56,7 bin) altında, 60g -%38; dönüş teyidi yok. Nakit ~%59, BTC stop'u 40,7 bin $, ETH stop'u maliyette."
     }
   ]
 }
