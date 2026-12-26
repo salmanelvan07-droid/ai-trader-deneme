@@ -1,0 +1,10 @@
+{
+  "created_utc": "2026-12-26T02:51:51Z",
+  "portfolios": {
+    "bist": {"view": "BIST 100 SMA50 (11.187) altında, 60g -%7; kesit sinyali yok. ASELS RSI 71 ve 20g +%16: stop'u sıkılaştırıyorum. Nakit ~%40.", "orders": [
+      {"side": "stop", "symbol": "ASELS", "stop_pct": 5, "reason": "RSI 71, +%16 sıçrama; kârı koru, stop maliyete yaklaşsın"}
+    ]},
+    "us": {"view": "SPY SMA50'nin (738,6) hafif üstüne çıktı, SH/PSQ gerekmiyor. Yeni sinyal yok, nakit ~%11, pozisyonlar stop'lu. Pazartesi açılışı beklenir.", "orders": []},
+    "crypto": {"view": "BTC 49,8 bin $, SMA20 üstünde ama SMA50 (56,7 bin) altında, 60g -%38; dönüş teyidi yok. Nakit ~%59, BTC stop'u 40,7 bin $, ETH stop'u maliyette.", "orders": []}
+  }
+}
