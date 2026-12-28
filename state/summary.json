@@ -1,42 +1,42 @@
 {
-  "generated_utc": "2026-12-27T23:51:35Z",
-  "usdtry": 51.6467,
+  "generated_utc": "2026-12-28T02:52:21Z",
+  "usdtry": 51.6322,
   "start_utc": "2026-12-04T19:47:35Z",
   "portfolios": {
     "crypto": {
       "name": "Kripto",
       "currency": "USD",
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 504.5,
-      "value_usd": 504.5,
-      "return_pct": 0.9,
+      "value_local": 501.09,
+      "value_usd": 501.09,
+      "return_pct": 0.22,
       "benchmark": "BTC al-tut",
       "benchmark_start_usd": 49000.21,
-      "benchmark_value_usd": 503.26,
-      "benchmark_return_pct": 0.65,
+      "benchmark_value_usd": 494.8,
+      "benchmark_return_pct": -1.04,
       "cash_local": 297.03,
       "positions": [
         {
           "symbol": "BTC",
           "qty": 0.003635,
-          "price": 49320.0,
+          "price": 48490.52,
           "avg_cost": 47885.629087,
           "stop_pct": 15.0,
           "stop_price": 40702.7847,
-          "pnl_pct": 3.0,
-          "value_local": 179.28,
-          "weight_pct": 35.5
+          "pnl_pct": 1.26,
+          "value_local": 176.26,
+          "weight_pct": 35.2
         },
         {
           "symbol": "ETH",
           "qty": 0.017847,
-          "price": 1579.66,
+          "price": 1557.61,
           "avg_cost": 1365.42,
           "stop_pct": 1.0,
           "stop_price": 1351.7658,
-          "pnl_pct": 15.69,
-          "value_local": 28.19,
-          "weight_pct": 5.6
+          "pnl_pct": 14.08,
+          "value_local": 27.8,
+          "weight_pct": 5.5
         }
       ],
       "pending_orders": [],
@@ -160,12 +160,12 @@
       "currency": "TRY",
       "start_utc": "2026-12-07T01:27:53Z",
       "value_local": 25971.62,
-      "value_usd": 502.87,
-      "return_pct": 0.57,
+      "value_usd": 503.01,
+      "return_pct": 0.6,
       "benchmark": "BIST 100",
       "benchmark_start_usd": 214.10243278519116,
-      "benchmark_value_usd": 500.72,
-      "benchmark_return_pct": 0.14,
+      "benchmark_value_usd": 500.86,
+      "benchmark_return_pct": 0.17,
       "cash_local": 10287.47,
       "positions": [
         {
