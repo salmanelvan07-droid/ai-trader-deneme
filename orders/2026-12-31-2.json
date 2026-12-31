@@ -1,0 +1,15 @@
+{
+  "created_utc": "2026-12-31T04:10:00Z",
+  "portfolios": {
+    "bist": {"view": "Nakit ~%40 ile BIST 100'ün (+%3,8) gerisinde kaldık; aşırı alımda olmayan (RSI<65) güçlü hisselerle kademeli yatırım.", "orders": [
+      {"side": "buy", "symbol": "EREGL", "amount_pct": 8, "stop_pct": 8, "reason": "RSI 58, SMA20 üstü, 20g pozitif; nakit yükünü azalt."},
+      {"side": "buy", "symbol": "ENKAI", "amount_pct": 8, "stop_pct": 8, "reason": "RSI 62, hacimli çıkış, SMA20/50 üstü; nakit yükünü azalt."}
+    ]},
+    "us": {"view": "Nakit düşük (~%11); SPY'a küçük ek, kıyas kadar maruziyet.", "orders": [
+      {"side": "buy", "symbol": "SPY", "amount_pct": 6, "stop_pct": 8, "reason": "Kıyas SPY; nakit gerisinde kalmayalım, SMA20 üstünde."}
+    ]},
+    "crypto": {"view": "Nakit ~%58 ile BTC'nin (+%4) gerisindeyiz; SMA20 üstünde toparlanma sürüyor, kademeli giriş.", "orders": [
+      {"side": "buy", "symbol": "BTC", "amount_pct": 10, "stop_pct": 12, "reason": "SMA20 üstü, 20g +%8,5; kademeli, dar stop ile risk sınırlı."}
+    ]}
+  }
+}
