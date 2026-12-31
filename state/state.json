@@ -181,13 +181,13 @@
         }
       },
       "last_px": {
-        "BTC": 51299.99,
-        "ETH": 1649.38
+        "BTC": 50959.36,
+        "ETH": 1634.1
       }
     },
     "bist": {
       "start_utc": "2026-12-07T01:27:53Z",
-      "cash": 10287.4704,
+      "cash": 6053.1987,
       "positions": {
         "THYAO": 8.0,
         "BIMAS": 6.0,
@@ -196,30 +196,11 @@
         "GARAN": 14.0,
         "TOASO": 7.0,
         "TAVHL": 5.0,
-        "ASELS": 4.0
+        "ASELS": 4.0,
+        "EREGL": 66.0,
+        "ENKAI": 26.0
       },
-      "pending": [
-        {
-          "side": "buy",
-          "symbol": "EREGL",
-          "amount_pct": 8.0,
-          "stop_pct": 8.0,
-          "reason": "RSI 58, SMA20 üstü, 20g pozitif; nakit yükünü azalt.",
-          "id": "2026-12-31-2-bist-1",
-          "created_utc": "2026-12-31T04:10:00Z",
-          "status": "pending"
-        },
-        {
-          "side": "buy",
-          "symbol": "ENKAI",
-          "amount_pct": 8.0,
-          "stop_pct": 8.0,
-          "reason": "RSI 62, hacimli çıkış, SMA20/50 üstü; nakit yükünü azalt.",
-          "id": "2026-12-31-2-bist-2",
-          "created_utc": "2026-12-31T04:10:00Z",
-          "status": "pending"
-        }
-      ],
+      "pending": [],
       "trades": [
         {
           "side": "buy",
@@ -384,6 +365,36 @@
           "status": "filled",
           "filled_utc": "2026-12-26T02:52:17Z",
           "note": "zarar durdurma %5 olarak ayarlandı"
+        },
+        {
+          "side": "buy",
+          "symbol": "EREGL",
+          "amount_pct": 8.0,
+          "stop_pct": 8.0,
+          "reason": "RSI 58, SMA20 üstü, 20g pozitif; nakit yükünü azalt.",
+          "id": "2026-12-31-2-bist-1",
+          "created_utc": "2026-12-31T04:10:00Z",
+          "status": "filled",
+          "qty": 66.0,
+          "price": 32.02000045776367,
+          "fee": 4.2266,
+          "filled_utc": "2026-12-31T07:00:00Z",
+          "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "ENKAI",
+          "amount_pct": 8.0,
+          "stop_pct": 8.0,
+          "reason": "RSI 62, hacimli çıkış, SMA20/50 üstü; nakit yükünü azalt.",
+          "id": "2026-12-31-2-bist-2",
+          "created_utc": "2026-12-31T04:10:00Z",
+          "status": "filled",
+          "qty": 26.0,
+          "price": 81.25,
+          "fee": 4.225,
+          "filled_utc": "2026-12-31T07:00:00Z",
+          "note": null
         }
       ],
       "benchmark_start_usd": 214.10243278519116,
@@ -419,17 +430,27 @@
         "ASELS": {
           "avg_cost": 345.25,
           "stop_pct": 5.0
+        },
+        "EREGL": {
+          "avg_cost": 32.02,
+          "stop_pct": 8.0
+        },
+        "ENKAI": {
+          "avg_cost": 81.25,
+          "stop_pct": 8.0
         }
       },
       "last_px": {
-        "THYAO": 336.0,
-        "BIMAS": 409.0,
-        "CCOLA": 77.94999694824219,
-        "ALARK": 103.5999984741211,
-        "GARAN": 143.10000610351562,
-        "TOASO": 297.25,
-        "TAVHL": 279.0,
-        "ASELS": 397.5
+        "THYAO": 342.5,
+        "BIMAS": 410.5,
+        "CCOLA": 78.05000305175781,
+        "ALARK": 107.30000305175781,
+        "GARAN": 139.60000610351562,
+        "TOASO": 302.0,
+        "TAVHL": 285.75,
+        "ASELS": 397.25,
+        "EREGL": 32.040000915527344,
+        "ENKAI": 80.5999984741211
       }
     },
     "us": {
