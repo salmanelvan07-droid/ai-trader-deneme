@@ -29,14 +29,15 @@
     "2026-12-28.json",
     "2026-12-29.json",
     "2026-12-30.json",
-    "2026-12-31.json"
+    "2026-12-31.json",
+    "2026-12-31-2.json"
   ],
   "portfolios": {
     "crypto": {
       "start_utc": "2026-12-04T19:47:35Z",
-      "cash": 297.033,
+      "cash": 245.7331,
       "positions": {
-        "BTC": 0.003635,
+        "BTC": 0.004634,
         "ETH": 0.017847
       },
       "pending": [],
@@ -151,13 +152,28 @@
           "status": "filled",
           "filled_utc": "2026-12-20T17:30:48Z",
           "note": "zarar durdurma %1 olarak ayarlandı"
+        },
+        {
+          "side": "buy",
+          "symbol": "BTC",
+          "amount_pct": 10.0,
+          "stop_pct": 12.0,
+          "reason": "SMA20 üstü, 20g +%8,5; kademeli, dar stop ile risk sınırlı.",
+          "id": "2026-12-31-2-crypto-1",
+          "created_utc": "2026-12-31T04:10:00Z",
+          "status": "filled",
+          "qty": 0.000999,
+          "price": 51299.99,
+          "fee": 0.0512,
+          "filled_utc": "2026-12-31T04:16:37Z",
+          "note": null
         }
       ],
       "benchmark_start_usd": 49000.21,
       "meta": {
         "BTC": {
-          "avg_cost": 47885.629087,
-          "stop_pct": 15.0
+          "avg_cost": 48621.698693,
+          "stop_pct": 12.0
         },
         "ETH": {
           "avg_cost": 1365.42,
@@ -165,8 +181,8 @@
         }
       },
       "last_px": {
-        "BTC": 51064.0,
-        "ETH": 1650.94
+        "BTC": 51299.99,
+        "ETH": 1649.38
       }
     },
     "bist": {
@@ -182,7 +198,28 @@
         "TAVHL": 5.0,
         "ASELS": 4.0
       },
-      "pending": [],
+      "pending": [
+        {
+          "side": "buy",
+          "symbol": "EREGL",
+          "amount_pct": 8.0,
+          "stop_pct": 8.0,
+          "reason": "RSI 58, SMA20 üstü, 20g pozitif; nakit yükünü azalt.",
+          "id": "2026-12-31-2-bist-1",
+          "created_utc": "2026-12-31T04:10:00Z",
+          "status": "pending"
+        },
+        {
+          "side": "buy",
+          "symbol": "ENKAI",
+          "amount_pct": 8.0,
+          "stop_pct": 8.0,
+          "reason": "RSI 62, hacimli çıkış, SMA20/50 üstü; nakit yükünü azalt.",
+          "id": "2026-12-31-2-bist-2",
+          "created_utc": "2026-12-31T04:10:00Z",
+          "status": "pending"
+        }
+      ],
       "trades": [
         {
           "side": "buy",
@@ -408,7 +445,18 @@
         "HD": 0.1051,
         "WMT": 0.2856
       },
-      "pending": [],
+      "pending": [
+        {
+          "side": "buy",
+          "symbol": "SPY",
+          "amount_pct": 6.0,
+          "stop_pct": 8.0,
+          "reason": "Kıyas SPY; nakit gerisinde kalmayalım, SMA20 üstünde.",
+          "id": "2026-12-31-2-us-1",
+          "created_utc": "2026-12-31T04:10:00Z",
+          "status": "pending"
+        }
+      ],
       "trades": [
         {
           "side": "buy",
@@ -618,6 +666,9 @@
     "bist:2026-12-11": 1,
     "us:2026-12-11": 1,
     "crypto:2026-12-11": 1,
-    "us:2026-12-20": 2
+    "us:2026-12-20": 2,
+    "bist:2026-12-31": 2,
+    "us:2026-12-31": 1,
+    "crypto:2026-12-31": 1
   }
 }
