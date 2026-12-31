@@ -1,42 +1,42 @@
 {
-  "generated_utc": "2026-12-30T21:22:49Z",
-  "usdtry": 51.6969,
+  "generated_utc": "2026-12-31T02:41:04Z",
+  "usdtry": 51.8284,
   "start_utc": "2026-12-04T19:47:35Z",
   "portfolios": {
     "crypto": {
       "name": "Kripto",
       "currency": "USD",
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 501.17,
-      "value_usd": 501.17,
-      "return_pct": 0.23,
+      "value_local": 511.68,
+      "value_usd": 511.68,
+      "return_pct": 2.34,
       "benchmark": "BTC al-tut",
       "benchmark_start_usd": 49000.21,
-      "benchmark_value_usd": 494.86,
-      "benchmark_return_pct": -1.03,
+      "benchmark_value_usd": 520.02,
+      "benchmark_return_pct": 4.0,
       "cash_local": 297.03,
       "positions": [
         {
           "symbol": "BTC",
           "qty": 0.003635,
-          "price": 48496.51,
+          "price": 50961.95,
           "avg_cost": 47885.629087,
           "stop_pct": 15.0,
           "stop_price": 40702.7847,
-          "pnl_pct": 1.28,
-          "value_local": 176.28,
-          "weight_pct": 35.2
+          "pnl_pct": 6.42,
+          "value_local": 185.25,
+          "weight_pct": 36.2
         },
         {
           "symbol": "ETH",
           "qty": 0.017847,
-          "price": 1560.39,
+          "price": 1647.21,
           "avg_cost": 1365.42,
           "stop_pct": 1.0,
           "stop_price": 1351.7658,
-          "pnl_pct": 14.28,
-          "value_local": 27.85,
-          "weight_pct": 5.6
+          "pnl_pct": 20.64,
+          "value_local": 29.4,
+          "weight_pct": 5.7
         }
       ],
       "pending_orders": [],
@@ -160,12 +160,12 @@
       "currency": "TRY",
       "start_utc": "2026-12-07T01:27:53Z",
       "value_local": 26312.17,
-      "value_usd": 508.97,
-      "return_pct": 1.79,
+      "value_usd": 507.68,
+      "return_pct": 1.54,
       "benchmark": "BIST 100",
       "benchmark_start_usd": 214.10243278519116,
-      "benchmark_value_usd": 518.41,
-      "benchmark_return_pct": 3.68,
+      "benchmark_value_usd": 518.94,
+      "benchmark_return_pct": 3.79,
       "cash_local": 10287.47,
       "positions": [
         {
@@ -430,13 +430,13 @@
       "name": "ABD",
       "currency": "USD",
       "start_utc": "2026-12-07T01:27:53Z",
-      "value_local": 500.09,
-      "value_usd": 500.09,
-      "return_pct": 0.02,
+      "value_local": 500.06,
+      "value_usd": 500.06,
+      "return_pct": 0.01,
       "benchmark": "S&P 500 (SPY)",
       "benchmark_start_usd": 728.0800170898438,
-      "benchmark_value_usd": 501.14,
-      "benchmark_return_pct": 0.23,
+      "benchmark_value_usd": 501.05,
+      "benchmark_return_pct": 0.21,
       "cash_local": 57.25,
       "positions": [
         {
@@ -486,12 +486,12 @@
         {
           "symbol": "SPY",
           "qty": 0.2413,
-          "price": 729.74,
+          "price": 729.61,
           "avg_cost": 722.297872,
           "stop_pct": 8.0,
           "stop_price": 664.514,
-          "pnl_pct": 1.03,
-          "value_local": 176.09,
+          "pnl_pct": 1.01,
+          "value_local": 176.05,
           "weight_pct": 35.2
         },
         {
