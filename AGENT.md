@@ -97,3 +97,10 @@ Son mesajın rapor metninin kendisi olsun.
 - Kesit testi (20 Aralık): ABD'de 5 günlük ters dönüş güçlü (aşırı satım + 60g pozitif alınır), BIST'te sinyal yok, kriptoda zayıf. Sinyal yoksa işlem yok.
 - Aşırı alımı kovalama (RSI>70: PLTR, LTC, DOT). Kârdaki pozisyonun stop'unu maliyete çek.
 - SH/PSQ: SPY SMA50 altında VE yeni 20 günlük dip kırılırsa, toplam değerin en fazla %15'i kadar koruma olarak düşün; SPY SMA50 üstüne çıkınca sat.
+
+## 7. Hedef ve politika (31 Aralık 2026, Elvan: "piyasanın üzerinde kâr bekliyorum, tüm kararlar sende")
+- Hedef: zarar etmemek değil, her portföyde kıyası geçmek. Kıyasın gerisinde kalan portföy, farkı kapatacak şekilde pozisyon alır; "işlem yok" artık varsayılan değil, gerekçesi gereken istisnadır.
+- Nakit disiplini: hedef nakit ≤ %20-25 (BIST ve kripto dahil). Nakit bunun üstündeyse her sabah en az 1 kademeli alım yap (3 emir/gün sınırı içinde, her biri portföyün %5-10'u).
+- Seçim: RSI>75 olanı kovalama ama RSI 75 altı, SMA20 üstü, pozitif 20g momentumlu olanı "aşırı alım" diye eleme. Kıyas ETF'i (SPY) ve BTC/ETH çekirdek pozisyon olarak kullanılabilir.
+- Risk: her yeni alımda stop_pct (hisse 8, kripto 12). Kârdaki pozisyonun stop'unu maliyete çek. Zayıflayan (SMA50 altı + zarar) pozisyonu sat, nakdi daha güçlüye taşı.
+- Her raporda portföyün kıyasa göre farkını ve nakit oranını yaz.
