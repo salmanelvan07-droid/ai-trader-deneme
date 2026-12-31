@@ -1,0 +1,8 @@
+{
+  "created_utc": "2026-12-31T02:55:00Z",
+  "portfolios": {
+    "bist": {"view": "BIST 100 RSI 71, son bar 29 Aralık; THYAO RSI 68, TOASO RSI 81, ASELS RSI 79 aşırı alımı kovalamıyorum, yeni kesit sinyali yok. Nakit ~%40, kârdaki stop'lar yerinde.", "orders": []},
+    "us": {"view": "SPY 729,6 SMA50'nin (736,7) altında ama yeni 20 günlük dip yok (SMA20 üstü), SH/PSQ koşulu oluşmadı. Nakit ~%11, pozisyonlar stop'lu; yıl sonu düşük hacimde işlem yok.", "orders": []},
+    "crypto": {"view": "BTC 51 bin $'a toparlandı ama RSI 69, SMA50 (53,6 bin) altında, 60g -%35, hacim ortalamanın altı; kovalamıyorum. Nakit ~%58, BTC stop'u 40,7 bin $, ETH stop'u maliyette.", "orders": []}
+  }
+}
