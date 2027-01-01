@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01T00:33:56Z",
+  "generated_utc": "2027-01-01T02:52:42Z",
   "usdtry": 51.7888,
   "start_utc": "2026-12-04T19:47:35Z",
   "portfolios": {
@@ -7,36 +7,47 @@
       "name": "Kripto",
       "currency": "USD",
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 503.39,
-      "value_usd": 503.39,
-      "return_pct": 0.68,
+      "value_local": 502.55,
+      "value_usd": 502.55,
+      "return_pct": 0.51,
       "benchmark": "BTC al-tut",
       "benchmark_start_usd": 49000.21,
-      "benchmark_value_usd": 504.44,
-      "benchmark_return_pct": 0.89,
-      "cash_local": 245.73,
+      "benchmark_value_usd": 503.09,
+      "benchmark_return_pct": 0.62,
+      "cash_local": 155.21,
       "positions": [
         {
           "symbol": "BTC",
-          "qty": 0.004634,
-          "price": 49435.78,
-          "avg_cost": 48621.698693,
+          "qty": 0.005143,
+          "price": 49303.16,
+          "avg_cost": 48689.142559,
           "stop_pct": 12.0,
-          "stop_price": 42787.0948,
-          "pnl_pct": 1.67,
-          "value_local": 229.09,
-          "weight_pct": 45.5
+          "stop_price": 42846.4455,
+          "pnl_pct": 1.26,
+          "value_local": 253.57,
+          "weight_pct": 50.5
         },
         {
           "symbol": "ETH",
-          "qty": 0.017847,
-          "price": 1601.09,
-          "avg_cost": 1365.42,
-          "stop_pct": 1.0,
-          "stop_price": 1351.7658,
-          "pnl_pct": 17.26,
-          "value_local": 28.57,
-          "weight_pct": 5.7
+          "qty": 0.043086,
+          "price": 1593.21,
+          "avg_cost": 1498.855265,
+          "stop_pct": 5.0,
+          "stop_price": 1423.9125,
+          "pnl_pct": 6.3,
+          "value_local": 68.65,
+          "weight_pct": 13.7
+        },
+        {
+          "symbol": "UNI",
+          "qty": 5.19857,
+          "price": 4.834,
+          "avg_cost": 4.834,
+          "stop_pct": 12.0,
+          "stop_price": 4.2539,
+          "pnl_pct": 0.0,
+          "value_local": 25.13,
+          "weight_pct": 5.0
         }
       ],
       "pending_orders": [],
@@ -166,9 +177,54 @@
           "fee": 0.0512,
           "filled_utc": "2026-12-31T04:16:37Z",
           "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "ETH",
+          "amount_pct": 8.0,
+          "stop_pct": 5.0,
+          "reason": "SMA20 ve SMA50 üstü, 20g +%9,8, hacim artıyor; çekirdek pozisyonu büyüt, stop maliyete yakın.",
+          "id": "2027-01-01-crypto-1",
+          "created_utc": "2027-01-01T02:51:59Z",
+          "status": "filled",
+          "qty": 0.025239,
+          "price": 1593.21,
+          "fee": 0.0402,
+          "filled_utc": "2027-01-01T02:52:42Z",
+          "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "UNI",
+          "amount_pct": 5.0,
+          "stop_pct": 12.0,
+          "reason": "20g +%27, RSI 65, SMA20/50 üstü; küçük (sınır %10) momentum payı.",
+          "id": "2027-01-01-crypto-2",
+          "created_utc": "2027-01-01T02:51:59Z",
+          "status": "filled",
+          "qty": 5.19857,
+          "price": 4.834,
+          "fee": 0.0251,
+          "filled_utc": "2027-01-01T02:52:42Z",
+          "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "BTC",
+          "amount_pct": 5.0,
+          "stop_pct": 12.0,
+          "reason": "SMA20 üstü, RSI 63; ağırlık ~%50'ye çıkar (sınır %60), kıyas BTC'ye yaklaş.",
+          "id": "2027-01-01-crypto-3",
+          "created_utc": "2027-01-01T02:51:59Z",
+          "status": "filled",
+          "qty": 0.000509,
+          "price": 49303.16,
+          "fee": 0.0251,
+          "filled_utc": "2027-01-01T02:52:42Z",
+          "note": null
         }
       ],
-      "trade_count": 8
+      "trade_count": 11
     },
     "bist": {
       "name": "BIST",
@@ -179,8 +235,8 @@
       "return_pct": 2.07,
       "benchmark": "BIST 100",
       "benchmark_start_usd": 214.10243278519116,
-      "benchmark_value_usd": 519.34,
-      "benchmark_return_pct": 3.87,
+      "benchmark_value_usd": 530.41,
+      "benchmark_return_pct": 6.08,
       "cash_local": 6053.2,
       "positions": [
         {
@@ -294,7 +350,18 @@
           "weight_pct": 8.0
         }
       ],
-      "pending_orders": [],
+      "pending_orders": [
+        {
+          "side": "buy",
+          "symbol": "PGSUS",
+          "amount_pct": 6.0,
+          "stop_pct": 8.0,
+          "reason": "Pozitif 20g/60g momentum, SMA20 ve SMA50 üstü, RSI 69; portföyde olmayan güçlü isim.",
+          "id": "2027-01-01-bist-1",
+          "created_utc": "2027-01-01T02:51:59Z",
+          "status": "pending"
+        }
+      ],
       "recent_trades": [
         {
           "side": "buy",
@@ -595,7 +662,27 @@
           "weight_pct": 5.9
         }
       ],
-      "pending_orders": [],
+      "pending_orders": [
+        {
+          "side": "sell",
+          "symbol": "LLY",
+          "qty_pct": 100.0,
+          "reason": "SMA20/50 altı, -%7 zarar, RSI 34: politika gereği zayıflayan pozisyon; stop'a düşmeden çık.",
+          "id": "2027-01-01-us-1",
+          "created_utc": "2027-01-01T02:51:59Z",
+          "status": "pending"
+        },
+        {
+          "side": "buy",
+          "symbol": "CVX",
+          "amount_pct": 6.0,
+          "stop_pct": 8.0,
+          "reason": "Piyasa zayıfken pozitif 5g (+%3,5), SMA20/50 üstü, RSI 56; defansif-enerji çeşitlendirme.",
+          "id": "2027-01-01-us-2",
+          "created_utc": "2027-01-01T02:51:59Z",
+          "status": "pending"
+        }
+      ],
       "recent_trades": [
         {
           "side": "buy",
