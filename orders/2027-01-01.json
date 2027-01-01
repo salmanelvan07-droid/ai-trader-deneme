@@ -1,0 +1,17 @@
+{
+  "created_utc": "2027-01-01T02:51:59Z",
+  "portfolios": {
+    "bist": {"view": "Nakit ~%23 ile hedefte ama BIST 100'ün (+%3,9) ~1,8 puan gerisindeyiz; PGSUS SMA20/50 üstü, 20g +%12, 60g +%20, RSI 69 (<75): tek kademeli alım.", "orders": [
+      {"side": "buy", "symbol": "PGSUS", "amount_pct": 6, "stop_pct": 8, "reason": "Pozitif 20g/60g momentum, SMA20 ve SMA50 üstü, RSI 69; portföyde olmayan güçlü isim."}
+    ]},
+    "us": {"view": "SPY SMA50 altında (723 vs 736) ama SMA20 üstünde, SH/PSQ koşulu (yeni 20g dip) yok. Zayıflayan LLY (SMA50 altı, -%7) satılıp göreli güçlü enerjiye (CVX) kaydırılıyor.", "orders": [
+      {"side": "sell", "symbol": "LLY", "qty_pct": 100, "reason": "SMA20/50 altı, -%7 zarar, RSI 34: politika gereği zayıflayan pozisyon; stop'a düşmeden çık."},
+      {"side": "buy", "symbol": "CVX", "amount_pct": 6, "stop_pct": 8, "reason": "Piyasa zayıfken pozitif 5g (+%3,5), SMA20/50 üstü, RSI 56; defansif-enerji çeşitlendirme."}
+    ]},
+    "crypto": {"view": "Nakit ~%49 ile BTC'nin (+%0,9) gerisinde kalma riski yüksek; hedef ≤%25 için kademeli giriş: ETH (SMA20/50 üstü, 20g +%9,8, RSI 61), UNI (20g +%27, SMA50 üstü) ve BTC'ye küçük ek.", "orders": [
+      {"side": "buy", "symbol": "ETH", "amount_pct": 8, "stop_pct": 5, "reason": "SMA20 ve SMA50 üstü, 20g +%9,8, hacim artıyor; çekirdek pozisyonu büyüt, stop maliyete yakın."},
+      {"side": "buy", "symbol": "UNI", "amount_pct": 5, "stop_pct": 12, "reason": "20g +%27, RSI 65, SMA20/50 üstü; küçük (sınır %10) momentum payı."},
+      {"side": "buy", "symbol": "BTC", "amount_pct": 5, "stop_pct": 12, "reason": "SMA20 üstü, RSI 63; ağırlık ~%50'ye çıkar (sınır %60), kıyas BTC'ye yaklaş."}
+    ]}
+  }
+}
