@@ -31,15 +31,16 @@
     "2026-12-30.json",
     "2026-12-31.json",
     "2026-12-31-2.json",
-    "2027-01-01.json"
+    "2027-01-01.json",
+    "2027-01-02.json"
   ],
   "portfolios": {
     "crypto": {
       "start_utc": "2026-12-04T19:47:35Z",
-      "cash": 155.2065,
+      "cash": 120.976,
       "positions": {
         "BTC": 0.005143,
-        "ETH": 0.043086,
+        "ETH": 0.065226,
         "UNI": 5.19857
       },
       "pending": [],
@@ -214,6 +215,21 @@
           "fee": 0.0251,
           "filled_utc": "2027-01-01T02:52:42Z",
           "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "ETH",
+          "amount_pct": 7.0,
+          "stop_pct": 8.0,
+          "reason": "Nakit hedefin üstünde; ETH SMA20 üstünde, 20g +%5,9, düşüşte kademeli alım, dar stop.",
+          "id": "2027-01-02-crypto-1",
+          "created_utc": "2027-01-02T02:52:23Z",
+          "status": "filled",
+          "qty": 0.02214,
+          "price": 1544.55,
+          "fee": 0.0342,
+          "filled_utc": "2027-01-02T02:52:23Z",
+          "note": null
         }
       ],
       "benchmark_start_usd": 49000.21,
@@ -223,8 +239,8 @@
           "stop_pct": 12.0
         },
         "ETH": {
-          "avg_cost": 1498.855265,
-          "stop_pct": 5.0
+          "avg_cost": 1514.365666,
+          "stop_pct": 8.0
         },
         "UNI": {
           "avg_cost": 4.834,
@@ -232,9 +248,9 @@
         }
       },
       "last_px": {
-        "BTC": 47207.4,
-        "ETH": 1543.71,
-        "UNI": 4.634
+        "BTC": 47254.1,
+        "ETH": 1544.55,
+        "UNI": 4.566
       }
     },
     "bist": {
@@ -780,6 +796,7 @@
     "crypto:2026-12-31": 1,
     "bist:2027-01-01": 1,
     "us:2027-01-01": 2,
-    "crypto:2027-01-01": 3
+    "crypto:2027-01-01": 3,
+    "crypto:2027-01-02": 1
   }
 }

@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2027-01-01T23:36:28Z",
-  "usdtry": 51.8364,
+  "generated_utc": "2027-01-02T02:52:23Z",
+  "usdtry": 51.7888,
   "end_utc": "2027-03-08T00:00:00Z",
   "start_capital_usd": 500,
   "portfolios": {
@@ -12,11 +12,11 @@
       "started": true,
       "start_utc": "2026-12-07T01:27:53Z",
       "value_local": 26741.25,
-      "value_usd": 515.88,
-      "return_pct": 3.18,
+      "value_usd": 516.35,
+      "return_pct": 3.27,
       "benchmark_start_usd": 214.10243278519116,
-      "benchmark_value_usd": 529.92,
-      "benchmark_return_pct": 5.98,
+      "benchmark_value_usd": 530.41,
+      "benchmark_return_pct": 6.08,
       "cash_local": 6053.2,
       "positions": [
         {
@@ -1004,45 +1004,45 @@
       "planned_start_utc": "2026-12-04T19:45:00Z",
       "started": true,
       "start_utc": "2026-12-04T19:47:35Z",
-      "value_local": 488.6,
-      "value_usd": 488.6,
-      "return_pct": -2.28,
+      "value_local": 488.49,
+      "value_usd": 488.49,
+      "return_pct": -2.3,
       "benchmark_start_usd": 49000.21,
-      "benchmark_value_usd": 481.71,
-      "benchmark_return_pct": -3.66,
-      "cash_local": 155.21,
+      "benchmark_value_usd": 482.18,
+      "benchmark_return_pct": -3.56,
+      "cash_local": 120.98,
       "positions": [
         {
           "symbol": "BTC",
           "qty": 0.005143,
-          "price": 47207.4,
+          "price": 47254.1,
           "avg_cost": 48689.142559,
           "stop_pct": 12.0,
           "stop_price": 42846.4455,
-          "pnl_pct": -3.04,
-          "value_local": 242.79,
-          "weight_pct": 49.7
+          "pnl_pct": -2.95,
+          "value_local": 243.03,
+          "weight_pct": 49.8
         },
         {
           "symbol": "ETH",
-          "qty": 0.043086,
-          "price": 1543.71,
-          "avg_cost": 1498.855265,
-          "stop_pct": 5.0,
-          "stop_price": 1423.9125,
-          "pnl_pct": 2.99,
-          "value_local": 66.51,
-          "weight_pct": 13.6
+          "qty": 0.065226,
+          "price": 1544.55,
+          "avg_cost": 1514.365666,
+          "stop_pct": 8.0,
+          "stop_price": 1393.2164,
+          "pnl_pct": 1.99,
+          "value_local": 100.74,
+          "weight_pct": 20.6
         },
         {
           "symbol": "UNI",
           "qty": 5.19857,
-          "price": 4.634,
+          "price": 4.566,
           "avg_cost": 4.834,
           "stop_pct": 12.0,
           "stop_price": 4.2539,
-          "pnl_pct": -4.14,
-          "value_local": 24.09,
+          "pnl_pct": -5.54,
+          "value_local": 23.74,
           "weight_pct": 4.9
         }
       ],
@@ -1218,9 +1218,24 @@
           "fee": 0.0251,
           "filled_utc": "2027-01-01T02:52:42Z",
           "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "ETH",
+          "amount_pct": 7.0,
+          "stop_pct": 8.0,
+          "reason": "Nakit hedefin üstünde; ETH SMA20 üstünde, 20g +%5,9, düşüşte kademeli alım, dar stop.",
+          "id": "2027-01-02-crypto-1",
+          "created_utc": "2027-01-02T02:52:23Z",
+          "status": "filled",
+          "qty": 0.02214,
+          "price": 1544.55,
+          "fee": 0.0342,
+          "filled_utc": "2027-01-02T02:52:23Z",
+          "note": null
         }
       ],
-      "trade_count": 11,
+      "trade_count": 12,
       "trades": [
         {
           "side": "buy",
@@ -1391,6 +1406,21 @@
           "price": 49303.16,
           "fee": 0.0251,
           "filled_utc": "2027-01-01T02:52:42Z",
+          "note": null
+        },
+        {
+          "side": "buy",
+          "symbol": "ETH",
+          "amount_pct": 7.0,
+          "stop_pct": 8.0,
+          "reason": "Nakit hedefin üstünde; ETH SMA20 üstünde, 20g +%5,9, düşüşte kademeli alım, dar stop.",
+          "id": "2027-01-02-crypto-1",
+          "created_utc": "2027-01-02T02:52:23Z",
+          "status": "filled",
+          "qty": 0.02214,
+          "price": 1544.55,
+          "fee": 0.0342,
+          "filled_utc": "2027-01-02T02:52:23Z",
           "note": null
         }
       ]
@@ -7324,6 +7354,24 @@
       "p": "us",
       "v": 495.87,
       "b": 496.79
+    },
+    {
+      "t": "2027-01-02T02:52:23Z",
+      "p": "crypto",
+      "v": 488.49,
+      "b": 482.18
+    },
+    {
+      "t": "2027-01-02T02:52:23Z",
+      "p": "bist",
+      "v": 516.35,
+      "b": 530.41
+    },
+    {
+      "t": "2027-01-02T02:52:23Z",
+      "p": "us",
+      "v": 495.87,
+      "b": 496.79
     }
   ],
   "views": [
@@ -7761,6 +7809,21 @@
       "date": "2027-01-01",
       "p": "crypto",
       "view": "Nakit ~%49 ile BTC'nin (+%0,9) gerisinde kalma riski yüksek; hedef ≤%25 için kademeli giriş: ETH (SMA20/50 üstü, 20g +%9,8, RSI 61), UNI (20g +%27, SMA50 üstü) ve BTC'ye küçük ek."
+    },
+    {
+      "date": "2027-01-02",
+      "p": "bist",
+      "view": "Hafta sonu; veri 31 Aralık'tan beri değişmedi. Dünkü PGSUS alımı bekliyor, nakit %23 → ~%17'ye iner. Yeni emir yok."
+    },
+    {
+      "date": "2027-01-02",
+      "p": "us",
+      "view": "Piyasa kapalı; LLY satışı ve CVX alımı pazartesi açılışta dolacak. Nakit %6, yeni emir yok."
+    },
+    {
+      "date": "2027-01-02",
+      "p": "crypto",
+      "view": "BTC -%4,4 ile SMA20 civarında, SMA50 altında; nakit %32 hedefin (≤%25) üstünde. ETH SMA20 üstünde, RSI 53: çekirdeği kademeli büyüt."
     }
   ]
 }
