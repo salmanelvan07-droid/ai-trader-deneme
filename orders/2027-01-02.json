@@ -1,0 +1,10 @@
+{
+  "created_utc": "2027-01-02T02:58:00Z",
+  "portfolios": {
+    "bist": {"view": "Hafta sonu; veri 31 Aralık'tan beri değişmedi. Dünkü PGSUS alımı bekliyor, nakit %23 → ~%17'ye iner. Yeni emir yok.", "orders": []},
+    "us": {"view": "Piyasa kapalı; LLY satışı ve CVX alımı pazartesi açılışta dolacak. Nakit %6, yeni emir yok.", "orders": []},
+    "crypto": {"view": "BTC -%4,4 ile SMA20 civarında, SMA50 altında; nakit %32 hedefin (≤%25) üstünde. ETH SMA20 üstünde, RSI 53: çekirdeği kademeli büyüt.", "orders": [
+      {"side": "buy", "symbol": "ETH", "amount_pct": 7, "stop_pct": 8, "reason": "Nakit hedefin üstünde; ETH SMA20 üstünde, 20g +%5,9, düşüşte kademeli alım, dar stop."}
+    ]}
+  }
+}
